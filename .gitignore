@@ -53,6 +53,7 @@ data/frieren/
 data/kanji/
 # before/after plans of one-off production data repairs (P6: prod data stays out of the repo)
 data/repair-backups/
+.ingest_state/
 *.pdf
 *.pptx
 *.apkg
