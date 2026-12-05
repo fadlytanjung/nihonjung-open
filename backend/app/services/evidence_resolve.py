@@ -63,7 +63,7 @@ def uuid_refs(refs: list[str]) -> list[str]:
 def pick_source_for_page(sources: list, page: int | None) -> uuid.UUID | None:
     """Map an absolute PDF page to the ingested slice that owns it (doc 40).
 
-    CETTA chapters are split into multiple ``sources`` (page ranges). Generation must attribute
+    Module chapters are split into multiple ``sources`` (page ranges). Generation must attribute
     each exercise to the slice that contains its evidence page so a chunk scroll can resolve
     ``page N`` / ``chunk_index`` refs to real point ids.
     """

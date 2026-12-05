@@ -1,6 +1,6 @@
 """Multimodal kanji extraction from card materials (doc 21 §1.4).
 
-The owner's kanji materials are page bitmaps — image cards (CETTA flashcards) today, but the
+The owner's kanji materials are page bitmaps — image flashcards today, but the
 same applies to a kanji PDF. The parser/chunk/embed flow still runs on them (so the text lands
 in the vector store), but readings/meaning/mnemonic and the compound table are locked in the
 bitmap. Here we send the raw bytes straight to Gemini (multimodal) via `LLMProvider.structured`

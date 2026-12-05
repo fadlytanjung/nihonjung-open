@@ -190,7 +190,7 @@ From the sample's `## 1. …ながら…` section, a chunk's `payload` (jsonb):
 ```jsonc
 {
   "source_id": "src_…", "owner_id": "usr_…", "visibility": "shared",
-  "file_name": "CETTA_Bab.pdf", "lesson": 26, "jlpt": "N4",
+  "file_name": "module_bab26.pdf", "lesson": 26, "jlpt": "N4",
   "grammar_points": ["～ながら"], "content_type": "explanation", "lang": "mixed",
   "text": "Pola kalimat ini digunakan untuk … テレビを 見ながら、晩ごはんを 食べます。 …",
   "md": "## 1. K.Kerja₁ (bentuk ます) + ながら + K.Kerja₂\n\nPola kalimat ini …\n\nテレビを **見ながら**…",

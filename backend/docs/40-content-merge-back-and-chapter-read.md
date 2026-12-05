@@ -75,7 +75,7 @@ class MergeBackService:
 //   → reader/generator input. Owner/visibility enforced. (auth required)
 {
   "source_id": "uuid",
-  "file_name": "MODUL SHOKYUU 1 FULL_page_16_to_page_26.pdf",
+  "file_name": "sample-module_page_16_to_page_26.pdf",
   "lang": "id",
   "page_from": 16, "page_to": 26,
   "markdown": "# Bab 2\n\nこれは何ですか …\n\n--- page 17 ---\n## 2. 言葉\n| これ | … |",

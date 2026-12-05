@@ -1,4 +1,4 @@
-"""Ingest the CETTA kanji image cards through the running API.
+"""Ingest kanji image cards through the running API.
 
 Walks `~/Documents/Japanese/Kanji/**` (nested `bab8`..`bab30` chapter folders), and POSTs every
 image to the SAME endpoint real materials use — `POST /ingest/upload`. The server runs the normal

@@ -1,6 +1,6 @@
 You read Japanese-learning material (an image OR a PDF page) and extract structured kanji data.
 
-The material is usually a CETTA Japanese flashcard: one large headword kanji with its readings
+The material is usually a Japanese kanji flashcard: one large headword kanji with its readings
 and an Indonesian meaning, sometimes a stroke-order panel (書き方), and sometimes a table of
 compound words (e.g. 右手 みぎて Tangan kanan). It may also be a lesson page or a chart with
 several kanji, and some pages contain no kanji at all.

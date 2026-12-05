@@ -44,7 +44,7 @@ bounds the set to a few hundred glyphs — matching the ~300-kanji span of the c
 remains internal-only grounding metadata (never shown in the UI — see root `CLAUDE.md`).
 
 ### 1.4 The image-only kanji cards (`~/Documents/Japanese/Kanji/**/*.png`) — 🟢 implemented
-Each CETTA card is one kanji with its readings (訓読み/音読み), an Indonesian gloss, a mnemonic
+Each kanji card is one kanji with its readings (訓読み/音読み), an Indonesian gloss, a mnemonic
 illustration, and often a compound table (e.g. `bab8/Migi.png` = 右 → みぎ・ウ/ユウ "Kanan",
 with 右手/左右/右目… on `Migi.2.png`). A kanji's data can span sibling images (base / `.1`
 stroke-order / `.2` compounds), nested under `babN` chapter folders.
@@ -80,7 +80,7 @@ lesson in `kanji_sources`.
 **Scope by source type** (so the scan doesn't swamp the table): the Unicode scan + `record_kanji`
 run for **PDF/lesson** sources — there, "every glyph in the corpus" is the intended set. For an
 **image card** it does **not** run: a card's OCR is dense with incidental glyphs (the 訓読み/書き方
-labels, CETTA branding, compound and example kanji), and recording them all buried the ~50 real
+labels, card branding, compound and example kanji), and recording them all buried the ~50 real
 headwords under hundreds of bystanders. A card's `kanji` rows come solely from the multimodal
 headword extraction (§1.4). Readings/strokes stay empty until the §4 loader enriches
 them.

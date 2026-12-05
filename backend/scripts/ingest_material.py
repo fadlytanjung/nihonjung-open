@@ -2,7 +2,7 @@
 
 Usage:
   python -m scripts.ingest_material "/path/file.pdf" --page-start 3 --page-end 15
-Default target = MODUL SHOKYUU 1 FULL.pdf pages 3-15.
+Default target = sample-module.pdf pages 3-15.
 """
 import argparse
 import time
@@ -12,7 +12,7 @@ import httpx
 
 from scripts.mint_dev_token import resolve_token
 
-DEFAULT_PDF = str(Path.home() / "Documents" / "Japanese" / "MODUL SHOKYUU 1 FULL.pdf")
+DEFAULT_PDF = str(Path.home() / "Documents" / "Japanese" / "sample-module.pdf")
 
 
 def main() -> None:

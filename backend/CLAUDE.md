@@ -114,7 +114,7 @@ cd backend
 make install      # uv sync
 make db-reset     # create local 'nihonjung' DB + run all migrations
 make dev          # API on :8080 (reload)
-make ingest       # ingest MODUL SHOKYUU pages 3-15; make verify -> vector store counts
+make ingest       # ingest sample-module.pdf pages 3-15; make verify -> vector store counts
 make rebuild-vectors  # re-embed chunks from the parser cache (no parser calls; ARGS=--dry-run)
 ```
 CI gate before deploy: `ruff` + `mypy` + `pytest -m "not eval"` (`28` §8, `30`).

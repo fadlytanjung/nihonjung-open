@@ -21,9 +21,9 @@ make dev          # API on http://127.0.0.1:8080 (reload)
 
 ## Ingest a real document + validate
 ```bash
-make ingest                                   # MODUL SHOKYUU 1 FULL.pdf pages 3–15 (default)
+make ingest                                   # sample-module.pdf pages 3–15 (default)
 make ingest ARGS='"/path/file.pdf" --page-start 1 --page-end 5'
-make ingest-kanji                             # CETTA kanji cards (~/Documents/Japanese/Kanji/**)
+make ingest-kanji                             # kanji flashcards (~/Documents/Japanese/Kanji/**)
 make ingest-kanji ARGS='--limit 3'            # try a few first; add --dry-run to just list
 make verify                                   # chunk counts + rebuild plan (dry run)
 make rebuild-vectors                          # re-embed from the parser cache (no parser calls)

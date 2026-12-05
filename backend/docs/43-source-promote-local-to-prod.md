@@ -38,7 +38,7 @@ generate / publish / improve **on prod** ([`39`](39-content-generation-pipeline.
 Since doc 18 §7.3, a textbook PDF is **one staged original** plus **material children** (slices):
 
 ```
-kind='original'  MODUL SHOKYUU 1 FULL.pdf     (GCS only, never ingested, chunk_count=0)
+kind='original'  sample-module.pdf            (GCS only, never ingested, chunk_count=0)
   ├── kind='material'  page 3–15   lesson=1   parent_source_id → original
   ├── kind='material'  page 16–26  lesson=2
   ├── …

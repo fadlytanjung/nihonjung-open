@@ -137,7 +137,7 @@ explanations, reports). All of it is **untrusted**.
 ```text
 ┌── Materi ─────────────────────────────────────────────────────────────┐
 │  ① Unggah file (sekali)                                                │
-│  ┌─────────────────────────────┐  → MODUL_SHOKYUU.pdf · 100 halaman    │
+│  ┌─────────────────────────────┐  → sample-module.pdf · 100 halaman    │
 │  │  seret file ke sini / pilih │     (POST /admin/uploads → upload_id)  │
 │  └─────────────────────────────┘                                       │
 │                                                                         │

@@ -1,21 +1,19 @@
-"""Auto-detect Bab (chapter) boundaries in a CETTA-format module PDF, then upload it ONCE
+"""Auto-detect Bab (chapter) boundaries in a multi-chapter module PDF, then upload it ONCE
 and slice+ingest it in credit-sized batches via the upload-once + slice flow (doc 18 S7).
 
-Detection trick: every chapter's first page repeats a "Bab N" marker right next to the
-vendor's header ("www.cetta.id #PedeAjaDulu@cettajapanese") -- e.g. MODUL SHOKYUU 1 FULL.pdf
-(N5, already ingested) has it on physical pages 4, 16, 27, 38, ... and MODUL CETTA SHO 2.pdf
-(N4, Bab 26-50) has the exact same marker on pages 4, 15, 26, 37, .... We scan every page's
-extracted text for that marker to get page_from for each chapter; page_to is just
-page_from(next chapter) - 1, and the last chapter is capped before trailing back-matter
-pages (e.g. an inside back cover / "Terima kasih" page).
+Detection trick: every chapter's first page repeats a "Bab N" marker right next to a configurable
+running header token (e.g. a course header). We scan every page's extracted text for that marker
+to get page_from for each chapter; page_to is just page_from(next chapter) - 1, and the last
+chapter is capped before trailing back-matter pages (e.g. an inside back cover / "Terima kasih"
+page).
 
 Usage:
   # inspect detected chapters/pages/titles first -- no upload, no parser credit spent:
-  uv run python -m scripts.ingest_module "~/Documents/Japanese/MODUL CETTA SHO 2.pdf" \\
+  uv run python -m scripts.ingest_module "~/Documents/Japanese/sample-module-2.pdf" \\
       --level N4 --detect-only
 
   # ingest one batch (default 5 chapters), then stop:
-  uv run python -m scripts.ingest_module "~/Documents/Japanese/MODUL CETTA SHO 2.pdf" --level N4
+  uv run python -m scripts.ingest_module "~/Documents/Japanese/sample-module-2.pdf" --level N4
 
   # keep batching until everything is done or a parser-credit error stops it:
   uv run python -m scripts.ingest_module "<path>" --level N4 --all
@@ -26,6 +24,7 @@ Usage:
 import argparse
 import hashlib
 import json
+import os
 import re
 import time
 from collections import Counter
@@ -37,7 +36,7 @@ from pypdf import PdfReader
 from scripts.mint_dev_token import resolve_token
 
 STATE_DIR = Path(__file__).resolve().parent.parent / ".ingest_state"
-HEADER_TOKEN = "cettajapanese"
+HEADER_TOKEN = os.environ.get("INGEST_HEADER_TOKEN", "chapterheader")
 BACK_MATTER_MARKERS = ("terimakasih", "getintouch", "thankyou")
 CREDIT_HINTS = ("credit", "quota", "insufficient", "exceeded", "429", "402", "rate limit")
 
@@ -51,11 +50,10 @@ DEFAULT_COUNTS_BY_TYPE = {
 
 
 def _fix_spacing(line: str) -> str:
-    """Undo this vendor's per-glyph letter-spacing (`B a b  2 6` -> `Bab 26`) where present
+    """Undo per-glyph letter-spacing (`B a b  2 6` -> `Bab 26`) where present
     (some modules extract with a space after every glyph, real word gaps rendered as a double
     space); left alone otherwise, since not every module has this artifact (plain single
-    spaces between words, e.g. MODUL SHOKYUU 1) and blindly stripping those would concatenate
-    real words."""
+    spaces between words) and blindly stripping those would concatenate real words."""
     if not line:
         return line
     space_ratio = line.count(" ") / len(line)

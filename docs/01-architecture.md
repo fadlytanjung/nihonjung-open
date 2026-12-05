@@ -52,7 +52,7 @@ flowchart TB
     google[Google OAuth]
     gemini[Gemini 3.x<br/>Flash/Pro · Embedding · Live audio]
     refdata[(Open data<br/>KANJIDIC2 · JMdict · JmdictFurigana · kanjium)]
-    materials[(Your materials<br/>CETTA / Minna PDFs, slides, exams)]
+    materials[(Your materials<br/>Textbook PDFs, slides, exams)]
 
     you --> pwa
     testers --> pwa
