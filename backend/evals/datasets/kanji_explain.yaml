@@ -1,0 +1,125 @@
+# Kanji explain eval dataset — docs/15-testing.md §4, spec 001.
+#
+# Each entry is one kanji as the content library holds it (readings, Indonesian material
+# glosses, optional Indonesian mnemonic, vocab compounds) and is run once per `langs` entry.
+# The facts are the fixture: the service under test reads them through a fake ContentRepo, so
+# a score that moves means the prompt, the model or the service code moved.
+#
+# Why these rows: every one reproduces a shape seen in production.
+#   - an Indonesian mnemonic that must not leak into an English lesson (不, 右, 撃)
+#   - Indonesian material glosses that must not leak into English output (all)
+#   - dotted okurigana readings (円), on-only (題), kun-only (嬉, 撃), no compounds (撃)
+version: 1
+rubric:
+  threshold: 0.7
+  criteria: >
+    You are reviewing a short kanji lesson written for a beginner whose interface language is
+    given in the input. Judge the lesson on three things. (1) Language: every learner-facing
+    sentence and every gloss is written in the interface language (Indonesian for `id`, English
+    for `en`); Japanese examples and readings are expected and are not a violation; any sentence
+    or gloss in the other language is a serious failure. (2) Teaching value: the reading guide
+    explains when the on-reading and the kun-reading are used with concrete words, and the
+    mnemonic is a vivid memory hook rather than a restatement of the meaning. (3) Tone: friendly
+    and encouraging, never academic, and it never mentions a JLPT level such as N4 or N5.
+
+cases:
+  - char: 人
+    langs: [id, en]
+    on_yomi: [ジン, ニン]
+    kun_yomi: [ひと]
+    meaning_id: Orang
+    meaning_en: Person
+    strokes: 2
+    mnemonic: ""
+    compounds:
+      - {surface: 一人で, reading: ひとりで, gloss_id: Sendirian/dengan sendiri, gloss_en: Alone, lesson: 5}
+      - {surface: ご主人, reading: ごしゅじん, gloss_id: Suami, gloss_en: Husband, lesson: 7}
+      - {surface: 何人, reading: なんにん, gloss_id: Berapa orang, gloss_en: How many people, lesson: 9}
+      - {surface: 三人, reading: さんにん, gloss_id: Tiga orang, gloss_en: Three people, lesson: 11}
+
+  - char: 不
+    langs: [id, en]
+    on_yomi: [フ, ブ]
+    kun_yomi: []
+    meaning_id: Tidak ~ (sebagai lawan kata)
+    meaning_en: Not ~ (as an antonym)
+    strokes: 4
+    mnemonic: Seorang anak menangis karena mendapatkan hasil tidak lulus atau tidak memenuhi syarat.
+    compounds:
+      - {surface: 不便, reading: ふべん, gloss_id: Tidak praktis, gloss_en: Impractical, lesson: 21}
+      - {surface: 不合格, reading: ふごうかく, gloss_id: tidak lulus, gloss_en: fail, lesson: 23}
+      - {surface: 不安, reading: ふあん, gloss_id: Tidak tenang, gloss_en: anxious, lesson: 23}
+
+  - char: 右
+    langs: [id, en]
+    on_yomi: [ウ, ユウ]
+    kun_yomi: [みぎ]
+    meaning_id: Kanan
+    meaning_en: right
+    strokes: 5
+    mnemonic: Gambar tangan yang menunjuk ke arah kanan.
+    compounds:
+      - {surface: 右手, reading: みぎて, gloss_id: Tangan kanan, gloss_en: right hand, lesson: 8}
+      - {surface: 左右, reading: さゆう, gloss_id: Kanan dan kiri, gloss_en: right and left, lesson: 8}
+      - {surface: 右足, reading: みぎあし, gloss_id: Kaki kanan, gloss_en: right foot, lesson: 8}
+
+  - char: 円
+    langs: [id, en]
+    on_yomi: [エン]
+    kun_yomi: [まる.い, まる]
+    meaning_id: Yen
+    meaning_en: Yen
+    strokes: 4
+    mnemonic: ""
+    compounds:
+      - {surface: 百円, reading: ひゃくえん, gloss_id: Seratus yen, gloss_en: One hundred yen, lesson: null}
+      - {surface: 円高, reading: えんだか, gloss_id: Kenaikan kurs yen, gloss_en: Yen appreciation, lesson: null}
+      - {surface: 円, reading: えん, gloss_id: "Bulat, lingkaran", gloss_en: circle, lesson: 40}
+
+  - char: 題
+    langs: [id, en]
+    on_yomi: [ダイ]
+    kun_yomi: []
+    meaning_id: Pekerjaan rumah (PR)
+    meaning_en: homework
+    strokes: 18
+    mnemonic: ""
+    compounds:
+      - {surface: 宿題, reading: しゅくだい, gloss_id: Pekerjaan rumah (PR), gloss_en: homework, lesson: 6}
+      - {surface: 話題, reading: わだい, gloss_id: "Topik (obrolan, dll)", gloss_en: Topic, lesson: 9}
+      - {surface: 問題, reading: もんだい, gloss_id: "Masalah, soal", gloss_en: "problem, question", lesson: 14}
+
+  - char: 嬉
+    langs: [id, en]
+    on_yomi: []
+    kun_yomi: [うれしい]
+    meaning_id: Senang
+    meaning_en: Happy
+    strokes: null
+    mnemonic: ""
+    compounds:
+      - {surface: 嬉しい, reading: うれしい, gloss_id: Senang, gloss_en: Happy, lesson: 39}
+
+  - char: 撃
+    langs: [id, en]
+    on_yomi: []
+    kun_yomi: [う]
+    meaning_id: Menembak
+    meaning_en: Shoot
+    strokes: null
+    mnemonic: Seseorang menembak dengan senjata.
+    compounds: []
+
+  - char: 食
+    langs: [id, en]
+    on_yomi: [ショク]
+    kun_yomi: [たべる, た]
+    meaning_id: Makan
+    meaning_en: eat
+    strokes: 9
+    mnemonic: ""
+    compounds:
+      # gloss_en deliberately missing on two rows: the English lesson must translate, not copy.
+      - {surface: 食堂, reading: しょくどう, gloss_id: Kantin/Tempat makan, gloss_en: null, lesson: 3}
+      - {surface: 食べ物, reading: たべもの, gloss_id: Makanan, gloss_en: null, lesson: 3}
+      - {surface: 外食, reading: がいしょく, gloss_id: Makan di luar, gloss_en: Eating out, lesson: 12}

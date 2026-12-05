@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# NihonJung — root .gitignore
+# Secrets, build artifacts, and local cruft. Never commit real credentials.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Secrets / environment ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+# GCP service-account keys (gitignore has no trailing comments — keep them on their own line)
+*-key.json
+secrets/
+.secrets/
+
+# ── Python (backend) ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+.python-version
+
+# ── Node / frontend ──────────────────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+*.tsbuildinfo
+.eslintcache
+coverage/
+playwright-report/
+test-results/
+
+# ── Data / corpus / large assets (never commit user materials) ───────────────
+data/raw/
+data/processed/
+data/ss/
+data/frieren/
+data/kanji/
+# before/after plans of one-off production data repairs (P6: prod data stays out of the repo)
+data/repair-backups/
+*.pdf
+*.pptx
+*.apkg
+reference-data/*.xml
+reference-data/*.gz
+
+# ── Editors / OS ─────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+
+# ── Infra / local state ──────────────────────────────────────────────────────
+*.tfstate
+*.tfstate.*
+.terraform/
+.gcloud/
+
+# ── Agent / tooling local state ──────────────────────────────────────────────
+.claude-flow/
+.benchmarks/
+# personal Claude Code permissions (may hold one-off secrets)
+.claude/settings.local.json

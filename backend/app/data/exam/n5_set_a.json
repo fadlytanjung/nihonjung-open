@@ -1,0 +1,3874 @@
+{
+ "set_version": "n5-a-1",
+ "origin": "Original items written for the owner's private prototype 'Simulasi JLPT N5' (docs/specs/005-exam-practice/prototype). Explanations in Indonesian (`explanation`) and English (`explanation_en`); `{漢字|かんじ}` puts a reading over a kanji run. Readings of the item texts were drafted with fugashi + unidic-lite and checked by hand (spec 005, T005-22). Translations (`meaning_id`, `meaning_en` on each reading, one line per line) were written into the seed during authoring with Claude Code and are not generated at runtime (spec 005, T005-27). Options are listed with the key at `answer`; the bank shuffles them per item.",
+ "items": [
+  {
+   "id": "a-moji_1-01",
+   "mondai": "moji_1",
+   "options": [
+    "かようび",
+    "かようひ",
+    "かよび",
+    "がようび"
+   ],
+   "answer": 0,
+   "prompt": "あしたは [[火曜日]]です。",
+   "explanation": "{火曜日|かようび} (kayoubi) = Selasa. Pengecoh: tanpa う (かよび) atau tenten yang salah (かようひ, がようび).",
+   "explanation_en": "{火曜日|かようび} (kayoubi) = Tuesday. The distractors drop the う (かよび) or get the voicing wrong (かようひ, がようび).",
+   "reading": {
+    "prompt": {
+     "ruby": "あしたは [[{火曜日|かようび}]]です。",
+     "romaji": "ashita wa kayoubi desu.",
+     "meaning_id": "Besok hari Selasa.",
+     "meaning_en": "Tomorrow is Tuesday."
+    },
+    "options": [
+     {
+      "ruby": "かようび",
+      "romaji": "kayoubi",
+      "meaning_id": "Selasa",
+      "meaning_en": "Tuesday"
+     },
+     {
+      "ruby": "かようひ",
+      "romaji": "kayouhi"
+     },
+     {
+      "ruby": "かよび",
+      "romaji": "kayobi"
+     },
+     {
+      "ruby": "がようび",
+      "romaji": "gayoubi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_1-02",
+   "mondai": "moji_1",
+   "options": [
+    "ろっぴゃく",
+    "ろくひゃく",
+    "ろっひゃく",
+    "ろくびゃく"
+   ],
+   "answer": 0,
+   "prompt": "[[六百]]円の 本を かいました。",
+   "explanation": "{六百|ろっぴゃく} (roppyaku) = 600: ろく + ひゃく berubah jadi ろっ + ぴゃく.",
+   "explanation_en": "{六百|ろっぴゃく} (roppyaku) = 600: ろく + ひゃく becomes ろっ + ぴゃく.",
+   "reading": {
+    "prompt": {
+     "ruby": "[[{六百|ろっぴゃく}]]{円|えん}の {本|ほん}を かいました。",
+     "romaji": "roppyaku-en no hon o kaimashita.",
+     "meaning_id": "Saya membeli buku seharga 600 yen.",
+     "meaning_en": "I bought a 600-yen book."
+    },
+    "options": [
+     {
+      "ruby": "ろっぴゃく",
+      "romaji": "roppyaku",
+      "meaning_id": "enam ratus",
+      "meaning_en": "six hundred"
+     },
+     {
+      "ruby": "ろくひゃく",
+      "romaji": "rokuhyaku"
+     },
+     {
+      "ruby": "ろっひゃく",
+      "romaji": "rohhyaku"
+     },
+     {
+      "ruby": "ろくびゃく",
+      "romaji": "rokubyaku"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_1-03",
+   "mondai": "moji_1",
+   "options": [
+    "かわ",
+    "やま",
+    "いけ",
+    "うみ"
+   ],
+   "answer": 0,
+   "prompt": "この [[川]]は とても きれいです。",
+   "explanation": "{川|かわ} (kawa) = sungai. {山|やま} (yama) = gunung, いけ = kolam, うみ = laut.",
+   "explanation_en": "{川|かわ} (kawa) = river. {山|やま} (yama) = mountain, いけ = pond, うみ = sea.",
+   "reading": {
+    "prompt": {
+     "ruby": "この [[{川|かわ}]]は とても きれいです。",
+     "romaji": "kono kawa wa totemo kirei desu.",
+     "meaning_id": "Sungai ini sangat bersih.",
+     "meaning_en": "This river is very clean."
+    },
+    "options": [
+     {
+      "ruby": "かわ",
+      "romaji": "kawa",
+      "meaning_id": "sungai",
+      "meaning_en": "river"
+     },
+     {
+      "ruby": "やま",
+      "romaji": "yama"
+     },
+     {
+      "ruby": "いけ",
+      "romaji": "ike"
+     },
+     {
+      "ruby": "うみ",
+      "romaji": "umi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_1-04",
+   "mondai": "moji_1",
+   "options": [
+    "がいこく",
+    "かいこく",
+    "がいごく",
+    "そとくに"
+   ],
+   "answer": 0,
+   "prompt": "[[外国]]へ いきたいです。",
+   "explanation": "{外国|がいこく} (gaikoku) = luar negeri. Di sini {外|がい} dibaca がい, bukan そと.",
+   "explanation_en": "{外国|がいこく} (gaikoku) = a foreign country. Here {外|がい} is read がい, not そと.",
+   "reading": {
+    "prompt": {
+     "ruby": "[[{外国|がいこく}]]へ いきたいです。",
+     "romaji": "gaikoku e ikitai desu.",
+     "meaning_id": "Saya ingin pergi ke luar negeri.",
+     "meaning_en": "I want to go abroad."
+    },
+    "options": [
+     {
+      "ruby": "がいこく",
+      "romaji": "gaikoku",
+      "meaning_id": "luar negeri",
+      "meaning_en": "foreign country"
+     },
+     {
+      "ruby": "かいこく",
+      "romaji": "kaikoku"
+     },
+     {
+      "ruby": "がいごく",
+      "romaji": "gaigoku"
+     },
+     {
+      "ruby": "そとくに",
+      "romaji": "sotokuni"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_1-05",
+   "mondai": "moji_1",
+   "options": [
+    "はいって",
+    "いって",
+    "いりって",
+    "はいて"
+   ],
+   "answer": 0,
+   "prompt": "へやに [[入って]] ください。",
+   "explanation": "{入|はい}る (hairu) = masuk → {入|はい}って (haitte). いって adalah {行|い}って (pergi) atau {言|い}って (berkata).",
+   "explanation_en": "{入|はい}る (hairu) = to enter → {入|はい}って (haitte). いって is {行|い}って (go) or {言|い}って (say).",
+   "reading": {
+    "prompt": {
+     "ruby": "へやに [[{入|はい}って]] ください。",
+     "romaji": "heya ni haitte kudasai.",
+     "meaning_id": "Silakan masuk ke kamar.",
+     "meaning_en": "Please come into the room."
+    },
+    "options": [
+     {
+      "ruby": "はいって",
+      "romaji": "haitte",
+      "meaning_id": "masuk (bentuk -て dari はいる)",
+      "meaning_en": "enter (-て form of はいる)"
+     },
+     {
+      "ruby": "いって",
+      "romaji": "itte"
+     },
+     {
+      "ruby": "いりって",
+      "romaji": "iritte"
+     },
+     {
+      "ruby": "はいて",
+      "romaji": "haite"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_1-06",
+   "mondai": "moji_1",
+   "options": [
+    "はつか",
+    "にじゅうにち",
+    "ふつか",
+    "はつにち"
+   ],
+   "answer": 0,
+   "prompt": "[[二十日]]に あいましょう。",
+   "explanation": "{二十日|はつか} (hatsuka) = tanggal 20, bacaan khusus. {二日|ふつか} (futsuka) = tanggal 2.",
+   "explanation_en": "{二十日|はつか} (hatsuka) = the 20th, a special reading. {二日|ふつか} (futsuka) = the 2nd.",
+   "reading": {
+    "prompt": {
+     "ruby": "[[{二十日|はつか}]]に あいましょう。",
+     "romaji": "hatsuka ni aimashou.",
+     "meaning_id": "Mari bertemu tanggal 20.",
+     "meaning_en": "Let's meet on the 20th."
+    },
+    "options": [
+     {
+      "ruby": "はつか",
+      "romaji": "hatsuka",
+      "meaning_id": "tanggal 20",
+      "meaning_en": "the 20th (of the month)"
+     },
+     {
+      "ruby": "にじゅうにち",
+      "romaji": "nijuunichi"
+     },
+     {
+      "ruby": "ふつか",
+      "romaji": "futsuka"
+     },
+     {
+      "ruby": "はつにち",
+      "romaji": "hatsunichi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_1-07",
+   "mondai": "moji_1",
+   "options": [
+    "きたぐち",
+    "きたくち",
+    "ほくぐち",
+    "にしぐち"
+   ],
+   "answer": 0,
+   "prompt": "えきの [[北口]]で まって います。",
+   "explanation": "{北口|きたぐち} (kitaguchi) = pintu utara: くち berubah jadi ぐち. {西口|にしぐち} (nishiguchi) = pintu barat.",
+   "explanation_en": "{北口|きたぐち} (kitaguchi) = the north exit: くち becomes ぐち. {西口|にしぐち} (nishiguchi) = the west exit.",
+   "reading": {
+    "prompt": {
+     "ruby": "えきの [[{北口|きたぐち}]]で まって います。",
+     "romaji": "eki no kitaguchi de matte imasu.",
+     "meaning_id": "Saya menunggu di pintu utara stasiun.",
+     "meaning_en": "I'm waiting at the north exit of the station."
+    },
+    "options": [
+     {
+      "ruby": "きたぐち",
+      "romaji": "kitaguchi",
+      "meaning_id": "pintu utara",
+      "meaning_en": "north exit"
+     },
+     {
+      "ruby": "きたくち",
+      "romaji": "kitakuchi"
+     },
+     {
+      "ruby": "ほくぐち",
+      "romaji": "hokuguchi"
+     },
+     {
+      "ruby": "にしぐち",
+      "romaji": "nishiguchi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_2-01",
+   "mondai": "moji_2",
+   "options": [
+    "右",
+    "石",
+    "左",
+    "古"
+   ],
+   "answer": 0,
+   "prompt": "つぎの かどを [[みぎ]]に まがって ください。",
+   "explanation": "みぎ (migi) = {右|みぎ} (kanan). {石|いし} (batu) dan {左|ひだり} (kiri) mirip bentuknya.",
+   "explanation_en": "みぎ (migi) = {右|みぎ} (right). {石|いし} (stone) and {左|ひだり} (left) look similar.",
+   "reading": {
+    "prompt": {
+     "ruby": "つぎの かどを [[みぎ]]に まがって ください。",
+     "romaji": "tsugi no kado o migi ni magatte kudasai.",
+     "meaning_id": "Silakan belok kanan di tikungan berikutnya.",
+     "meaning_en": "Please turn right at the next corner."
+    },
+    "options": [
+     {
+      "ruby": "{右|みぎ}",
+      "romaji": "migi",
+      "meaning_id": "kanan",
+      "meaning_en": "right"
+     },
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": "a-moji_2-02",
+   "mondai": "moji_2",
+   "options": [
+    "テレビ",
+    "テルビ",
+    "チレビ",
+    "テレピ"
+   ],
+   "answer": 0,
+   "prompt": "よる [[てれび]]を みます。",
+   "explanation": "てれび (terebi) ditulis テレビ. Perhatikan ビ (bi) vs ピ (pi), dan テ (te) vs チ (chi).",
+   "explanation_en": "てれび (terebi) is written テレビ. Watch ビ (bi) vs ピ (pi), and テ (te) vs チ (chi).",
+   "reading": {
+    "prompt": {
+     "ruby": "よる [[てれび]]を みます。",
+     "romaji": "yoru terebi o mimasu.",
+     "meaning_id": "Saya menonton TV pada malam hari.",
+     "meaning_en": "I watch TV in the evening."
+    },
+    "options": [
+     {
+      "ruby": "テレビ",
+      "romaji": "terebi",
+      "meaning_id": "televisi",
+      "meaning_en": "television"
+     },
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": "a-moji_2-03",
+   "mondai": "moji_2",
+   "options": [
+    "休み",
+    "体み",
+    "本み",
+    "木み"
+   ],
+   "answer": 0,
+   "prompt": "きのう がっこうを [[やすみ]]ました。",
+   "explanation": "やすむ (yasumu) = {休|やす}む (libur, istirahat). {体|からだ} (badan) beda satu garis.",
+   "explanation_en": "やすむ (yasumu) = {休|やす}む (to rest, take a day off). {体|からだ} (body) differs by one stroke.",
+   "reading": {
+    "prompt": {
+     "ruby": "きのう がっこうを [[やすみ]]ました。",
+     "romaji": "kinou gakkou o yasumimashita.",
+     "meaning_id": "Kemarin saya tidak masuk sekolah.",
+     "meaning_en": "I was absent from school yesterday."
+    },
+    "options": [
+     {
+      "ruby": "{休|やす}み",
+      "romaji": "yasumi",
+      "meaning_id": "libur, istirahat",
+      "meaning_en": "rest, day off"
+     },
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": "a-moji_2-04",
+   "mondai": "moji_2",
+   "options": [
+    "午後",
+    "牛後",
+    "午役",
+    "牛役"
+   ],
+   "answer": 0,
+   "prompt": "[[ごご]] 三じに かえります。",
+   "explanation": "ごご (gogo) = {午後|ごご} (siang/sore). {牛|うし} (sapi) punya garis yang tembus ke atas.",
+   "explanation_en": "ごご (gogo) = {午後|ごご} (afternoon, p.m.). {牛|うし} (cow) has a stroke that goes through the top.",
+   "reading": {
+    "prompt": {
+     "ruby": "[[ごご]] {三|さん}じに かえります。",
+     "romaji": "gogo sanji ni kaerimasu.",
+     "meaning_id": "Saya pulang jam 3 sore.",
+     "meaning_en": "I'll go home at 3 p.m."
+    },
+    "options": [
+     {
+      "ruby": "{午後|ごご}",
+      "romaji": "gogo",
+      "meaning_id": "siang, sore (p.m.)",
+      "meaning_en": "afternoon, p.m."
+     },
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": "a-moji_2-05",
+   "mondai": "moji_2",
+   "options": [
+    "新聞",
+    "新間",
+    "親聞",
+    "新問"
+   ],
+   "answer": 0,
+   "prompt": "あさ [[しんぶん]]を よみます。",
+   "explanation": "しんぶん (shinbun) = {新聞|しんぶん} (koran); {聞|ぶん} punya {耳|みみ} di dalamnya. {間|あいだ} = antara, {問|もん} = soal.",
+   "explanation_en": "しんぶん (shinbun) = {新聞|しんぶん} (newspaper); {聞|ぶん} has {耳|みみ} (ear) inside. {間|あいだ} = between, {問|もん} = question.",
+   "reading": {
+    "prompt": {
+     "ruby": "あさ [[しんぶん]]を よみます。",
+     "romaji": "asa shinbun o yomimasu.",
+     "meaning_id": "Saya membaca koran pada pagi hari.",
+     "meaning_en": "I read the newspaper in the morning."
+    },
+    "options": [
+     {
+      "ruby": "{新聞|しんぶん}",
+      "romaji": "shinbun",
+      "meaning_id": "koran",
+      "meaning_en": "newspaper"
+     },
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": "a-moji_3-01",
+   "mondai": "moji_3",
+   "options": [
+    "しめて",
+    "けして",
+    "あけて",
+    "きって"
+   ],
+   "answer": 0,
+   "prompt": "さむいですから、まどを（　　）ください。",
+   "explanation": "まどを しめる (mado o shimeru) = menutup jendela. けす (kesu) = mematikan (lampu), あける (akeru) = membuka.",
+   "explanation_en": "まどを しめる (mado o shimeru) = close the window. けす (kesu) = turn off (a light), あける (akeru) = open.",
+   "reading": {
+    "prompt": {
+     "ruby": "さむいですから、まどを（　　）ください。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "さむいですから、まどを しめて ください。",
+     "romaji": "samui desu kara, mado o shimete kudasai.",
+     "meaning_id": "Karena dingin, tolong tutup jendelanya.",
+     "meaning_en": "It's cold, so please close the window."
+    },
+    "options": [
+     {
+      "ruby": "しめて",
+      "romaji": "shimete",
+      "meaning_id": "menutup",
+      "meaning_en": "close"
+     },
+     {
+      "ruby": "けして",
+      "romaji": "keshite",
+      "meaning_id": "mematikan",
+      "meaning_en": "turn off"
+     },
+     {
+      "ruby": "あけて",
+      "romaji": "akete",
+      "meaning_id": "membuka",
+      "meaning_en": "open"
+     },
+     {
+      "ruby": "きって",
+      "romaji": "kitte",
+      "meaning_id": "memotong",
+      "meaning_en": "cut"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_3-02",
+   "mondai": "moji_3",
+   "options": [
+    "いくつ",
+    "いくら",
+    "どれ",
+    "どこ"
+   ],
+   "answer": 0,
+   "prompt": "コーヒーに さとうを（　　）いれますか。",
+   "explanation": "いくつ (ikutsu) = berapa buah. いくら (ikura) = berapa harganya.",
+   "explanation_en": "いくつ (ikutsu) = how many. いくら (ikura) = how much does it cost.",
+   "reading": {
+    "prompt": {
+     "ruby": "コーヒーに さとうを（　　）いれますか。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "コーヒーに さとうを いくつ いれますか。",
+     "romaji": "koohii ni satou o ikutsu iremasu ka.",
+     "meaning_id": "Berapa (potong) gula yang Anda masukkan ke kopi?",
+     "meaning_en": "How many sugar cubes do you put in your coffee?"
+    },
+    "options": [
+     {
+      "ruby": "いくつ",
+      "romaji": "ikutsu",
+      "meaning_id": "berapa buah",
+      "meaning_en": "how many"
+     },
+     {
+      "ruby": "いくら",
+      "romaji": "ikura",
+      "meaning_id": "berapa harganya",
+      "meaning_en": "how much (price)"
+     },
+     {
+      "ruby": "どれ",
+      "romaji": "dore",
+      "meaning_id": "yang mana",
+      "meaning_en": "which one"
+     },
+     {
+      "ruby": "どこ",
+      "romaji": "doko",
+      "meaning_id": "di mana",
+      "meaning_en": "where"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_3-03",
+   "mondai": "moji_3",
+   "options": [
+    "みがきます",
+    "あらいます",
+    "はきます",
+    "かぶります"
+   ],
+   "answer": 0,
+   "prompt": "わたしは まいあさ はを（　　）。",
+   "explanation": "はを みがく (ha o migaku) = menggosok gigi. かおを あらう (kao o arau) = mencuci muka.",
+   "explanation_en": "はを みがく (ha o migaku) = brush your teeth. かおを あらう (kao o arau) = wash your face.",
+   "reading": {
+    "prompt": {
+     "ruby": "わたしは まいあさ はを（　　）。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "わたしは まいあさ はを みがきます。",
+     "romaji": "watashi wa maiasa ha o migakimasu.",
+     "meaning_id": "Saya menggosok gigi setiap pagi.",
+     "meaning_en": "I brush my teeth every morning."
+    },
+    "options": [
+     {
+      "ruby": "みがきます",
+      "romaji": "migakimasu",
+      "meaning_id": "menggosok",
+      "meaning_en": "brush, polish"
+     },
+     {
+      "ruby": "あらいます",
+      "romaji": "araimasu",
+      "meaning_id": "mencuci",
+      "meaning_en": "wash"
+     },
+     {
+      "ruby": "はきます",
+      "romaji": "hakimasu",
+      "meaning_id": "memakai (sepatu, celana)",
+      "meaning_en": "put on (shoes, trousers)"
+     },
+     {
+      "ruby": "かぶります",
+      "romaji": "kaburimasu",
+      "meaning_id": "memakai (topi)",
+      "meaning_en": "put on (a hat)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_3-04",
+   "mondai": "moji_3",
+   "options": [
+    "やすい",
+    "たかい",
+    "おもい",
+    "ひろい"
+   ],
+   "answer": 0,
+   "prompt": "この みせの りんごは（　　）です。ひとつ 50円です。",
+   "explanation": "50{円|えん} per buah itu やすい (yasui) = murah. たかい (takai) = mahal.",
+   "explanation_en": "50{円|えん} each is やすい (yasui) = cheap. たかい (takai) = expensive.",
+   "reading": {
+    "prompt": {
+     "ruby": "この みせの りんごは（　　）です。ひとつ 50{円|えん}です。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "この みせの りんごは やすいです。ひとつ 50{円|えん}です。",
+     "romaji": "kono mise no ringo wa yasui desu. hitotsu 50-en desu.",
+     "meaning_id": "Apel di toko ini murah. Satu buahnya 50 yen.",
+     "meaning_en": "The apples at this shop are cheap. They're 50 yen each."
+    },
+    "options": [
+     {
+      "ruby": "やすい",
+      "romaji": "yasui",
+      "meaning_id": "murah",
+      "meaning_en": "cheap"
+     },
+     {
+      "ruby": "たかい",
+      "romaji": "takai",
+      "meaning_id": "mahal; tinggi",
+      "meaning_en": "expensive; tall"
+     },
+     {
+      "ruby": "おもい",
+      "romaji": "omoi",
+      "meaning_id": "berat",
+      "meaning_en": "heavy"
+     },
+     {
+      "ruby": "ひろい",
+      "romaji": "hiroi",
+      "meaning_id": "luas",
+      "meaning_en": "spacious"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_3-05",
+   "mondai": "moji_3",
+   "options": [
+    "ちかてつ",
+    "しょくどう",
+    "ぎんこう",
+    "としょかん"
+   ],
+   "answer": 0,
+   "prompt": "えきまで（　　）で いきます。",
+   "explanation": "Alat transportasi + で: ちかてつで (chikatetsu de) = naik kereta bawah tanah.",
+   "explanation_en": "A means of transport takes で: ちかてつで (chikatetsu de) = by subway.",
+   "reading": {
+    "prompt": {
+     "ruby": "えきまで（　　）で いきます。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "えきまで ちかてつで いきます。",
+     "romaji": "eki made chikatetsu de ikimasu.",
+     "meaning_id": "Saya pergi ke stasiun naik kereta bawah tanah.",
+     "meaning_en": "I go to the station by subway."
+    },
+    "options": [
+     {
+      "ruby": "ちかてつ",
+      "romaji": "chikatetsu",
+      "meaning_id": "kereta bawah tanah",
+      "meaning_en": "subway"
+     },
+     {
+      "ruby": "しょくどう",
+      "romaji": "shokudou",
+      "meaning_id": "kantin, ruang makan",
+      "meaning_en": "cafeteria, dining hall"
+     },
+     {
+      "ruby": "ぎんこう",
+      "romaji": "ginkou",
+      "meaning_id": "bank",
+      "meaning_en": "bank"
+     },
+     {
+      "ruby": "としょかん",
+      "romaji": "toshokan",
+      "meaning_id": "perpustakaan",
+      "meaning_en": "library"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_3-06",
+   "mondai": "moji_3",
+   "options": [
+    "かぜ",
+    "あめ",
+    "くすり",
+    "びょうき"
+   ],
+   "answer": 0,
+   "prompt": "きのうは（　　）を ひいて、がっこうを やすみました。",
+   "explanation": "かぜを ひく (kaze o hiku) = masuk angin, pilek. くすりを のむ (kusuri o nomu) = minum obat.",
+   "explanation_en": "かぜを ひく (kaze o hiku) = catch a cold. くすりを のむ (kusuri o nomu) = take medicine.",
+   "reading": {
+    "prompt": {
+     "ruby": "きのうは（　　）を ひいて、がっこうを やすみました。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "きのうは かぜを ひいて、がっこうを やすみました。",
+     "romaji": "kinou wa kaze o hiite, gakkou o yasumimashita.",
+     "meaning_id": "Kemarin saya masuk angin, jadi tidak masuk sekolah.",
+     "meaning_en": "Yesterday I caught a cold and stayed home from school."
+    },
+    "options": [
+     {
+      "ruby": "かぜ",
+      "romaji": "kaze",
+      "meaning_id": "masuk angin, pilek; angin",
+      "meaning_en": "a cold; wind"
+     },
+     {
+      "ruby": "あめ",
+      "romaji": "ame",
+      "meaning_id": "hujan",
+      "meaning_en": "rain"
+     },
+     {
+      "ruby": "くすり",
+      "romaji": "kusuri",
+      "meaning_id": "obat",
+      "meaning_en": "medicine"
+     },
+     {
+      "ruby": "びょうき",
+      "romaji": "byouki",
+      "meaning_id": "sakit, penyakit",
+      "meaning_en": "illness"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_4-01",
+   "mondai": "moji_4",
+   "options": [
+    "あの 人は ちちの いもうとです。",
+    "あの 人は ちちの おとうとです。",
+    "あの 人は ははの おかあさんです。",
+    "あの 人は ははの あにです。"
+   ],
+   "answer": 0,
+   "prompt": "[[あの 人は おばです。]]",
+   "explanation": "おば (oba) = bibi: saudara perempuan orang tua, misalnya ちちの いもうと (adik perempuan ayah).",
+   "explanation_en": "おば (oba) = aunt: a parent's sister, for example ちちの いもうと (father's younger sister).",
+   "reading": {
+    "prompt": {
+     "ruby": "[[あの {人|ひと}は おばです。]]",
+     "romaji": "ano hito wa oba desu.",
+     "meaning_id": "Orang itu bibi saya.",
+     "meaning_en": "That person is my aunt."
+    },
+    "options": [
+     {
+      "ruby": "あの {人|ひと}は ちちの いもうとです。",
+      "romaji": "ano hito wa chichi no imouto desu.",
+      "meaning_id": "Orang itu adik perempuan ayah saya.",
+      "meaning_en": "That person is my father's younger sister."
+     },
+     {
+      "ruby": "あの {人|ひと}は ちちの おとうとです。",
+      "romaji": "ano hito wa chichi no otouto desu.",
+      "meaning_id": "Orang itu adik laki-laki ayah saya.",
+      "meaning_en": "That person is my father's younger brother."
+     },
+     {
+      "ruby": "あの {人|ひと}は ははの おかあさんです。",
+      "romaji": "ano hito wa haha no okaasan desu.",
+      "meaning_id": "Orang itu ibu dari ibu saya.",
+      "meaning_en": "That person is my mother's mother."
+     },
+     {
+      "ruby": "あの {人|ひと}は ははの あにです。",
+      "romaji": "ano hito wa haha no ani desu.",
+      "meaning_id": "Orang itu kakak laki-laki ibu saya.",
+      "meaning_en": "That person is my mother's older brother."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_4-02",
+   "mondai": "moji_4",
+   "options": [
+    "この へやは あかるくないです。",
+    "この へやは ひろくないです。",
+    "この へやは きれいじゃないです。",
+    "この へやは しずかじゃないです。"
+   ],
+   "answer": 0,
+   "prompt": "[[この へやは くらいです。]]",
+   "explanation": "くらい (kurai, gelap) = あかるくない (akarukunai, tidak terang).",
+   "explanation_en": "くらい (kurai, dark) = あかるくない (akarukunai, not bright).",
+   "reading": {
+    "prompt": {
+     "ruby": "[[この へやは くらいです。]]",
+     "romaji": "kono heya wa kurai desu.",
+     "meaning_id": "Kamar ini gelap.",
+     "meaning_en": "This room is dark."
+    },
+    "options": [
+     {
+      "ruby": "この へやは あかるくないです。",
+      "romaji": "kono heya wa akarukunai desu.",
+      "meaning_id": "Kamar ini tidak terang.",
+      "meaning_en": "This room is not bright."
+     },
+     {
+      "ruby": "この へやは ひろくないです。",
+      "romaji": "kono heya wa hirokunai desu.",
+      "meaning_id": "Kamar ini tidak luas.",
+      "meaning_en": "This room is not spacious."
+     },
+     {
+      "ruby": "この へやは きれいじゃないです。",
+      "romaji": "kono heya wa kireijanai desu.",
+      "meaning_id": "Kamar ini tidak bersih.",
+      "meaning_en": "This room is not clean."
+     },
+     {
+      "ruby": "この へやは しずかじゃないです。",
+      "romaji": "kono heya wa shizukajanai desu.",
+      "meaning_id": "Kamar ini tidak tenang.",
+      "meaning_en": "This room is not quiet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-moji_4-03",
+   "mondai": "moji_4",
+   "options": [
+    "きょうは いそがしくないです。",
+    "きょうは いそがしいです。",
+    "きょうは やすみじゃないです。",
+    "きょうは しごとが たくさん あります。"
+   ],
+   "answer": 0,
+   "prompt": "[[きょうは ひまです。]]",
+   "explanation": "ひま (hima) = senggang = いそがしくない (isogashikunai, tidak sibuk).",
+   "explanation_en": "ひま (hima) = free = いそがしくない (isogashikunai, not busy).",
+   "reading": {
+    "prompt": {
+     "ruby": "[[きょうは ひまです。]]",
+     "romaji": "kyou wa hima desu.",
+     "meaning_id": "Hari ini saya senggang.",
+     "meaning_en": "I'm free today."
+    },
+    "options": [
+     {
+      "ruby": "きょうは いそがしくないです。",
+      "romaji": "kyou wa isogashikunai desu.",
+      "meaning_id": "Hari ini saya tidak sibuk.",
+      "meaning_en": "I'm not busy today."
+     },
+     {
+      "ruby": "きょうは いそがしいです。",
+      "romaji": "kyou wa isogashii desu.",
+      "meaning_id": "Hari ini saya sibuk.",
+      "meaning_en": "I'm busy today."
+     },
+     {
+      "ruby": "きょうは やすみじゃないです。",
+      "romaji": "kyou wa yasumijanai desu.",
+      "meaning_id": "Hari ini bukan hari libur.",
+      "meaning_en": "Today is not a day off."
+     },
+     {
+      "ruby": "きょうは しごとが たくさん あります。",
+      "romaji": "kyou wa shigoto ga takusan arimasu.",
+      "meaning_id": "Hari ini pekerjaan saya banyak.",
+      "meaning_en": "I have a lot of work today."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-01",
+   "mondai": "bunpou_1",
+   "options": [
+    "に",
+    "で",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "prompt": "わたしは 毎朝 7時（　　）おきます。",
+   "explanation": "Jam tertentu + に: 7{時|じ}に (shichi-ji ni) = pada jam 7.",
+   "explanation_en": "A clock time takes に: 7{時|じ}に (shichi-ji ni) = at 7 o'clock.",
+   "reading": {
+    "prompt": {
+     "ruby": "わたしは {毎朝|まいあさ} 7{時|じ}（　　）おきます。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "わたしは {毎朝|まいあさ} 7{時|じ}に おきます。",
+     "romaji": "watashi wa maiasa 7-ji ni okimasu.",
+     "meaning_id": "Saya bangun jam 7 setiap pagi.",
+     "meaning_en": "I get up at 7 every morning."
+    },
+    "options": [
+     {
+      "ruby": "に",
+      "romaji": "ni"
+     },
+     {
+      "ruby": "で",
+      "romaji": "de"
+     },
+     {
+      "ruby": "を",
+      "romaji": "o"
+     },
+     {
+      "ruby": "が",
+      "romaji": "ga"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-02",
+   "mondai": "bunpou_1",
+   "options": [
+    "で",
+    "に",
+    "へ",
+    "を"
+   ],
+   "answer": 0,
+   "prompt": "としょかん（　　）べんきょうします。",
+   "explanation": "Tempat melakukan kegiatan + で: としょかんで (toshokan de) = di perpustakaan.",
+   "explanation_en": "The place where you do something takes で: としょかんで (toshokan de) = at the library.",
+   "reading": {
+    "prompt": {
+     "ruby": "としょかん（　　）べんきょうします。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "としょかんで べんきょうします。",
+     "romaji": "toshokan de benkyou shimasu.",
+     "meaning_id": "Saya belajar di perpustakaan.",
+     "meaning_en": "I study at the library."
+    },
+    "options": [
+     {
+      "ruby": "で",
+      "romaji": "de"
+     },
+     {
+      "ruby": "に",
+      "romaji": "ni"
+     },
+     {
+      "ruby": "へ",
+      "romaji": "e"
+     },
+     {
+      "ruby": "を",
+      "romaji": "o"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-03",
+   "mondai": "bunpou_1",
+   "options": [
+    "が",
+    "を",
+    "で",
+    "に"
+   ],
+   "answer": 0,
+   "prompt": "わたしは 犬（　　）すきです。",
+   "explanation": "すき, きらい, じょうず, わかる memakai が: {犬|いぬ}が すきです (inu ga suki desu) = saya suka anjing.",
+   "explanation_en": "すき, きらい, じょうず and わかる take が: {犬|いぬ}が すきです (inu ga suki desu) = I like dogs.",
+   "reading": {
+    "prompt": {
+     "ruby": "わたしは {犬|いぬ}（　　）すきです。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "わたしは {犬|いぬ}が すきです。",
+     "romaji": "watashi wa inu ga suki desu.",
+     "meaning_id": "Saya suka anjing.",
+     "meaning_en": "I like dogs."
+    },
+    "options": [
+     {
+      "ruby": "が",
+      "romaji": "ga"
+     },
+     {
+      "ruby": "を",
+      "romaji": "o"
+     },
+     {
+      "ruby": "で",
+      "romaji": "de"
+     },
+     {
+      "ruby": "に",
+      "romaji": "ni"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-04",
+   "mondai": "bunpou_1",
+   "options": [
+    "を",
+    "で",
+    "に",
+    "が"
+   ],
+   "answer": 0,
+   "prompt": "あの はし（　　）わたって ください。",
+   "explanation": "Tempat yang dilewati + を: はしを わたる (hashi o wataru) = menyeberangi jembatan.",
+   "explanation_en": "A place you go across takes を: はしを わたる (hashi o wataru) = cross the bridge.",
+   "reading": {
+    "prompt": {
+     "ruby": "あの はし（　　）わたって ください。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "あの はしを わたって ください。",
+     "romaji": "ano hashi o watatte kudasai.",
+     "meaning_id": "Tolong seberangi jembatan itu.",
+     "meaning_en": "Please cross that bridge."
+    },
+    "options": [
+     {
+      "ruby": "を",
+      "romaji": "o"
+     },
+     {
+      "ruby": "で",
+      "romaji": "de"
+     },
+     {
+      "ruby": "に",
+      "romaji": "ni"
+     },
+     {
+      "ruby": "が",
+      "romaji": "ga"
+     }
+    ]
+   },
+   "previous_prompts": [
+    "あの はしを（　　）わたって ください。"
+   ]
+  },
+  {
+   "id": "a-bunpou_1-05",
+   "mondai": "bunpou_1",
+   "options": [
+    "より",
+    "ほど",
+    "から",
+    "まで"
+   ],
+   "answer": 0,
+   "prompt": "あには わたし（　　）せが たかいです。",
+   "explanation": "A は B より ～ = A lebih ～ daripada B: わたしより せが たかい (watashi yori se ga takai) = lebih tinggi daripada saya.",
+   "explanation_en": "A は B より ～ = A is more ～ than B: わたしより せが たかい (watashi yori se ga takai) = taller than me.",
+   "reading": {
+    "prompt": {
+     "ruby": "あには わたし（　　）せが たかいです。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "あには わたしより せが たかいです。",
+     "romaji": "ani wa watashi yori se ga takai desu.",
+     "meaning_id": "Kakak laki-laki saya lebih tinggi daripada saya.",
+     "meaning_en": "My older brother is taller than me."
+    },
+    "options": [
+     {
+      "ruby": "より",
+      "romaji": "yori"
+     },
+     {
+      "ruby": "ほど",
+      "romaji": "hodo"
+     },
+     {
+      "ruby": "から",
+      "romaji": "kara"
+     },
+     {
+      "ruby": "まで",
+      "romaji": "made"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-06",
+   "mondai": "bunpou_1",
+   "options": [
+    "見ましょう",
+    "見ました",
+    "見ません",
+    "見ませんでした"
+   ],
+   "answer": 0,
+   "prompt": "A「いっしょに えいがを 見ませんか。」\nB「ええ、（　　）。」",
+   "explanation": "Menerima ajakan ～ませんか dengan ～ましょう: {見|み}ましょう (mimashou) = ayo nonton.",
+   "explanation_en": "Accept an invitation (～ませんか) with ～ましょう: {見|み}ましょう (mimashou) = let's watch it.",
+   "reading": {
+    "prompt": {
+     "ruby": "A「いっしょに えいがを {見|み}ませんか。」\nB「ええ、（　　）。」",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "A「いっしょに えいがを {見|み}ませんか。」\nB「ええ、{見|み}ましょう。」",
+     "romaji": "A \"issho ni eiga o mimasen ka.\"\nB \"ee, mimashou.\"",
+     "meaning_id": "A: “Mau menonton film bersama?”\nB: “Ya, ayo kita tonton.”",
+     "meaning_en": "A: “Would you like to see a movie together?”\nB: “Yes, let's.”"
+    },
+    "options": [
+     {
+      "ruby": "{見|み}ましょう",
+      "romaji": "mimashou"
+     },
+     {
+      "ruby": "{見|み}ました",
+      "romaji": "mimashita"
+     },
+     {
+      "ruby": "{見|み}ません",
+      "romaji": "mimasen"
+     },
+     {
+      "ruby": "{見|み}ませんでした",
+      "romaji": "mimasen deshita"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-07",
+   "mondai": "bunpou_1",
+   "options": [
+    "とって",
+    "とりて",
+    "とった",
+    "とる"
+   ],
+   "answer": 0,
+   "prompt": "すみません、しおを（　　）ください。",
+   "explanation": "とる → とって (totte): bentuk て kata kerja golongan 1 berakhiran ～る menjadi ～って.",
+   "explanation_en": "とる → とって (totte): group 1 verbs ending in ～る make their て-form with ～って.",
+   "reading": {
+    "prompt": {
+     "ruby": "すみません、しおを（　　）ください。",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "すみません、しおを とって ください。",
+     "romaji": "sumimasen, shio o totte kudasai.",
+     "meaning_id": "Permisi, tolong ambilkan garamnya.",
+     "meaning_en": "Excuse me, please pass the salt."
+    },
+    "options": [
+     {
+      "ruby": "とって",
+      "romaji": "totte"
+     },
+     {
+      "ruby": "とりて",
+      "romaji": "torite"
+     },
+     {
+      "ruby": "とった",
+      "romaji": "totta"
+     },
+     {
+      "ruby": "とる",
+      "romaji": "toru"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-08",
+   "mondai": "bunpou_1",
+   "options": [
+    "いくら",
+    "いくつ",
+    "どれ",
+    "なに"
+   ],
+   "answer": 0,
+   "prompt": "A「この かばんは（　　）ですか。」\nB「3000円です。」",
+   "explanation": "Menanyakan harga: いくら (ikura). いくつ (ikutsu) = berapa buah.",
+   "explanation_en": "To ask a price: いくら (ikura). いくつ (ikutsu) = how many.",
+   "reading": {
+    "prompt": {
+     "ruby": "A「この かばんは（　　）ですか。」\nB「3000{円|えん}です。」",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "A「この かばんは いくらですか。」\nB「3000{円|えん}です。」",
+     "romaji": "A \"kono kaban wa ikura desu ka.\"\nB \"3000-en desu.\"",
+     "meaning_id": "A: “Tas ini berapa harganya?”\nB: “3000 yen.”",
+     "meaning_en": "A: “How much is this bag?”\nB: “It's 3,000 yen.”"
+    },
+    "options": [
+     {
+      "ruby": "いくら",
+      "romaji": "ikura"
+     },
+     {
+      "ruby": "いくつ",
+      "romaji": "ikutsu"
+     },
+     {
+      "ruby": "どれ",
+      "romaji": "dore"
+     },
+     {
+      "ruby": "なに",
+      "romaji": "nani"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_1-09",
+   "mondai": "bunpou_1",
+   "options": [
+    "まだ",
+    "もう",
+    "よく",
+    "すこし"
+   ],
+   "answer": 0,
+   "prompt": "A「もう ひるごはんを 食べましたか。」\nB「いいえ、（　　）食べて いません。」",
+   "explanation": "Belum = まだ ～て いません (mada ～te imasen). もう (mou) = sudah.",
+   "explanation_en": "Not yet = まだ ～て いません (mada ～te imasen). もう (mou) = already.",
+   "reading": {
+    "prompt": {
+     "ruby": "A「もう ひるごはんを {食|た}べましたか。」\nB「いいえ、（　　）{食|た}べて いません。」",
+     "romaji": null
+    },
+    "sentence": {
+     "ruby": "A「もう ひるごはんを {食|た}べましたか。」\nB「いいえ、まだ {食|た}べて いません。」",
+     "romaji": "A \"mou hirugohan o tabemashita ka.\"\nB \"iie, mada tabete imasen.\"",
+     "meaning_id": "A: “Sudah makan siang?”\nB: “Belum, saya belum makan.”",
+     "meaning_en": "A: “Have you had lunch yet?”\nB: “No, I haven't eaten yet.”"
+    },
+    "options": [
+     {
+      "ruby": "まだ",
+      "romaji": "mada"
+     },
+     {
+      "ruby": "もう",
+      "romaji": "mou"
+     },
+     {
+      "ruby": "よく",
+      "romaji": "yoku"
+     },
+     {
+      "ruby": "すこし",
+      "romaji": "sukoshi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_2-01",
+   "mondai": "bunpou_2",
+   "build": {
+    "pre": "あの",
+    "post": "人は 田中さんです。",
+    "star": 1
+   },
+   "options": [
+    "あかい",
+    "セーターを",
+    "きて",
+    "いる"
+   ],
+   "answer": 1,
+   "explanation": "あの あかい セーターを きて いる {人|ひと} (orang yang memakai sweter merah itu) → ★ = セーターを.",
+   "explanation_en": "あの あかい セーターを きて いる {人|ひと} (that person wearing a red sweater) → ★ = セーターを.",
+   "reading": {
+    "sentence": {
+     "ruby": "あの あかい セーターを きて いる {人|ひと}は {田中|たなか}さんです。",
+     "romaji": "ano akai seetaa o kite iru hito wa tanaka-san desu.",
+     "meaning_id": "Orang yang memakai sweter merah itu adalah Tanaka-san.",
+     "meaning_en": "The person wearing that red sweater is Tanaka-san."
+    },
+    "options": [
+     {
+      "ruby": "あかい",
+      "romaji": "akai"
+     },
+     {
+      "ruby": "セーターを",
+      "romaji": "seetaa o"
+     },
+     {
+      "ruby": "きて",
+      "romaji": "kite"
+     },
+     {
+      "ruby": "いる",
+      "romaji": "iru"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_2-02",
+   "mondai": "bunpou_2",
+   "build": {
+    "pre": "きのう",
+    "post": "を 読みました。",
+    "star": 2
+   },
+   "options": [
+    "としょかん",
+    "で",
+    "かりた",
+    "本"
+   ],
+   "answer": 2,
+   "explanation": "としょかんで かりた {本|ほん}を {読|よ}みました (saya membaca buku yang dipinjam dari perpustakaan) → ★ = かりた.",
+   "explanation_en": "としょかんで かりた {本|ほん}を {読|よ}みました (I read the book I borrowed from the library) → ★ = かりた.",
+   "reading": {
+    "sentence": {
+     "ruby": "きのう としょかんで かりた {本|ほん}を {読|よ}みました。",
+     "romaji": "kinou toshokan de karita hon o yomimashita.",
+     "meaning_id": "Saya membaca buku yang kemarin saya pinjam dari perpustakaan.",
+     "meaning_en": "I read the book I borrowed from the library yesterday."
+    },
+    "options": [
+     {
+      "ruby": "としょかん",
+      "romaji": "toshokan"
+     },
+     {
+      "ruby": "で",
+      "romaji": "de"
+     },
+     {
+      "ruby": "かりた",
+      "romaji": "karita"
+     },
+     {
+      "ruby": "{本|ほん}",
+      "romaji": "hon"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_2-03",
+   "mondai": "bunpou_2",
+   "build": {
+    "pre": "テーブルの",
+    "post": "あります。",
+    "star": 0
+   },
+   "options": [
+    "上",
+    "に",
+    "りんごが",
+    "みっつ"
+   ],
+   "answer": 0,
+   "explanation": "テーブルの {上|うえ}に りんごが みっつ あります (di atas meja ada tiga apel) → ★ = {上|うえ}.",
+   "explanation_en": "テーブルの {上|うえ}に りんごが みっつ あります (there are three apples on the table) → ★ = {上|うえ}.",
+   "reading": {
+    "sentence": {
+     "ruby": "テーブルの {上|うえ}に りんごが みっつ あります。",
+     "romaji": "teeburu no ue ni ringo ga mittsu arimasu.",
+     "meaning_id": "Ada tiga apel di atas meja.",
+     "meaning_en": "There are three apples on the table."
+    },
+    "options": [
+     {
+      "ruby": "{上|うえ}",
+      "romaji": "ue"
+     },
+     {
+      "ruby": "に",
+      "romaji": "ni"
+     },
+     {
+      "ruby": "りんごが",
+      "romaji": "ringo ga"
+     },
+     {
+      "ruby": "みっつ",
+      "romaji": "mittsu"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_2-04",
+   "mondai": "bunpou_2",
+   "build": {
+    "pre": "A「いつ 日本へ 来ましたか。」\nB「",
+    "post": "来ました。」",
+    "star": 3
+   },
+   "options": [
+    "きょねん",
+    "の",
+    "4月",
+    "に"
+   ],
+   "answer": 3,
+   "explanation": "きょねんの 4{月|がつ}に {来|き}ました (datang bulan April tahun lalu) → ★ = に.",
+   "explanation_en": "きょねんの 4{月|がつ}に {来|き}ました (I came in April last year) → ★ = に.",
+   "reading": {
+    "sentence": {
+     "ruby": "A「いつ {日本|にほん}へ {来|き}ましたか。」\nB「きょねんの 4{月|がつ}に {来|き}ました。」",
+     "romaji": "A \"itsu nihon e kimashita ka.\"\nB \"kyonen no 4-gatsu ni kimashita.\"",
+     "meaning_id": "A: “Kapan Anda datang ke Jepang?”\nB: “Saya datang bulan April tahun lalu.”",
+     "meaning_en": "A: “When did you come to Japan?”\nB: “I came in April last year.”"
+    },
+    "options": [
+     {
+      "ruby": "きょねん",
+      "romaji": "kyonen"
+     },
+     {
+      "ruby": "の",
+      "romaji": "no"
+     },
+     {
+      "ruby": "4{月|がつ}",
+      "romaji": "4-gatsu"
+     },
+     {
+      "ruby": "に",
+      "romaji": "ni"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_3-01",
+   "mondai": "bunpou_3",
+   "options": [
+    "かかりました",
+    "かかります",
+    "かけました",
+    "かかって"
+   ],
+   "answer": 0,
+   "prompt": "[1]",
+   "passage": "わたしの しゅうまつ　　マリア\n\nわたしは 先週の 土曜日、友だちと 山へ 行きました。山は とても たかくて、上まで 3時間 [1]。上から 見た まちは とても きれいでした。\n[2]、山の 上は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] 山へ 行く ときは、あたたかい ふくを [4]。",
+   "group": "a-bunpou_3",
+   "explanation": "Kejadian yang sudah selesai: 3{時間|じかん} かかりました (san-jikan kakarimashita) = memakan waktu 3 jam.",
+   "explanation_en": "A finished past event: 3{時間|じかん} かかりました (san-jikan kakarimashita) = it took 3 hours.",
+   "reading": {
+    "sentence": {
+     "ruby": "{山|やま}は とても たかくて、{上|うえ}まで 3{時間|じかん} かかりました。",
+     "romaji": "yama wa totemo takakute, ue made 3-jikan kakarimashita.",
+     "meaning_id": "Gunungnya sangat tinggi, dan butuh 3 jam sampai ke puncak.",
+     "meaning_en": "The mountain was very high, and it took three hours to reach the top."
+    },
+    "passage": {
+     "ruby": "わたしの しゅうまつ　　マリア\n\nわたしは {先週|せんしゅう}の {土曜日|どようび}、{友|とも}だちと {山|やま}へ {行|い}きました。{山|やま}は とても たかくて、{上|うえ}まで 3{時間|じかん} [1]。{上|うえ}から {見|み}た まちは とても きれいでした。\n[2]、{山|やま}の {上|うえ}は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] {山|やま}へ {行|い}く ときは、あたたかい ふくを [4]。",
+     "romaji": "watashi no shuumatsu maria\n\nwatashi wa senshuu no doyoubi, tomodachi to yama e ikimashita. yama wa totemo takakute, ue made 3-jikan [1]. ue kara mita machi wa totemo kirei deshita.\n[2], yama no ue wa samukatta desu. watashi wa kooto o motte imasen deshita kara, sukoshi kaze o hikimashita.\n[3] yama e iku toki wa, atatakai fuku o [4].",
+     "meaning_id": "Akhir Pekan Saya — Maria\n\nSabtu minggu lalu saya pergi ke gunung bersama teman. Gunungnya sangat tinggi, sampai ke puncak 3 jam [1]. Kota yang terlihat dari atas sangat indah.\n[2], di puncak gunung dingin. Saya tidak membawa mantel, jadi saya sedikit masuk angin.\n[3] pergi ke gunung, baju hangat [4].",
+     "meaning_en": "My Weekend — Maria\n\nLast Saturday I went to the mountains with a friend. The mountain was very high; to the top, three hours [1]. The town seen from the top was very beautiful.\n[2], it was cold at the top. I didn't have a coat with me, so I caught a slight cold.\n[3] I go to the mountains, warm clothes [4]."
+    },
+    "options": [
+     {
+      "ruby": "かかりました",
+      "romaji": "kakarimashita"
+     },
+     {
+      "ruby": "かかります",
+      "romaji": "kakarimasu"
+     },
+     {
+      "ruby": "かけました",
+      "romaji": "kakemashita"
+     },
+     {
+      "ruby": "かかって",
+      "romaji": "kakatte"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_3-02",
+   "mondai": "bunpou_3",
+   "options": [
+    "でも",
+    "だから",
+    "そして",
+    "それでは"
+   ],
+   "answer": 0,
+   "prompt": "[2]",
+   "passage": "わたしの しゅうまつ　　マリア\n\nわたしは 先週の 土曜日、友だちと 山へ 行きました。山は とても たかくて、上まで 3時間 [1]。上から 見た まちは とても きれいでした。\n[2]、山の 上は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] 山へ 行く ときは、あたたかい ふくを [4]。",
+   "group": "a-bunpou_3",
+   "explanation": "Kontras: pemandangannya indah, TETAPI di puncak dingin → でも (demo).",
+   "explanation_en": "Contrast: the view was beautiful, BUT it was cold at the top → でも (demo).",
+   "reading": {
+    "sentence": {
+     "ruby": "でも、{山|やま}の {上|うえ}は さむかったです。",
+     "romaji": "demo, yama no ue wa samukatta desu.",
+     "meaning_id": "Tetapi, di puncak gunung dingin.",
+     "meaning_en": "But it was cold at the top of the mountain."
+    },
+    "passage": {
+     "ruby": "わたしの しゅうまつ　　マリア\n\nわたしは {先週|せんしゅう}の {土曜日|どようび}、{友|とも}だちと {山|やま}へ {行|い}きました。{山|やま}は とても たかくて、{上|うえ}まで 3{時間|じかん} [1]。{上|うえ}から {見|み}た まちは とても きれいでした。\n[2]、{山|やま}の {上|うえ}は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] {山|やま}へ {行|い}く ときは、あたたかい ふくを [4]。",
+     "romaji": "watashi no shuumatsu maria\n\nwatashi wa senshuu no doyoubi, tomodachi to yama e ikimashita. yama wa totemo takakute, ue made 3-jikan [1]. ue kara mita machi wa totemo kirei deshita.\n[2], yama no ue wa samukatta desu. watashi wa kooto o motte imasen deshita kara, sukoshi kaze o hikimashita.\n[3] yama e iku toki wa, atatakai fuku o [4].",
+     "meaning_id": "Akhir Pekan Saya — Maria\n\nSabtu minggu lalu saya pergi ke gunung bersama teman. Gunungnya sangat tinggi, sampai ke puncak 3 jam [1]. Kota yang terlihat dari atas sangat indah.\n[2], di puncak gunung dingin. Saya tidak membawa mantel, jadi saya sedikit masuk angin.\n[3] pergi ke gunung, baju hangat [4].",
+     "meaning_en": "My Weekend — Maria\n\nLast Saturday I went to the mountains with a friend. The mountain was very high; to the top, three hours [1]. The town seen from the top was very beautiful.\n[2], it was cold at the top. I didn't have a coat with me, so I caught a slight cold.\n[3] I go to the mountains, warm clothes [4]."
+    },
+    "options": [
+     {
+      "ruby": "でも",
+      "romaji": "demo"
+     },
+     {
+      "ruby": "だから",
+      "romaji": "dakara"
+     },
+     {
+      "ruby": "そして",
+      "romaji": "soshite"
+     },
+     {
+      "ruby": "それでは",
+      "romaji": "soredeha"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_3-03",
+   "mondai": "bunpou_3",
+   "options": [
+    "こんど",
+    "きのう",
+    "まえ",
+    "さっき"
+   ],
+   "answer": 0,
+   "prompt": "[3]",
+   "passage": "わたしの しゅうまつ　　マリア\n\nわたしは 先週の 土曜日、友だちと 山へ 行きました。山は とても たかくて、上まで 3時間 [1]。上から 見た まちは とても きれいでした。\n[2]、山の 上は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] 山へ 行く ときは、あたたかい ふくを [4]。",
+   "group": "a-bunpou_3",
+   "explanation": "Rencana ke depan: こんど (kondo) = lain kali.",
+   "explanation_en": "A plan for the future: こんど (kondo) = next time.",
+   "reading": {
+    "sentence": {
+     "ruby": "こんど {山|やま}へ {行|い}く ときは、あたたかい ふくを もって いきたいです。",
+     "romaji": "kondo yama e iku toki wa, atatakai fuku o motte ikitai desu.",
+     "meaning_id": "Lain kali kalau pergi ke gunung, saya ingin membawa baju hangat.",
+     "meaning_en": "Next time I go to the mountains, I want to take warm clothes."
+    },
+    "passage": {
+     "ruby": "わたしの しゅうまつ　　マリア\n\nわたしは {先週|せんしゅう}の {土曜日|どようび}、{友|とも}だちと {山|やま}へ {行|い}きました。{山|やま}は とても たかくて、{上|うえ}まで 3{時間|じかん} [1]。{上|うえ}から {見|み}た まちは とても きれいでした。\n[2]、{山|やま}の {上|うえ}は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] {山|やま}へ {行|い}く ときは、あたたかい ふくを [4]。",
+     "romaji": "watashi no shuumatsu maria\n\nwatashi wa senshuu no doyoubi, tomodachi to yama e ikimashita. yama wa totemo takakute, ue made 3-jikan [1]. ue kara mita machi wa totemo kirei deshita.\n[2], yama no ue wa samukatta desu. watashi wa kooto o motte imasen deshita kara, sukoshi kaze o hikimashita.\n[3] yama e iku toki wa, atatakai fuku o [4].",
+     "meaning_id": "Akhir Pekan Saya — Maria\n\nSabtu minggu lalu saya pergi ke gunung bersama teman. Gunungnya sangat tinggi, sampai ke puncak 3 jam [1]. Kota yang terlihat dari atas sangat indah.\n[2], di puncak gunung dingin. Saya tidak membawa mantel, jadi saya sedikit masuk angin.\n[3] pergi ke gunung, baju hangat [4].",
+     "meaning_en": "My Weekend — Maria\n\nLast Saturday I went to the mountains with a friend. The mountain was very high; to the top, three hours [1]. The town seen from the top was very beautiful.\n[2], it was cold at the top. I didn't have a coat with me, so I caught a slight cold.\n[3] I go to the mountains, warm clothes [4]."
+    },
+    "options": [
+     {
+      "ruby": "こんど",
+      "romaji": "kondo"
+     },
+     {
+      "ruby": "きのう",
+      "romaji": "kinou"
+     },
+     {
+      "ruby": "まえ",
+      "romaji": "mae"
+     },
+     {
+      "ruby": "さっき",
+      "romaji": "sakki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bunpou_3-04",
+   "mondai": "bunpou_3",
+   "options": [
+    "もって いきたいです",
+    "もって いきました",
+    "もって きません",
+    "もって いって いました"
+   ],
+   "answer": 0,
+   "prompt": "[4]",
+   "passage": "わたしの しゅうまつ　　マリア\n\nわたしは 先週の 土曜日、友だちと 山へ 行きました。山は とても たかくて、上まで 3時間 [1]。上から 見た まちは とても きれいでした。\n[2]、山の 上は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] 山へ 行く ときは、あたたかい ふくを [4]。",
+   "group": "a-bunpou_3",
+   "explanation": "Keinginan untuk lain kali: もって いきたいです (motte ikitai desu) = ingin membawa.",
+   "explanation_en": "A wish for next time: もって いきたいです (motte ikitai desu) = I want to take (warm clothes).",
+   "reading": {
+    "sentence": {
+     "ruby": "こんど {山|やま}へ {行|い}く ときは、あたたかい ふくを もって いきたいです。",
+     "romaji": "kondo yama e iku toki wa, atatakai fuku o motte ikitai desu.",
+     "meaning_id": "Lain kali kalau pergi ke gunung, saya ingin membawa baju hangat.",
+     "meaning_en": "Next time I go to the mountains, I want to take warm clothes."
+    },
+    "passage": {
+     "ruby": "わたしの しゅうまつ　　マリア\n\nわたしは {先週|せんしゅう}の {土曜日|どようび}、{友|とも}だちと {山|やま}へ {行|い}きました。{山|やま}は とても たかくて、{上|うえ}まで 3{時間|じかん} [1]。{上|うえ}から {見|み}た まちは とても きれいでした。\n[2]、{山|やま}の {上|うえ}は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] {山|やま}へ {行|い}く ときは、あたたかい ふくを [4]。",
+     "romaji": "watashi no shuumatsu maria\n\nwatashi wa senshuu no doyoubi, tomodachi to yama e ikimashita. yama wa totemo takakute, ue made 3-jikan [1]. ue kara mita machi wa totemo kirei deshita.\n[2], yama no ue wa samukatta desu. watashi wa kooto o motte imasen deshita kara, sukoshi kaze o hikimashita.\n[3] yama e iku toki wa, atatakai fuku o [4].",
+     "meaning_id": "Akhir Pekan Saya — Maria\n\nSabtu minggu lalu saya pergi ke gunung bersama teman. Gunungnya sangat tinggi, sampai ke puncak 3 jam [1]. Kota yang terlihat dari atas sangat indah.\n[2], di puncak gunung dingin. Saya tidak membawa mantel, jadi saya sedikit masuk angin.\n[3] pergi ke gunung, baju hangat [4].",
+     "meaning_en": "My Weekend — Maria\n\nLast Saturday I went to the mountains with a friend. The mountain was very high; to the top, three hours [1]. The town seen from the top was very beautiful.\n[2], it was cold at the top. I didn't have a coat with me, so I caught a slight cold.\n[3] I go to the mountains, warm clothes [4]."
+    },
+    "options": [
+     {
+      "ruby": "もって いきたいです",
+      "romaji": "motte ikitai desu"
+     },
+     {
+      "ruby": "もって いきました",
+      "romaji": "motte ikimashita"
+     },
+     {
+      "ruby": "もって きません",
+      "romaji": "motte kimasen"
+     },
+     {
+      "ruby": "もって いって いました",
+      "romaji": "motte itte imashita"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-dokkai_4-01",
+   "mondai": "dokkai_4",
+   "options": [
+    "しりょうを 10まい コピーします。",
+    "2かいの へやに 行きます。",
+    "3時に たなかさんに 会います。",
+    "501の へやを そうじします。"
+   ],
+   "answer": 0,
+   "prompt": "やまださんは かいぎの 前に 何を しますか。",
+   "passage": "やまださんへ\n\nきょうの 3時の かいぎは 4時からに なりました。へやは 2かいでは なくて、5かいの 501です。\nかいぎの 前に、この しりょうを 10まい コピーして ください。\n　　　　　　　　　　　　たなか",
+   "explanation": "Kalimat terakhir: かいぎの {前|まえ}に、この しりょうを 10まい コピーして ください (fotokopi 10 lembar sebelum rapat).",
+   "explanation_en": "The last sentence: かいぎの {前|まえ}に、この しりょうを 10まい コピーして ください (copy 10 sheets before the meeting).",
+   "reading": {
+    "prompt": {
+     "ruby": "やまださんは かいぎの {前|まえ}に {何|なに}を しますか。",
+     "romaji": "yamada-san wa kaigi no mae ni nani o shimasu ka.",
+     "meaning_id": "Apa yang akan dilakukan Yamada-san sebelum rapat?",
+     "meaning_en": "What will Yamada-san do before the meeting?"
+    },
+    "passage": {
+     "ruby": "やまださんへ\n\nきょうの 3{時|じ}の かいぎは 4{時|じ}からに なりました。へやは 2かいでは なくて、5かいの 501です。\nかいぎの {前|まえ}に、この しりょうを 10まい コピーして ください。\n　　　　　　　　　　　　たなか",
+     "romaji": "yamada-san e\n\nkyou no 3-ji no kaigi wa 4-ji kara ni narimashita. heya wa 2-kai de wa nakute, 5-kai no 501 desu.\nkaigi no mae ni, kono shiryou o 10-mai kopii shite kudasai.\n            tanaka",
+     "meaning_id": "Untuk Yamada-san\n\nRapat hari ini yang jam 3 diubah menjadi mulai jam 4. Ruangannya bukan di lantai 2, tetapi ruang 501 di lantai 5.\nSebelum rapat, tolong fotokopi materi ini 10 lembar.\nTanaka",
+     "meaning_en": "To Yamada-san\n\nToday's 3 o'clock meeting now starts at 4. The room is not on the 2nd floor but room 501 on the 5th floor.\nBefore the meeting, please make 10 copies of this handout.\nTanaka"
+    },
+    "options": [
+     {
+      "ruby": "しりょうを 10まい コピーします。",
+      "romaji": "shiryou o 10-mai kopii shimasu.",
+      "meaning_id": "Memfotokopi materi 10 lembar.",
+      "meaning_en": "Make 10 copies of the handout."
+     },
+     {
+      "ruby": "2かいの へやに {行|い}きます。",
+      "romaji": "2-kai no heya ni ikimasu.",
+      "meaning_id": "Pergi ke ruangan di lantai 2.",
+      "meaning_en": "Go to the room on the 2nd floor."
+     },
+     {
+      "ruby": "3{時|じ}に たなかさんに {会|あ}います。",
+      "romaji": "3-ji ni tanaka-san ni aimasu.",
+      "meaning_id": "Bertemu Tanaka-san jam 3.",
+      "meaning_en": "Meet Tanaka-san at 3."
+     },
+     {
+      "ruby": "501の へやを そうじします。",
+      "romaji": "501 no heya o souji shimasu.",
+      "meaning_id": "Membersihkan ruang 501.",
+      "meaning_en": "Clean room 501."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-dokkai_4-02",
+   "mondai": "dokkai_4",
+   "options": [
+    "あるいて 帰りました。",
+    "バスで 帰りました。",
+    "じてんしゃで 帰りました。",
+    "ちかてつで 帰りました。"
+   ],
+   "answer": 0,
+   "prompt": "きょう この 人は どうやって 家に 帰りましたか。",
+   "passage": "わたしは まいにち バスで 学校へ 行きます。でも、きょうは 天気が よかったので、じてんしゃで 行きました。帰りは 雨が ふりましたから、じてんしゃを 学校に おいて、あるいて 帰りました。",
+   "explanation": "じてんしゃを {学校|がっこう}に おいて、あるいて {帰|かえ}りました (sepedanya ditinggal di sekolah, lalu pulang jalan kaki).",
+   "explanation_en": "じてんしゃを {学校|がっこう}に おいて、あるいて {帰|かえ}りました (left the bicycle at school and walked home).",
+   "reading": {
+    "prompt": {
+     "ruby": "きょう この {人|ひと}は どうやって {家|いえ}に {帰|かえ}りましたか。",
+     "romaji": "kyou kono hito wa douyatte ie ni kaerimashita ka.",
+     "meaning_id": "Hari ini bagaimana orang ini pulang ke rumah?",
+     "meaning_en": "How did this person get home today?"
+    },
+    "passage": {
+     "ruby": "わたしは まいにち バスで {学校|がっこう}へ {行|い}きます。でも、きょうは {天気|てんき}が よかったので、じてんしゃで {行|い}きました。{帰|かえ}りは {雨|あめ}が ふりましたから、じてんしゃを {学校|がっこう}に おいて、あるいて {帰|かえ}りました。",
+     "romaji": "watashi wa mainichi basu de gakkou e ikimasu. demo, kyou wa tenki ga yokatta node, jitensha de ikimashita. kaeri wa ame ga furimashita kara, jitensha o gakkou ni oite, aruite kaerimashita.",
+     "meaning_id": "Setiap hari saya pergi ke sekolah naik bus. Tetapi hari ini cuacanya bagus, jadi saya pergi naik sepeda. Waktu pulang turun hujan, jadi saya meninggalkan sepeda di sekolah dan pulang berjalan kaki.",
+     "meaning_en": "I go to school by bus every day. But today the weather was nice, so I went by bicycle. On the way home it rained, so I left the bicycle at school and walked home."
+    },
+    "options": [
+     {
+      "ruby": "あるいて {帰|かえ}りました。",
+      "romaji": "aruite kaerimashita.",
+      "meaning_id": "Pulang berjalan kaki.",
+      "meaning_en": "Walked home."
+     },
+     {
+      "ruby": "バスで {帰|かえ}りました。",
+      "romaji": "basu de kaerimashita.",
+      "meaning_id": "Pulang naik bus.",
+      "meaning_en": "Went home by bus."
+     },
+     {
+      "ruby": "じてんしゃで {帰|かえ}りました。",
+      "romaji": "jitensha de kaerimashita.",
+      "meaning_id": "Pulang naik sepeda.",
+      "meaning_en": "Went home by bicycle."
+     },
+     {
+      "ruby": "ちかてつで {帰|かえ}りました。",
+      "romaji": "chikatetsu de kaerimashita.",
+      "meaning_id": "Pulang naik kereta bawah tanah.",
+      "meaning_en": "Went home by subway."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-dokkai_5-01",
+   "mondai": "dokkai_5",
+   "options": [
+    "大学の ちかくの こうえん",
+    "大学の 中",
+    "おばあさんの 家",
+    "えきの 前"
+   ],
+   "answer": 0,
+   "prompt": "リンさんは どこで おばあさんに 会いましたか。",
+   "passage": "日本の ともだち　　リン\n\nわたしは 去年の 4月に 日本へ 来ました。はじめは 日本語が あまり わかりませんでしたから、ともだちが いませんでした。\n6月の ある日、大学の ちかくの こうえんで、犬と さんぽを して いる おばあさんに 会いました。おばあさんは「こんにちは。どこから 来ましたか。」と 言いました。わたしは ゆっくり 日本語で こたえました。おばあさんは とても しんせつでした。\nそれから、わたしは 毎週 日曜日に おばあさんの 家へ 行って、いっしょに りょうりを 作ります。おばあさんは わたしに 日本の りょうりを おしえて、わたしは おばあさんに 中国の りょうりを おしえます。今は 日本語が すこし じょうずに なりました。",
+   "group": "a-dokkai_5",
+   "explanation": "{大学|だいがく}の ちかくの こうえんで … {会|あ}いました (bertemu di taman dekat kampus).",
+   "explanation_en": "{大学|だいがく}の ちかくの こうえんで … {会|あ}いました (they met in the park near the university).",
+   "reading": {
+    "prompt": {
+     "ruby": "リンさんは どこで おばあさんに {会|あ}いましたか。",
+     "romaji": "rin-san wa doko de obaasan ni aimashita ka.",
+     "meaning_id": "Di mana Rin-san bertemu dengan nenek itu?",
+     "meaning_en": "Where did Rin-san meet the old woman?"
+    },
+    "passage": {
+     "ruby": "{日本|にほん}の ともだち　　リン\n\nわたしは {去年|きょねん}の 4{月|がつ}に {日本|にほん}へ {来|き}ました。はじめは {日本|にほん}{語|ご}が あまり わかりませんでしたから、ともだちが いませんでした。\n6{月|がつ}の ある{日|ひ}、{大学|だいがく}の ちかくの こうえんで、{犬|いぬ}と さんぽを して いる おばあさんに {会|あ}いました。おばあさんは「こんにちは。どこから {来|き}ましたか。」と {言|い}いました。わたしは ゆっくり {日本|にほん}{語|ご}で こたえました。おばあさんは とても しんせつでした。\nそれから、わたしは {毎週|まいしゅう} {日曜日|にちようび}に おばあさんの {家|いえ}へ {行|い}って、いっしょに りょうりを {作|つく}ります。おばあさんは わたしに {日本|にほん}の りょうりを おしえて、わたしは おばあさんに {中国|ちゅうごく}の りょうりを おしえます。{今|いま}は {日本|にほん}{語|ご}が すこし じょうずに なりました。",
+     "romaji": "nihon no tomodachi rin\n\nwatashi wa kyonen no 4-gatsu ni nihon e kimashita. hajime wa nihongo ga amari wakarimasen deshita kara, tomodachi ga imasen deshita.\n6-gatsu no aru hi, daigaku no chikaku no kouen de, inu to sanpo o shite iru obaasan ni aimashita. obaasan wa \"konnichiwa. doko kara kimashita ka.\" to iimashita. watashi wa yukkuri nihongo de kotaemashita. obaasan wa totemo shinsetsu deshita.\nsore kara, watashi wa maishuu nichiyoubi ni obaasan no ie e itte, issho ni ryouri o tsukurimasu. obaasan wa watashi ni nihon no ryouri o oshiete, watashi wa obaasan ni chuugoku no ryouri o oshiemasu. ima wa nihongo ga sukoshi jouzu ni narimashita.",
+     "meaning_id": "Teman di Jepang — Rin\n\nSaya datang ke Jepang bulan April tahun lalu. Awalnya saya tidak begitu mengerti bahasa Jepang, jadi saya tidak punya teman.\nSuatu hari di bulan Juni, di taman dekat universitas, saya bertemu seorang nenek yang sedang berjalan-jalan dengan anjingnya. Nenek itu berkata, “Halo. Kamu datang dari mana?” Saya menjawab pelan-pelan dalam bahasa Jepang. Nenek itu sangat baik hati.\nSejak itu, setiap hari Minggu saya pergi ke rumah nenek itu dan kami memasak bersama. Nenek itu mengajari saya masakan Jepang, dan saya mengajarinya masakan Tiongkok. Sekarang bahasa Jepang saya sudah sedikit lebih lancar.",
+     "meaning_en": "A Friend in Japan — Rin\n\nI came to Japan in April last year. At first I didn't understand much Japanese, so I had no friends.\nOne day in June, in a park near the university, I met an old woman walking her dog. She said, “Hello. Where are you from?” I answered slowly in Japanese. She was very kind.\nSince then, every Sunday I go to her house and we cook together. She teaches me Japanese cooking, and I teach her Chinese cooking. Now my Japanese has become a little better."
+    },
+    "options": [
+     {
+      "ruby": "{大学|だいがく}の ちかくの こうえん",
+      "romaji": "daigaku no chikaku no kouen",
+      "meaning_id": "taman dekat universitas",
+      "meaning_en": "a park near the university"
+     },
+     {
+      "ruby": "{大学|だいがく}の {中|なか}",
+      "romaji": "daigaku no naka",
+      "meaning_id": "di dalam universitas",
+      "meaning_en": "inside the university"
+     },
+     {
+      "ruby": "おばあさんの {家|いえ}",
+      "romaji": "obaasan no ie",
+      "meaning_id": "rumah nenek itu",
+      "meaning_en": "the old woman's house"
+     },
+     {
+      "ruby": "えきの {前|まえ}",
+      "romaji": "eki no mae",
+      "meaning_id": "depan stasiun",
+      "meaning_en": "in front of the station"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-dokkai_5-02",
+   "mondai": "dokkai_5",
+   "options": [
+    "おばあさんと りょうりを 作ります。",
+    "犬と さんぽを します。",
+    "大学で 日本語を べんきょうします。",
+    "中国へ 帰ります。"
+   ],
+   "answer": 0,
+   "prompt": "リンさんは 日曜日に 何を しますか。",
+   "passage": "日本の ともだち　　リン\n\nわたしは 去年の 4月に 日本へ 来ました。はじめは 日本語が あまり わかりませんでしたから、ともだちが いませんでした。\n6月の ある日、大学の ちかくの こうえんで、犬と さんぽを して いる おばあさんに 会いました。おばあさんは「こんにちは。どこから 来ましたか。」と 言いました。わたしは ゆっくり 日本語で こたえました。おばあさんは とても しんせつでした。\nそれから、わたしは 毎週 日曜日に おばあさんの 家へ 行って、いっしょに りょうりを 作ります。おばあさんは わたしに 日本の りょうりを おしえて、わたしは おばあさんに 中国の りょうりを おしえます。今は 日本語が すこし じょうずに なりました。",
+   "group": "a-dokkai_5",
+   "explanation": "{毎週|まいしゅう} {日曜日|にちようび}に おばあさんの {家|いえ}へ {行|い}って、いっしょに りょうりを {作|つく}ります (setiap Minggu memasak bersama nenek itu).",
+   "explanation_en": "{毎週|まいしゅう} {日曜日|にちようび}に おばあさんの {家|いえ}へ {行|い}って、いっしょに りょうりを {作|つく}ります (every Sunday she cooks with the old woman).",
+   "reading": {
+    "prompt": {
+     "ruby": "リンさんは {日曜日|にちようび}に {何|なに}を しますか。",
+     "romaji": "rin-san wa nichiyoubi ni nani o shimasu ka.",
+     "meaning_id": "Apa yang dilakukan Rin-san pada hari Minggu?",
+     "meaning_en": "What does Rin-san do on Sundays?"
+    },
+    "passage": {
+     "ruby": "{日本|にほん}の ともだち　　リン\n\nわたしは {去年|きょねん}の 4{月|がつ}に {日本|にほん}へ {来|き}ました。はじめは {日本|にほん}{語|ご}が あまり わかりませんでしたから、ともだちが いませんでした。\n6{月|がつ}の ある{日|ひ}、{大学|だいがく}の ちかくの こうえんで、{犬|いぬ}と さんぽを して いる おばあさんに {会|あ}いました。おばあさんは「こんにちは。どこから {来|き}ましたか。」と {言|い}いました。わたしは ゆっくり {日本|にほん}{語|ご}で こたえました。おばあさんは とても しんせつでした。\nそれから、わたしは {毎週|まいしゅう} {日曜日|にちようび}に おばあさんの {家|いえ}へ {行|い}って、いっしょに りょうりを {作|つく}ります。おばあさんは わたしに {日本|にほん}の りょうりを おしえて、わたしは おばあさんに {中国|ちゅうごく}の りょうりを おしえます。{今|いま}は {日本|にほん}{語|ご}が すこし じょうずに なりました。",
+     "romaji": "nihon no tomodachi rin\n\nwatashi wa kyonen no 4-gatsu ni nihon e kimashita. hajime wa nihongo ga amari wakarimasen deshita kara, tomodachi ga imasen deshita.\n6-gatsu no aru hi, daigaku no chikaku no kouen de, inu to sanpo o shite iru obaasan ni aimashita. obaasan wa \"konnichiwa. doko kara kimashita ka.\" to iimashita. watashi wa yukkuri nihongo de kotaemashita. obaasan wa totemo shinsetsu deshita.\nsore kara, watashi wa maishuu nichiyoubi ni obaasan no ie e itte, issho ni ryouri o tsukurimasu. obaasan wa watashi ni nihon no ryouri o oshiete, watashi wa obaasan ni chuugoku no ryouri o oshiemasu. ima wa nihongo ga sukoshi jouzu ni narimashita.",
+     "meaning_id": "Teman di Jepang — Rin\n\nSaya datang ke Jepang bulan April tahun lalu. Awalnya saya tidak begitu mengerti bahasa Jepang, jadi saya tidak punya teman.\nSuatu hari di bulan Juni, di taman dekat universitas, saya bertemu seorang nenek yang sedang berjalan-jalan dengan anjingnya. Nenek itu berkata, “Halo. Kamu datang dari mana?” Saya menjawab pelan-pelan dalam bahasa Jepang. Nenek itu sangat baik hati.\nSejak itu, setiap hari Minggu saya pergi ke rumah nenek itu dan kami memasak bersama. Nenek itu mengajari saya masakan Jepang, dan saya mengajarinya masakan Tiongkok. Sekarang bahasa Jepang saya sudah sedikit lebih lancar.",
+     "meaning_en": "A Friend in Japan — Rin\n\nI came to Japan in April last year. At first I didn't understand much Japanese, so I had no friends.\nOne day in June, in a park near the university, I met an old woman walking her dog. She said, “Hello. Where are you from?” I answered slowly in Japanese. She was very kind.\nSince then, every Sunday I go to her house and we cook together. She teaches me Japanese cooking, and I teach her Chinese cooking. Now my Japanese has become a little better."
+    },
+    "options": [
+     {
+      "ruby": "おばあさんと りょうりを {作|つく}ります。",
+      "romaji": "obaasan to ryouri o tsukurimasu.",
+      "meaning_id": "Memasak bersama nenek itu.",
+      "meaning_en": "Cooks with the old woman."
+     },
+     {
+      "ruby": "{犬|いぬ}と さんぽを します。",
+      "romaji": "inu to sanpo o shimasu.",
+      "meaning_id": "Berjalan-jalan dengan anjing.",
+      "meaning_en": "Walks the dog."
+     },
+     {
+      "ruby": "{大学|だいがく}で {日本|にほん}{語|ご}を べんきょうします。",
+      "romaji": "daigaku de nihongo o benkyou shimasu.",
+      "meaning_id": "Belajar bahasa Jepang di universitas.",
+      "meaning_en": "Studies Japanese at the university."
+     },
+     {
+      "ruby": "{中国|ちゅうごく}へ {帰|かえ}ります。",
+      "romaji": "chuugoku e kaerimasu.",
+      "meaning_id": "Pulang ke Tiongkok.",
+      "meaning_en": "Goes back to China."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-dokkai_6-01",
+   "mondai": "dokkai_6",
+   "options": [
+    "ダンス",
+    "ヨガ",
+    "テニス",
+    "すいえい"
+   ],
+   "answer": 0,
+   "prompt": "キムさんは 月曜日から 金曜日まで 6時まで しごとです。土曜日か 日曜日の ごごに クラスに 行きたいです。どの クラスが いいですか。",
+   "passage": "さくらスポーツセンター　12月の クラス",
+   "explanation": "Akhir pekan + siang (ごご, gogo): hanya ダンス (dansu, {土|ど}・{日|にち} 14:00). ヨガ (yoga) pagi hari, テニス (tenisu) hari kerja jam 18:00.",
+   "table": {
+    "headers": [
+     "クラス",
+     "曜日",
+     "時間",
+     "1回"
+    ],
+    "rows": [
+     [
+      "すいえい",
+      "月・水",
+      "10:00〜11:00",
+      "500円"
+     ],
+     [
+      "テニス",
+      "火・木",
+      "18:00〜19:30",
+      "800円"
+     ],
+     [
+      "ヨガ",
+      "土",
+      "9:00〜10:00",
+      "600円"
+     ],
+     [
+      "ダンス",
+      "土・日",
+      "14:00〜15:00",
+      "700円"
+     ]
+    ]
+   },
+   "explanation_en": "Weekend + afternoon (ごご, gogo): only ダンス (dansu, Sat and Sun at 14:00). ヨガ (yoga) is in the morning, テニス (tenisu) on weekdays at 18:00.",
+   "reading": {
+    "prompt": {
+     "ruby": "キムさんは {月曜日|げつようび}から {金曜日|きんようび}まで 6{時|じ}まで しごとです。{土曜日|どようび}か {日曜日|にちようび}の ごごに クラスに {行|い}きたいです。どの クラスが いいですか。",
+     "romaji": "kimu-san wa getsuyoubi kara kin'youbi made 6-ji made shigoto desu. doyoubi ka nichiyoubi no gogo ni kurasu ni ikitai desu. dono kurasu ga ii desu ka.",
+     "meaning_id": "Kim-san bekerja dari Senin sampai Jumat hingga jam 6. Ia ingin ikut kelas pada Sabtu atau Minggu siang. Kelas mana yang cocok?",
+     "meaning_en": "Kim-san works Monday to Friday until 6 and wants to go to a class on a Saturday or Sunday afternoon. Which class is best?"
+    },
+    "passage": {
+     "ruby": "さくらスポーツセンター　12{月|がつ}の クラス",
+     "romaji": "sakura supootsu sentaa 12-gatsu no kurasu",
+     "meaning_id": "Sakura Sports Center — kelas bulan Desember",
+     "meaning_en": "Sakura Sports Center — December classes"
+    },
+    "options": [
+     {
+      "ruby": "ダンス",
+      "romaji": "dansu",
+      "meaning_id": "dansa",
+      "meaning_en": "dance"
+     },
+     {
+      "ruby": "ヨガ",
+      "romaji": "yoga",
+      "meaning_id": "yoga",
+      "meaning_en": "yoga"
+     },
+     {
+      "ruby": "テニス",
+      "romaji": "tenisu",
+      "meaning_id": "tenis",
+      "meaning_en": "tennis"
+     },
+     {
+      "ruby": "すいえい",
+      "romaji": "suiei",
+      "meaning_id": "renang",
+      "meaning_en": "swimming"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_1-01",
+   "mondai": "choukai_1",
+   "options": [
+    "ジュースと パンと りんご",
+    "ジュースと パンと たまご",
+    "パンと たまごと りんご",
+    "ジュースと たまご"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "女の人と 男の人が 話しています。男の人は 何を 買いますか。"
+    },
+    {
+     "speaker": "F",
+     "text": "あした パーティーを しますから、スーパーで 買いものを して きて ください。"
+    },
+    {
+     "speaker": "M",
+     "text": "はい。何を 買いますか。"
+    },
+    {
+     "speaker": "F",
+     "text": "ジュースと パンを おねがいします。"
+    },
+    {
+     "speaker": "M",
+     "text": "たまごは?"
+    },
+    {
+     "speaker": "F",
+     "text": "たまごは まだ ありますから、いいです。あ、それから、りんごも 3つ おねがいします。"
+    },
+    {
+     "speaker": "M",
+     "text": "わかりました。"
+    }
+   ],
+   "ask": "男の人は 何を 買いますか。",
+   "explanation": "たまごは まだ あります (telurnya masih ada) → tidak dibeli. Tambahan di akhir: りんご (ringo).",
+   "explanation_en": "たまごは まだ あります (there are still eggs) → not bought. Added at the end: りんご (ringo, apples).",
+   "reading": {
+    "ask": {
+     "ruby": "{男|おとこ}の{人|ひと}は {何|なに}を {買|か}いますか。",
+     "romaji": "otoko no hito wa nani o kaimasu ka.",
+     "meaning_id": "Apa yang akan dibeli laki-laki itu?",
+     "meaning_en": "What will the man buy?"
+    },
+    "options": [
+     {
+      "ruby": "ジュースと パンと りんご",
+      "romaji": "juusu to pan to ringo",
+      "meaning_id": "jus, roti, dan apel",
+      "meaning_en": "juice, bread and apples"
+     },
+     {
+      "ruby": "ジュースと パンと たまご",
+      "romaji": "juusu to pan to tamago",
+      "meaning_id": "jus, roti, dan telur",
+      "meaning_en": "juice, bread and eggs"
+     },
+     {
+      "ruby": "パンと たまごと りんご",
+      "romaji": "pan to tamago to ringo",
+      "meaning_id": "roti, telur, dan apel",
+      "meaning_en": "bread, eggs and apples"
+     },
+     {
+      "ruby": "ジュースと たまご",
+      "romaji": "juusu to tamago",
+      "meaning_id": "jus dan telur",
+      "meaning_en": "juice and eggs"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{女|おんな}の{人|ひと}と {男|おとこ}の{人|ひと}が {話|はな}しています。{男|おとこ}の{人|ひと}は {何|なに}を {買|か}いますか。",
+      "romaji": "onna no hito to otoko no hito ga hanashite imasu. otoko no hito wa nani o kaimasu ka.",
+      "meaning_id": "Seorang perempuan dan seorang laki-laki sedang berbicara. Apa yang akan dibeli laki-laki itu?",
+      "meaning_en": "A woman and a man are talking. What will the man buy?"
+     },
+     {
+      "ruby": "あした パーティーを しますから、スーパーで {買|か}いものを して きて ください。",
+      "romaji": "ashita paatii o shimasu kara, suupaa de kaimono o shite kite kudasai.",
+      "meaning_id": "Besok kita mengadakan pesta, jadi tolong belanja di supermarket, ya.",
+      "meaning_en": "We're having a party tomorrow, so please go shopping at the supermarket."
+     },
+     {
+      "ruby": "はい。{何|なに}を {買|か}いますか。",
+      "romaji": "hai. nani o kaimasu ka.",
+      "meaning_id": "Baik. Beli apa?",
+      "meaning_en": "Sure. What should I buy?"
+     },
+     {
+      "ruby": "ジュースと パンを おねがいします。",
+      "romaji": "juusu to pan o onegaishimasu.",
+      "meaning_id": "Tolong jus dan roti.",
+      "meaning_en": "Juice and bread, please."
+     },
+     {
+      "ruby": "たまごは?",
+      "romaji": "tamago wa?",
+      "meaning_id": "Telurnya?",
+      "meaning_en": "What about eggs?"
+     },
+     {
+      "ruby": "たまごは まだ ありますから、いいです。あ、それから、りんごも 3つ おねがいします。",
+      "romaji": "tamago wa mada arimasu kara, ii desu. a, sore kara, ringo mo mittsu onegaishimasu.",
+      "meaning_id": "Telur masih ada, jadi tidak usah. Oh, lalu apel 3 buah juga, ya.",
+      "meaning_en": "We still have eggs, so no need. Oh, and three apples too, please."
+     },
+     {
+      "ruby": "わかりました。",
+      "romaji": "wakarimashita.",
+      "meaning_id": "Baik.",
+      "meaning_en": "Got it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_1-02",
+   "mondai": "choukai_1",
+   "options": [
+    "9時20分",
+    "8時50分",
+    "9時",
+    "9時半"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "先生が 学生に 話しています。学生は あした 何時までに 学校に 来ますか。"
+    },
+    {
+     "speaker": "M",
+     "text": "あしたは 9時から テストです。8時50分までに きょうしつに 来て ください。あ、すみません、テストは 9時半からでした。ですから、9時20分までに 来て ください。"
+    }
+   ],
+   "ask": "学生は あした 何時までに 学校に 来ますか。",
+   "explanation": "Info dikoreksi di akhir: 9{時|じ}20{分|ぷん}までに (sebelum 9.20). Jebakan khas: info pertama dibatalkan.",
+   "explanation_en": "The time is corrected at the end: 9{時|じ}20{分|ぷん}までに (by 9:20). A classic trap: the first answer is cancelled.",
+   "reading": {
+    "ask": {
+     "ruby": "{学生|がくせい}は あした {何|なん}{時|じ}までに {学校|がっこう}に {来|き}ますか。",
+     "romaji": "gakusei wa ashita nanji made ni gakkou ni kimasu ka.",
+     "meaning_id": "Besok para siswa harus datang ke sekolah paling lambat jam berapa?",
+     "meaning_en": "By what time do the students come to school tomorrow?"
+    },
+    "options": [
+     {
+      "ruby": "9{時|じ}20{分|ぷん}",
+      "romaji": "9-ji 20-pun",
+      "meaning_id": "jam 9.20",
+      "meaning_en": "9:20"
+     },
+     {
+      "ruby": "8{時|じ}50{分|ぷん}",
+      "romaji": "8-ji 50-pun",
+      "meaning_id": "jam 8.50",
+      "meaning_en": "8:50"
+     },
+     {
+      "ruby": "9{時|じ}",
+      "romaji": "9-ji",
+      "meaning_id": "jam 9",
+      "meaning_en": "9:00"
+     },
+     {
+      "ruby": "9{時|じ}{半|はん}",
+      "romaji": "9-ji han",
+      "meaning_id": "jam 9.30",
+      "meaning_en": "9:30"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{先生|せんせい}が {学生|がくせい}に {話|はな}しています。{学生|がくせい}は あした {何|なん}{時|じ}までに {学校|がっこう}に {来|き}ますか。",
+      "romaji": "sensei ga gakusei ni hanashite imasu. gakusei wa ashita nanji made ni gakkou ni kimasu ka.",
+      "meaning_id": "Guru berbicara kepada para siswa. Besok para siswa harus datang ke sekolah paling lambat jam berapa?",
+      "meaning_en": "A teacher is talking to the students. By what time do the students come to school tomorrow?"
+     },
+     {
+      "ruby": "あしたは 9{時|じ}から テストです。8{時|じ}50{分|ぷん}までに きょうしつに {来|き}て ください。あ、すみません、テストは 9{時|じ}{半|はん}からでした。ですから、9{時|じ}20{分|ぷん}までに {来|き}て ください。",
+      "romaji": "ashita wa 9-ji kara tesuto desu. 8-ji 50-pun made ni kyoushitsu ni kite kudasai. a, sumimasen, tesuto wa 9-ji han kara deshita. desu kara, 9-ji 20-pun made ni kite kudasai.",
+      "meaning_id": "Besok ada ujian mulai jam 9. Datanglah ke kelas paling lambat jam 8.50. Oh, maaf, ujiannya mulai jam 9.30. Jadi, datanglah paling lambat jam 9.20.",
+      "meaning_en": "Tomorrow there's a test from 9. Please come to the classroom by 8:50. Oh, sorry, the test starts at 9:30. So please come by 9:20."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_1-03",
+   "mondai": "choukai_1",
+   "options": [
+    "しりょうを コピーします。",
+    "手紙を 出しに 行きます。",
+    "かいぎに 出ます。",
+    "手紙を 書きます。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "男の人と 女の人が 話しています。女の人は このあと まず 何を しますか。"
+    },
+    {
+     "speaker": "M",
+     "text": "山田さん、この 手紙を ゆうびんきょくへ 出して きて ください。"
+    },
+    {
+     "speaker": "F",
+     "text": "はい、わかりました。"
+    },
+    {
+     "speaker": "M",
+     "text": "あ、その 前に、この しりょうを コピーして ください。かいぎで つかいますから。"
+    },
+    {
+     "speaker": "F",
+     "text": "はい。"
+    }
+   ],
+   "ask": "女の人は このあと まず 何を しますか。",
+   "explanation": "その {前|まえ}に (sono mae ni) = sebelum itu → fotokopi dulu.",
+   "explanation_en": "その {前|まえ}に (sono mae ni) = before that → make the copies first.",
+   "reading": {
+    "ask": {
+     "ruby": "{女|おんな}の{人|ひと}は このあと まず {何|なに}を しますか。",
+     "romaji": "onna no hito wa kono ato mazu nani o shimasu ka.",
+     "meaning_id": "Apa yang pertama-tama akan dilakukan perempuan itu setelah ini?",
+     "meaning_en": "What will the woman do first after this?"
+    },
+    "options": [
+     {
+      "ruby": "しりょうを コピーします。",
+      "romaji": "shiryou o kopii shimasu.",
+      "meaning_id": "Memfotokopi materi.",
+      "meaning_en": "Copy the handouts."
+     },
+     {
+      "ruby": "{手紙|てがみ}を {出|だ}しに {行|い}きます。",
+      "romaji": "tegami o dashi ni ikimasu.",
+      "meaning_id": "Pergi mengirim surat.",
+      "meaning_en": "Go and post the letter."
+     },
+     {
+      "ruby": "かいぎに {出|で}ます。",
+      "romaji": "kaigi ni demasu.",
+      "meaning_id": "Ikut rapat.",
+      "meaning_en": "Attend the meeting."
+     },
+     {
+      "ruby": "{手紙|てがみ}を {書|か}きます。",
+      "romaji": "tegami o kakimasu.",
+      "meaning_id": "Menulis surat.",
+      "meaning_en": "Write a letter."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{男|おとこ}の{人|ひと}と {女|おんな}の{人|ひと}が {話|はな}しています。{女|おんな}の{人|ひと}は このあと まず {何|なに}を しますか。",
+      "romaji": "otoko no hito to onna no hito ga hanashite imasu. onna no hito wa kono ato mazu nani o shimasu ka.",
+      "meaning_id": "Seorang laki-laki dan seorang perempuan sedang berbicara. Apa yang pertama-tama akan dilakukan perempuan itu setelah ini?",
+      "meaning_en": "A man and a woman are talking. What will the woman do first after this?"
+     },
+     {
+      "ruby": "{山田|やまだ}さん、この {手紙|てがみ}を ゆうびんきょくへ {出|だ}して きて ください。",
+      "romaji": "yamada-san, kono tegami o yuubinkyoku e dashite kite kudasai.",
+      "meaning_id": "Yamada-san, tolong kirimkan surat ini ke kantor pos.",
+      "meaning_en": "Yamada-san, please take this letter to the post office."
+     },
+     {
+      "ruby": "はい、わかりました。",
+      "romaji": "hai, wakarimashita.",
+      "meaning_id": "Ya, baik.",
+      "meaning_en": "Yes, all right."
+     },
+     {
+      "ruby": "あ、その {前|まえ}に、この しりょうを コピーして ください。かいぎで つかいますから。",
+      "romaji": "a, sono mae ni, kono shiryou o kopii shite kudasai. kaigi de tsukaimasu kara.",
+      "meaning_id": "Oh, sebelum itu, tolong fotokopi materi ini. Akan dipakai di rapat.",
+      "meaning_en": "Oh, before that, please copy these handouts. We'll use them in the meeting."
+     },
+     {
+      "ruby": "はい。",
+      "romaji": "hai.",
+      "meaning_id": "Baik.",
+      "meaning_en": "Okay."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_1-04",
+   "mondai": "choukai_1",
+   "options": [
+    "青い かさ",
+    "黒い かさ",
+    "白い かさ",
+    "赤い かさ"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "店で 男の人と 店の 人が 話しています。男の人は どの かさを 買いますか。"
+    },
+    {
+     "speaker": "M",
+     "text": "すみません、かさが ほしいんですが。"
+    },
+    {
+     "speaker": "F",
+     "text": "こちらの 黒い かさは どうですか。2000円です。"
+    },
+    {
+     "speaker": "M",
+     "text": "うーん、ちょっと 高いですね。"
+    },
+    {
+     "speaker": "F",
+     "text": "では、この 青い かさは 1000円ですよ。"
+    },
+    {
+     "speaker": "M",
+     "text": "あの 白い かさは?"
+    },
+    {
+     "speaker": "F",
+     "text": "あれは 1500円です。"
+    },
+    {
+     "speaker": "M",
+     "text": "じゃ、いちばん 安いのを ください。"
+    }
+   ],
+   "ask": "男の人は どの かさを 買いますか。",
+   "explanation": "いちばん {安|やす}い (ichiban yasui) = paling murah = {青|あお}い かさ (payung biru, 1000{円|えん}).",
+   "explanation_en": "いちばん {安|やす}い (ichiban yasui) = the cheapest = {青|あお}い かさ (the blue umbrella, 1000{円|えん}).",
+   "reading": {
+    "ask": {
+     "ruby": "{男|おとこ}の{人|ひと}は どの かさを {買|か}いますか。",
+     "romaji": "otoko no hito wa dono kasa o kaimasu ka.",
+     "meaning_id": "Payung mana yang akan dibeli laki-laki itu?",
+     "meaning_en": "Which umbrella will the man buy?"
+    },
+    "options": [
+     {
+      "ruby": "{青|あお}い かさ",
+      "romaji": "aoi kasa",
+      "meaning_id": "payung biru",
+      "meaning_en": "the blue umbrella"
+     },
+     {
+      "ruby": "{黒|くろ}い かさ",
+      "romaji": "kuroi kasa",
+      "meaning_id": "payung hitam",
+      "meaning_en": "the black umbrella"
+     },
+     {
+      "ruby": "{白|しろ}い かさ",
+      "romaji": "shiroi kasa",
+      "meaning_id": "payung putih",
+      "meaning_en": "the white umbrella"
+     },
+     {
+      "ruby": "{赤|あか}い かさ",
+      "romaji": "akai kasa",
+      "meaning_id": "payung merah",
+      "meaning_en": "the red umbrella"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{店|みせ}で {男|おとこ}の{人|ひと}と {店|みせ}の {人|ひと}が {話|はな}しています。{男|おとこ}の{人|ひと}は どの かさを {買|か}いますか。",
+      "romaji": "mise de otoko no hito to mise no hito ga hanashite imasu. otoko no hito wa dono kasa o kaimasu ka.",
+      "meaning_id": "Di toko, seorang laki-laki dan pegawai toko sedang berbicara. Payung mana yang akan dibeli laki-laki itu?",
+      "meaning_en": "At a shop, a man and a shop clerk are talking. Which umbrella will the man buy?"
+     },
+     {
+      "ruby": "すみません、かさが ほしいんですが。",
+      "romaji": "sumimasen, kasa ga hoshii n desu ga.",
+      "meaning_id": "Permisi, saya mau cari payung.",
+      "meaning_en": "Excuse me, I'd like an umbrella."
+     },
+     {
+      "ruby": "こちらの {黒|くろ}い かさは どうですか。2000{円|えん}です。",
+      "romaji": "kochira no kuroi kasa wa dou desu ka. 2000-en desu.",
+      "meaning_id": "Bagaimana dengan payung hitam ini? Harganya 2000 yen.",
+      "meaning_en": "How about this black umbrella? It's 2,000 yen."
+     },
+     {
+      "ruby": "うーん、ちょっと {高|たか}いですね。",
+      "romaji": "uun, chotto takai desu ne.",
+      "meaning_id": "Hmm, agak mahal, ya.",
+      "meaning_en": "Hmm, that's a bit expensive."
+     },
+     {
+      "ruby": "では、この {青|あお}い かさは 1000{円|えん}ですよ。",
+      "romaji": "dewa, kono aoi kasa wa 1000-en desu yo.",
+      "meaning_id": "Kalau begitu, payung biru ini 1000 yen, lho.",
+      "meaning_en": "Then this blue umbrella is 1,000 yen."
+     },
+     {
+      "ruby": "あの {白|しろ}い かさは?",
+      "romaji": "ano shiroi kasa wa?",
+      "meaning_id": "Payung putih itu?",
+      "meaning_en": "What about that white one?"
+     },
+     {
+      "ruby": "あれは 1500{円|えん}です。",
+      "romaji": "are wa 1500-en desu.",
+      "meaning_id": "Yang itu 1500 yen.",
+      "meaning_en": "That one is 1,500 yen."
+     },
+     {
+      "ruby": "じゃ、いちばん {安|やす}いのを ください。",
+      "romaji": "ja, ichiban yasui no o kudasai.",
+      "meaning_id": "Kalau begitu, saya ambil yang paling murah.",
+      "meaning_en": "Then I'll take the cheapest one."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_1-05",
+   "mondai": "choukai_1",
+   "options": [
+    "えいがかんの 入口",
+    "えきの 前",
+    "きっさてん",
+    "えいがかんの 中"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "女の学生と 男の学生が 話しています。二人は どこで 会いますか。"
+    },
+    {
+     "speaker": "F",
+     "text": "あしたの えいが、どこで 会いましょうか。えきの 前は どうですか。"
+    },
+    {
+     "speaker": "M",
+     "text": "えきの 前は 人が 多いですから、えいがかんの 中の きっさてんは どうですか。"
+    },
+    {
+     "speaker": "F",
+     "text": "きっさてんは あしたは 休みですよ。"
+    },
+    {
+     "speaker": "M",
+     "text": "そうですか。じゃ、えいがかんの 入口で 会いましょう。"
+    },
+    {
+     "speaker": "F",
+     "text": "はい。"
+    }
+   ],
+   "ask": "二人は どこで 会いますか。",
+   "explanation": "Keputusan akhir: えいがかんの {入口|いりぐち} (eigakan no iriguchi) = pintu masuk bioskop.",
+   "explanation_en": "The final decision: えいがかんの {入口|いりぐち} (eigakan no iriguchi) = the cinema entrance.",
+   "reading": {
+    "ask": {
+     "ruby": "{二人|ふたり}は どこで {会|あ}いますか。",
+     "romaji": "futari wa doko de aimasu ka.",
+     "meaning_id": "Di mana mereka berdua akan bertemu?",
+     "meaning_en": "Where will the two of them meet?"
+    },
+    "options": [
+     {
+      "ruby": "えいがかんの {入口|いりぐち}",
+      "romaji": "eigakan no iriguchi",
+      "meaning_id": "pintu masuk bioskop",
+      "meaning_en": "the cinema entrance"
+     },
+     {
+      "ruby": "えきの {前|まえ}",
+      "romaji": "eki no mae",
+      "meaning_id": "depan stasiun",
+      "meaning_en": "in front of the station"
+     },
+     {
+      "ruby": "きっさてん",
+      "romaji": "kissaten",
+      "meaning_id": "kafe",
+      "meaning_en": "the café"
+     },
+     {
+      "ruby": "えいがかんの {中|なか}",
+      "romaji": "eigakan no naka",
+      "meaning_id": "di dalam bioskop",
+      "meaning_en": "inside the cinema"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{女|おんな}の{学生|がくせい}と {男|おとこ}の{学生|がくせい}が {話|はな}しています。{二人|ふたり}は どこで {会|あ}いますか。",
+      "romaji": "onna no gakusei to otoko no gakusei ga hanashite imasu. futari wa doko de aimasu ka.",
+      "meaning_id": "Seorang mahasiswi dan seorang mahasiswa sedang berbicara. Di mana mereka berdua akan bertemu?",
+      "meaning_en": "A female student and a male student are talking. Where will the two of them meet?"
+     },
+     {
+      "ruby": "あしたの えいが、どこで {会|あ}いましょうか。えきの {前|まえ}は どうですか。",
+      "romaji": "ashita no eiga, doko de aimashou ka. eki no mae wa dou desu ka.",
+      "meaning_id": "Untuk nonton film besok, kita bertemu di mana? Bagaimana kalau di depan stasiun?",
+      "meaning_en": "For the movie tomorrow, where shall we meet? How about in front of the station?"
+     },
+     {
+      "ruby": "えきの {前|まえ}は {人|ひと}が {多|おお}いですから、えいがかんの {中|なか}の きっさてんは どうですか。",
+      "romaji": "eki no mae wa hito ga ooi desu kara, eigakan no naka no kissaten wa dou desu ka.",
+      "meaning_id": "Di depan stasiun banyak orang, jadi bagaimana kalau di kafe di dalam bioskop?",
+      "meaning_en": "It's crowded in front of the station, so how about the café inside the cinema?"
+     },
+     {
+      "ruby": "きっさてんは あしたは {休|やす}みですよ。",
+      "romaji": "kissaten wa ashita wa yasumi desu yo.",
+      "meaning_id": "Kafenya besok tutup, lho.",
+      "meaning_en": "The café is closed tomorrow, you know."
+     },
+     {
+      "ruby": "そうですか。じゃ、えいがかんの {入口|いりぐち}で {会|あ}いましょう。",
+      "romaji": "sou desu ka. ja, eigakan no iriguchi de aimashou.",
+      "meaning_id": "Oh, begitu. Kalau begitu, kita bertemu di pintu masuk bioskop.",
+      "meaning_en": "I see. Then let's meet at the cinema entrance."
+     },
+     {
+      "ruby": "はい。",
+      "romaji": "hai.",
+      "meaning_id": "Ya.",
+      "meaning_en": "Okay."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_1-06",
+   "mondai": "choukai_1",
+   "options": [
+    "くだもの",
+    "おべんとう",
+    "のみもの",
+    "おかし"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "男の人と 女の人が 電話で 話しています。女の人は 何を 持って いきますか。"
+    },
+    {
+     "speaker": "M",
+     "text": "もしもし、きょうの ピクニック、ぼくが おべんとうを 持って いきます。"
+    },
+    {
+     "speaker": "F",
+     "text": "ありがとう。じゃ、わたしは のみものを 持って いきますね。"
+    },
+    {
+     "speaker": "M",
+     "text": "のみものは 田中さんが 持って きますよ。"
+    },
+    {
+     "speaker": "F",
+     "text": "そうですか。じゃ、くだものを 持って いきます。"
+    },
+    {
+     "speaker": "M",
+     "text": "おねがいします。"
+    }
+   ],
+   "ask": "女の人は 何を 持って いきますか。",
+   "explanation": "Minuman dibawa {田中|たなか}さん, jadi dia membawa くだもの (kudamono) = buah.",
+   "explanation_en": "{田中|たなか}さん brings the drinks, so she brings くだもの (kudamono) = fruit.",
+   "reading": {
+    "ask": {
+     "ruby": "{女|おんな}の{人|ひと}は {何|なに}を {持|も}って いきますか。",
+     "romaji": "onna no hito wa nani o motte ikimasu ka.",
+     "meaning_id": "Apa yang akan dibawa perempuan itu?",
+     "meaning_en": "What will the woman bring?"
+    },
+    "options": [
+     {
+      "ruby": "くだもの",
+      "romaji": "kudamono",
+      "meaning_id": "buah",
+      "meaning_en": "fruit"
+     },
+     {
+      "ruby": "おべんとう",
+      "romaji": "obentou",
+      "meaning_id": "bekal makan",
+      "meaning_en": "lunch boxes"
+     },
+     {
+      "ruby": "のみもの",
+      "romaji": "nomimono",
+      "meaning_id": "minuman",
+      "meaning_en": "drinks"
+     },
+     {
+      "ruby": "おかし",
+      "romaji": "okashi",
+      "meaning_id": "camilan",
+      "meaning_en": "snacks"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{男|おとこ}の{人|ひと}と {女|おんな}の{人|ひと}が {電話|でんわ}で {話|はな}しています。{女|おんな}の{人|ひと}は {何|なに}を {持|も}って いきますか。",
+      "romaji": "otoko no hito to onna no hito ga denwa de hanashite imasu. onna no hito wa nani o motte ikimasu ka.",
+      "meaning_id": "Seorang laki-laki dan seorang perempuan sedang berbicara di telepon. Apa yang akan dibawa perempuan itu?",
+      "meaning_en": "A man and a woman are talking on the phone. What will the woman bring?"
+     },
+     {
+      "ruby": "もしもし、きょうの ピクニック、ぼくが おべんとうを {持|も}って いきます。",
+      "romaji": "moshimoshi, kyou no pikunikku, boku ga obentou o motte ikimasu.",
+      "meaning_id": "Halo, untuk piknik hari ini, saya yang bawa bekal makan.",
+      "meaning_en": "Hello, for today's picnic, I'll bring the lunch boxes."
+     },
+     {
+      "ruby": "ありがとう。じゃ、わたしは のみものを {持|も}って いきますね。",
+      "romaji": "arigatou. ja, watashi wa nomimono o motte ikimasu ne.",
+      "meaning_id": "Terima kasih. Kalau begitu, saya bawa minuman, ya.",
+      "meaning_en": "Thanks. Then I'll bring drinks."
+     },
+     {
+      "ruby": "のみものは {田中|たなか}さんが {持|も}って きますよ。",
+      "romaji": "nomimono wa tanaka-san ga motte kimasu yo.",
+      "meaning_id": "Minuman dibawa Tanaka-san, lho.",
+      "meaning_en": "Tanaka-san is bringing the drinks, you know."
+     },
+     {
+      "ruby": "そうですか。じゃ、くだものを {持|も}って いきます。",
+      "romaji": "sou desu ka. ja, kudamono o motte ikimasu.",
+      "meaning_id": "Oh, begitu. Kalau begitu, saya bawa buah.",
+      "meaning_en": "I see. Then I'll bring fruit."
+     },
+     {
+      "ruby": "おねがいします。",
+      "romaji": "onegaishimasu.",
+      "meaning_id": "Tolong, ya.",
+      "meaning_en": "Please do."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_1-07",
+   "mondai": "choukai_1",
+   "options": [
+    "らいしゅうの 火曜日",
+    "らいしゅうの 月曜日",
+    "あした",
+    "きょう"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "先生が 話しています。学生は しゅくだいを いつ 出しますか。"
+    },
+    {
+     "speaker": "F",
+     "text": "きょうの しゅくだいは 作文です。日本の すきな ものに ついて 書いて ください。らいしゅうの 月曜日は 休みですから、火曜日に 出して ください。"
+    }
+   ],
+   "ask": "学生は しゅくだいを いつ 出しますか。",
+   "explanation": "{月曜日|げつようび}は {休|やす}み (Senin libur) → {火曜日|かようび}に {出|だ}す (dikumpulkan hari Selasa).",
+   "explanation_en": "{月曜日|げつようび}は {休|やす}み (Monday is a holiday) → {火曜日|かようび}に {出|だ}す (hand it in on Tuesday).",
+   "reading": {
+    "ask": {
+     "ruby": "{学生|がくせい}は しゅくだいを いつ {出|だ}しますか。",
+     "romaji": "gakusei wa shukudai o itsu dashimasu ka.",
+     "meaning_id": "Kapan para siswa menyerahkan PR?",
+     "meaning_en": "When will the students hand in their homework?"
+    },
+    "options": [
+     {
+      "ruby": "らいしゅうの {火曜日|かようび}",
+      "romaji": "raishuu no kayoubi",
+      "meaning_id": "Selasa minggu depan",
+      "meaning_en": "next Tuesday"
+     },
+     {
+      "ruby": "らいしゅうの {月曜日|げつようび}",
+      "romaji": "raishuu no getsuyoubi",
+      "meaning_id": "Senin minggu depan",
+      "meaning_en": "next Monday"
+     },
+     {
+      "ruby": "あした",
+      "romaji": "ashita",
+      "meaning_id": "besok",
+      "meaning_en": "tomorrow"
+     },
+     {
+      "ruby": "きょう",
+      "romaji": "kyou",
+      "meaning_id": "hari ini",
+      "meaning_en": "today"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{先生|せんせい}が {話|はな}しています。{学生|がくせい}は しゅくだいを いつ {出|だ}しますか。",
+      "romaji": "sensei ga hanashite imasu. gakusei wa shukudai o itsu dashimasu ka.",
+      "meaning_id": "Guru sedang berbicara. Kapan para siswa menyerahkan PR?",
+      "meaning_en": "A teacher is speaking. When will the students hand in their homework?"
+     },
+     {
+      "ruby": "きょうの しゅくだいは {作文|さくぶん}です。{日本|にほん}の すきな ものに ついて {書|か}いて ください。らいしゅうの {月曜日|げつようび}は {休|やす}みですから、{火曜日|かようび}に {出|だ}して ください。",
+      "romaji": "kyou no shukudai wa sakubun desu. nihon no suki na mono ni tsuite kaite kudasai. raishuu no getsuyoubi wa yasumi desu kara, kayoubi ni dashite kudasai.",
+      "meaning_id": "PR hari ini adalah karangan. Tulislah tentang hal yang kalian sukai dari Jepang. Senin minggu depan libur, jadi serahkan pada hari Selasa.",
+      "meaning_en": "Today's homework is an essay. Please write about something you like about Japan. Next Monday is a holiday, so please hand it in on Tuesday."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_2-01",
+   "mondai": "choukai_2",
+   "options": [
+    "5月8日",
+    "5月9日",
+    "4月8日",
+    "5月18日"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "男の人と 女の人が 話しています。女の人の たんじょうびは いつですか。"
+    },
+    {
+     "speaker": "M",
+     "text": "林さんの たんじょうびは いつですか。"
+    },
+    {
+     "speaker": "F",
+     "text": "5月8日です。"
+    },
+    {
+     "speaker": "M",
+     "text": "え、ようかですか。ぼくは 5月9日です。"
+    },
+    {
+     "speaker": "F",
+     "text": "そうですか。ちかいですね。"
+    }
+   ],
+   "ask": "女の人の たんじょうびは いつですか。",
+   "explanation": "5{月|がつ}{8日|ようか} (go-gatsu youka) = 8 Mei. 5{月|がつ}{9日|ここのか} adalah ulang tahun si laki-laki.",
+   "explanation_en": "5{月|がつ}{8日|ようか} (go-gatsu youka) = May 8. 5{月|がつ}{9日|ここのか} is the man's birthday.",
+   "reading": {
+    "ask": {
+     "ruby": "{女|おんな}の{人|ひと}の たんじょうびは いつですか。",
+     "romaji": "onna no hito no tanjoubi wa itsu desu ka.",
+     "meaning_id": "Kapan ulang tahun perempuan itu?",
+     "meaning_en": "When is the woman's birthday?"
+    },
+    "options": [
+     {
+      "ruby": "5{月|がつ}{8日|ようか}",
+      "romaji": "5-gatsu youka",
+      "meaning_id": "8 Mei",
+      "meaning_en": "May 8"
+     },
+     {
+      "ruby": "5{月|がつ}{9日|ここのか}",
+      "romaji": "5-gatsu kokonoka",
+      "meaning_id": "9 Mei",
+      "meaning_en": "May 9"
+     },
+     {
+      "ruby": "4{月|がつ}{8日|ようか}",
+      "romaji": "4-gatsu youka",
+      "meaning_id": "8 April",
+      "meaning_en": "April 8"
+     },
+     {
+      "ruby": "5{月|がつ}18{日|にち}",
+      "romaji": "5-gatsu 18-nichi",
+      "meaning_id": "18 Mei",
+      "meaning_en": "May 18"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{男|おとこ}の{人|ひと}と {女|おんな}の{人|ひと}が {話|はな}しています。{女|おんな}の{人|ひと}の たんじょうびは いつですか。",
+      "romaji": "otoko no hito to onna no hito ga hanashite imasu. onna no hito no tanjoubi wa itsu desu ka.",
+      "meaning_id": "Seorang laki-laki dan seorang perempuan sedang berbicara. Kapan ulang tahun perempuan itu?",
+      "meaning_en": "A man and a woman are talking. When is the woman's birthday?"
+     },
+     {
+      "ruby": "{林|はやし}さんの たんじょうびは いつですか。",
+      "romaji": "hayashi-san no tanjoubi wa itsu desu ka.",
+      "meaning_id": "Hayashi-san, ulang tahunmu kapan?",
+      "meaning_en": "Hayashi-san, when is your birthday?"
+     },
+     {
+      "ruby": "5{月|がつ}{8日|ようか}です。",
+      "romaji": "5-gatsu youka desu.",
+      "meaning_id": "Tanggal 8 Mei.",
+      "meaning_en": "May 8th."
+     },
+     {
+      "ruby": "え、ようかですか。ぼくは 5{月|がつ}{9日|ここのか}です。",
+      "romaji": "e, youka desu ka. boku wa 5-gatsu kokonoka desu.",
+      "meaning_id": "Oh, tanggal 8? Saya tanggal 9 Mei.",
+      "meaning_en": "Oh, the 8th? Mine is May 9th."
+     },
+     {
+      "ruby": "そうですか。ちかいですね。",
+      "romaji": "sou desu ka. chikai desu ne.",
+      "meaning_id": "Oh ya? Dekat, ya.",
+      "meaning_en": "Really? They're close."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_2-02",
+   "mondai": "choukai_2",
+   "options": [
+    "プールへ 行きました。",
+    "テニスを しました。",
+    "本を 読みました。",
+    "うちで 休みました。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "女の人と 男の人が 話しています。男の人は 日曜日 何を しましたか。"
+    },
+    {
+     "speaker": "F",
+     "text": "しゅうまつは 何を しましたか。"
+    },
+    {
+     "speaker": "M",
+     "text": "土曜日は 雨でしたから、うちで 本を 読みました。"
+    },
+    {
+     "speaker": "F",
+     "text": "日曜日は?"
+    },
+    {
+     "speaker": "M",
+     "text": "日曜日は プールへ 行きました。友だちと テニスを したかったですが、友だちは いそがしかったです。"
+    }
+   ],
+   "ask": "男の人は 日曜日 何を しましたか。",
+   "explanation": "Hari Minggu: プール (puuru, kolam renang). Tenis hanya keinginan (したかったです).",
+   "explanation_en": "Sunday: プール (puuru, the pool). Tennis was only a wish (したかったです).",
+   "reading": {
+    "ask": {
+     "ruby": "{男|おとこ}の{人|ひと}は {日曜日|にちようび} {何|なに}を しましたか。",
+     "romaji": "otoko no hito wa nichiyoubi nani o shimashita ka.",
+     "meaning_id": "Apa yang dilakukan laki-laki itu pada hari Minggu?",
+     "meaning_en": "What did the man do on Sunday?"
+    },
+    "options": [
+     {
+      "ruby": "プールへ {行|い}きました。",
+      "romaji": "puuru e ikimashita.",
+      "meaning_id": "Pergi ke kolam renang.",
+      "meaning_en": "Went to the pool."
+     },
+     {
+      "ruby": "テニスを しました。",
+      "romaji": "tenisu o shimashita.",
+      "meaning_id": "Bermain tenis.",
+      "meaning_en": "Played tennis."
+     },
+     {
+      "ruby": "{本|ほん}を {読|よ}みました。",
+      "romaji": "hon o yomimashita.",
+      "meaning_id": "Membaca buku.",
+      "meaning_en": "Read a book."
+     },
+     {
+      "ruby": "うちで {休|やす}みました。",
+      "romaji": "uchi de yasumimashita.",
+      "meaning_id": "Beristirahat di rumah.",
+      "meaning_en": "Rested at home."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{女|おんな}の{人|ひと}と {男|おとこ}の{人|ひと}が {話|はな}しています。{男|おとこ}の{人|ひと}は {日曜日|にちようび} {何|なに}を しましたか。",
+      "romaji": "onna no hito to otoko no hito ga hanashite imasu. otoko no hito wa nichiyoubi nani o shimashita ka.",
+      "meaning_id": "Seorang perempuan dan seorang laki-laki sedang berbicara. Apa yang dilakukan laki-laki itu pada hari Minggu?",
+      "meaning_en": "A woman and a man are talking. What did the man do on Sunday?"
+     },
+     {
+      "ruby": "しゅうまつは {何|なに}を しましたか。",
+      "romaji": "shuumatsu wa nani o shimashita ka.",
+      "meaning_id": "Akhir pekan kemarin kamu melakukan apa?",
+      "meaning_en": "What did you do on the weekend?"
+     },
+     {
+      "ruby": "{土曜日|どようび}は {雨|あめ}でしたから、うちで {本|ほん}を {読|よ}みました。",
+      "romaji": "doyoubi wa ame deshita kara, uchi de hon o yomimashita.",
+      "meaning_id": "Hari Sabtu hujan, jadi saya membaca buku di rumah.",
+      "meaning_en": "It rained on Saturday, so I read a book at home."
+     },
+     {
+      "ruby": "{日曜日|にちようび}は?",
+      "romaji": "nichiyoubi wa?",
+      "meaning_id": "Hari Minggu?",
+      "meaning_en": "And on Sunday?"
+     },
+     {
+      "ruby": "{日曜日|にちようび}は プールへ {行|い}きました。{友|とも}だちと テニスを したかったですが、{友|とも}だちは いそがしかったです。",
+      "romaji": "nichiyoubi wa puuru e ikimashita. tomodachi to tenisu o shitakatta desu ga, tomodachi wa isogashikatta desu.",
+      "meaning_id": "Hari Minggu saya pergi ke kolam renang. Saya ingin bermain tenis dengan teman, tetapi teman saya sibuk.",
+      "meaning_en": "On Sunday I went to the pool. I wanted to play tennis with a friend, but my friend was busy."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_2-03",
+   "mondai": "choukai_2",
+   "options": [
+    "5人",
+    "4人",
+    "6人",
+    "3人"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "男の人と 女の人が 話しています。女の人の かぞくは 何人ですか。"
+    },
+    {
+     "speaker": "M",
+     "text": "ごかぞくは 何人ですか。"
+    },
+    {
+     "speaker": "F",
+     "text": "父と 母と 姉と わたしです。あ、犬も います。"
+    },
+    {
+     "speaker": "M",
+     "text": "そうですか。"
+    },
+    {
+     "speaker": "F",
+     "text": "兄も いますが、今は アメリカに すんで います。"
+    }
+   ],
+   "ask": "女の人の かぞくは 何人ですか。",
+   "explanation": "{父|ちち}・{母|はは}・{姉|あね}・わたし・{兄|あに} = 5{人|にん} (go-nin). Anjing tidak dihitung dengan {人|にん}.",
+   "explanation_en": "{父|ちち}, {母|はは}, {姉|あね}, わたし and {兄|あに} = 5{人|にん} (go-nin). The dog is not counted with {人|にん}.",
+   "reading": {
+    "ask": {
+     "ruby": "{女|おんな}の{人|ひと}の かぞくは {何|なん}{人|にん}ですか。",
+     "romaji": "onna no hito no kazoku wa nannin desu ka.",
+     "meaning_id": "Keluarga perempuan itu ada berapa orang?",
+     "meaning_en": "How many people are in the woman's family?"
+    },
+    "options": [
+     {
+      "ruby": "5{人|にん}",
+      "romaji": "5-nin",
+      "meaning_id": "5 orang",
+      "meaning_en": "five people"
+     },
+     {
+      "ruby": "4{人|にん}",
+      "romaji": "4-nin",
+      "meaning_id": "4 orang",
+      "meaning_en": "four people"
+     },
+     {
+      "ruby": "6{人|にん}",
+      "romaji": "6-nin",
+      "meaning_id": "6 orang",
+      "meaning_en": "six people"
+     },
+     {
+      "ruby": "3{人|にん}",
+      "romaji": "3-nin",
+      "meaning_id": "3 orang",
+      "meaning_en": "three people"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{男|おとこ}の{人|ひと}と {女|おんな}の{人|ひと}が {話|はな}しています。{女|おんな}の{人|ひと}の かぞくは {何|なん}{人|にん}ですか。",
+      "romaji": "otoko no hito to onna no hito ga hanashite imasu. onna no hito no kazoku wa nannin desu ka.",
+      "meaning_id": "Seorang laki-laki dan seorang perempuan sedang berbicara. Keluarga perempuan itu ada berapa orang?",
+      "meaning_en": "A man and a woman are talking. How many people are in the woman's family?"
+     },
+     {
+      "ruby": "ごかぞくは {何|なん}{人|にん}ですか。",
+      "romaji": "gokazoku wa nannin desu ka.",
+      "meaning_id": "Keluargamu ada berapa orang?",
+      "meaning_en": "How many people are in your family?"
+     },
+     {
+      "ruby": "{父|ちち}と {母|はは}と {姉|あね}と わたしです。あ、{犬|いぬ}も います。",
+      "romaji": "chichi to haha to ane to watashi desu. a, inu mo imasu.",
+      "meaning_id": "Ayah, ibu, kakak perempuan, dan saya. Oh, ada anjing juga.",
+      "meaning_en": "My father, my mother, my older sister and me. Oh, there's a dog too."
+     },
+     {
+      "ruby": "そうですか。",
+      "romaji": "sou desu ka.",
+      "meaning_id": "Oh, begitu.",
+      "meaning_en": "I see."
+     },
+     {
+      "ruby": "{兄|あに}も いますが、{今|いま}は アメリカに すんで います。",
+      "romaji": "ani mo imasu ga, ima wa amerika ni sunde imasu.",
+      "meaning_id": "Ada kakak laki-laki juga, tetapi sekarang dia tinggal di Amerika.",
+      "meaning_en": "I also have an older brother, but he lives in America now."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_2-04",
+   "mondai": "choukai_2",
+   "options": [
+    "6時間",
+    "7時間",
+    "5時間",
+    "12時間"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "女の人と 男の人が 話しています。男の人は 毎日 何時間 ねますか。"
+    },
+    {
+     "speaker": "F",
+     "text": "毎日 何時に ねますか。"
+    },
+    {
+     "speaker": "M",
+     "text": "12時ごろ ねます。"
+    },
+    {
+     "speaker": "F",
+     "text": "何時に おきますか。"
+    },
+    {
+     "speaker": "M",
+     "text": "6時に おきます。"
+    }
+   ],
+   "ask": "男の人は 毎日 何時間 ねますか。",
+   "explanation": "12{時|じ} sampai 6{時|じ} = 6{時間|じかん} (roku-jikan).",
+   "explanation_en": "From 12 to 6 = 6{時間|じかん} (roku-jikan), six hours.",
+   "reading": {
+    "ask": {
+     "ruby": "{男|おとこ}の{人|ひと}は {毎日|まいにち} {何|なん}{時間|じかん} ねますか。",
+     "romaji": "otoko no hito wa mainichi nanjikan nemasu ka.",
+     "meaning_id": "Berapa jam laki-laki itu tidur setiap hari?",
+     "meaning_en": "How many hours does the man sleep every day?"
+    },
+    "options": [
+     {
+      "ruby": "6{時間|じかん}",
+      "romaji": "6-jikan",
+      "meaning_id": "6 jam",
+      "meaning_en": "6 hours"
+     },
+     {
+      "ruby": "7{時間|じかん}",
+      "romaji": "7-jikan",
+      "meaning_id": "7 jam",
+      "meaning_en": "7 hours"
+     },
+     {
+      "ruby": "5{時間|じかん}",
+      "romaji": "5-jikan",
+      "meaning_id": "5 jam",
+      "meaning_en": "5 hours"
+     },
+     {
+      "ruby": "12{時間|じかん}",
+      "romaji": "12-jikan",
+      "meaning_id": "12 jam",
+      "meaning_en": "12 hours"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{女|おんな}の{人|ひと}と {男|おとこ}の{人|ひと}が {話|はな}しています。{男|おとこ}の{人|ひと}は {毎日|まいにち} {何|なん}{時間|じかん} ねますか。",
+      "romaji": "onna no hito to otoko no hito ga hanashite imasu. otoko no hito wa mainichi nanjikan nemasu ka.",
+      "meaning_id": "Seorang perempuan dan seorang laki-laki sedang berbicara. Berapa jam laki-laki itu tidur setiap hari?",
+      "meaning_en": "A woman and a man are talking. How many hours does the man sleep every day?"
+     },
+     {
+      "ruby": "{毎日|まいにち} {何|なん}{時|じ}に ねますか。",
+      "romaji": "mainichi nanji ni nemasu ka.",
+      "meaning_id": "Setiap hari tidur jam berapa?",
+      "meaning_en": "What time do you go to bed every day?"
+     },
+     {
+      "ruby": "12{時|じ}ごろ ねます。",
+      "romaji": "12-ji goro nemasu.",
+      "meaning_id": "Sekitar jam 12.",
+      "meaning_en": "Around 12."
+     },
+     {
+      "ruby": "{何|なん}{時|じ}に おきますか。",
+      "romaji": "nanji ni okimasu ka.",
+      "meaning_id": "Bangun jam berapa?",
+      "meaning_en": "What time do you get up?"
+     },
+     {
+      "ruby": "6{時|じ}に おきます。",
+      "romaji": "6-ji ni okimasu.",
+      "meaning_id": "Saya bangun jam 6.",
+      "meaning_en": "I get up at 6."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_2-05",
+   "mondai": "choukai_2",
+   "options": [
+    "あたまが いたかったから",
+    "かぜを ひいたから",
+    "しごとが いそがしかったから",
+    "びょういんで はたらいたから"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "男の学生と 女の学生が 話しています。女の学生は どうして きのう 学校を 休みましたか。"
+    },
+    {
+     "speaker": "M",
+     "text": "きのう 学校に 来ませんでしたね。"
+    },
+    {
+     "speaker": "F",
+     "text": "ええ、あたまが いたかったですから、びょういんへ 行きました。"
+    },
+    {
+     "speaker": "M",
+     "text": "かぜですか。"
+    },
+    {
+     "speaker": "F",
+     "text": "いいえ、かぜじゃ ありません。もう だいじょうぶです。"
+    }
+   ],
+   "ask": "女の学生は どうして きのう 学校を 休みましたか。",
+   "explanation": "あたまが いたかった (atama ga itakatta) = sakit kepala. Dia bilang bukan かぜ (kaze, pilek).",
+   "explanation_en": "あたまが いたかった (atama ga itakatta) = she had a headache. She says it was not かぜ (kaze, a cold).",
+   "reading": {
+    "ask": {
+     "ruby": "{女|おんな}の{学生|がくせい}は どうして きのう {学校|がっこう}を {休|やす}みましたか。",
+     "romaji": "onna no gakusei wa doushite kinou gakkou o yasumimashita ka.",
+     "meaning_id": "Kenapa siswi itu kemarin tidak masuk sekolah?",
+     "meaning_en": "Why was the female student absent from school yesterday?"
+    },
+    "options": [
+     {
+      "ruby": "あたまが いたかったから",
+      "romaji": "atama ga itakatta kara",
+      "meaning_id": "karena kepalanya sakit",
+      "meaning_en": "because of a headache"
+     },
+     {
+      "ruby": "かぜを ひいたから",
+      "romaji": "kaze o hiita kara",
+      "meaning_id": "karena masuk angin",
+      "meaning_en": "because of a cold"
+     },
+     {
+      "ruby": "しごとが いそがしかったから",
+      "romaji": "shigoto ga isogashikatta kara",
+      "meaning_id": "karena pekerjaannya sibuk",
+      "meaning_en": "because work was busy"
+     },
+     {
+      "ruby": "びょういんで はたらいたから",
+      "romaji": "byouin de hataraita kara",
+      "meaning_id": "karena bekerja di rumah sakit",
+      "meaning_en": "because of working at the hospital"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{男|おとこ}の{学生|がくせい}と {女|おんな}の{学生|がくせい}が {話|はな}しています。{女|おんな}の{学生|がくせい}は どうして きのう {学校|がっこう}を {休|やす}みましたか。",
+      "romaji": "otoko no gakusei to onna no gakusei ga hanashite imasu. onna no gakusei wa doushite kinou gakkou o yasumimashita ka.",
+      "meaning_id": "Seorang siswa dan seorang siswi sedang berbicara. Kenapa siswi itu kemarin tidak masuk sekolah?",
+      "meaning_en": "A male student and a female student are talking. Why was the female student absent from school yesterday?"
+     },
+     {
+      "ruby": "きのう {学校|がっこう}に {来|き}ませんでしたね。",
+      "romaji": "kinou gakkou ni kimasen deshita ne.",
+      "meaning_id": "Kemarin kamu tidak datang ke sekolah, ya.",
+      "meaning_en": "You didn't come to school yesterday."
+     },
+     {
+      "ruby": "ええ、あたまが いたかったですから、びょういんへ {行|い}きました。",
+      "romaji": "ee, atama ga itakatta desu kara, byouin e ikimashita.",
+      "meaning_id": "Iya, kepala saya sakit, jadi saya pergi ke rumah sakit.",
+      "meaning_en": "Right, I had a headache, so I went to the hospital."
+     },
+     {
+      "ruby": "かぜですか。",
+      "romaji": "kaze desu ka.",
+      "meaning_id": "Masuk angin?",
+      "meaning_en": "Was it a cold?"
+     },
+     {
+      "ruby": "いいえ、かぜじゃ ありません。もう だいじょうぶです。",
+      "romaji": "iie, kaze ja arimasen. mou daijoubu desu.",
+      "meaning_id": "Bukan, bukan masuk angin. Sekarang sudah tidak apa-apa.",
+      "meaning_en": "No, it wasn't a cold. I'm fine now."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_2-06",
+   "mondai": "choukai_2",
+   "options": [
+    "400円",
+    "250円",
+    "300円",
+    "350円"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "店で 女の人と 店の 人が 話しています。女の人は ぜんぶで いくら はらいますか。"
+    },
+    {
+     "speaker": "F",
+     "text": "この ノートを 2さつ ください。いくらですか。"
+    },
+    {
+     "speaker": "M",
+     "text": "1さつ 150円です。"
+    },
+    {
+     "speaker": "F",
+     "text": "それから、この ボールペンも ください。"
+    },
+    {
+     "speaker": "M",
+     "text": "ボールペンは 100円です。"
+    }
+   ],
+   "ask": "女の人は ぜんぶで いくら はらいますか。",
+   "explanation": "Dua buku tulis dan satu bolpoin: 150{円|えん} × 2 + 100{円|えん} = 400{円|えん} (yonhyaku-en).",
+   "explanation_en": "Two notebooks and one ballpoint pen: 150{円|えん} × 2 + 100{円|えん} = 400{円|えん} (yonhyaku-en).",
+   "reading": {
+    "ask": {
+     "ruby": "{女|おんな}の{人|ひと}は ぜんぶで いくら はらいますか。",
+     "romaji": "onna no hito wa zenbu de ikura haraimasu ka.",
+     "meaning_id": "Berapa total yang dibayar perempuan itu?",
+     "meaning_en": "How much does the woman pay in total?"
+    },
+    "options": [
+     {
+      "ruby": "400{円|えん}",
+      "romaji": "400-en",
+      "meaning_id": "400 yen",
+      "meaning_en": "400 yen"
+     },
+     {
+      "ruby": "250{円|えん}",
+      "romaji": "250-en",
+      "meaning_id": "250 yen",
+      "meaning_en": "250 yen"
+     },
+     {
+      "ruby": "300{円|えん}",
+      "romaji": "300-en",
+      "meaning_id": "300 yen",
+      "meaning_en": "300 yen"
+     },
+     {
+      "ruby": "350{円|えん}",
+      "romaji": "350-en",
+      "meaning_id": "350 yen",
+      "meaning_en": "350 yen"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{店|みせ}で {女|おんな}の{人|ひと}と {店|みせ}の {人|ひと}が {話|はな}しています。{女|おんな}の{人|ひと}は ぜんぶで いくら はらいますか。",
+      "romaji": "mise de onna no hito to mise no hito ga hanashite imasu. onna no hito wa zenbu de ikura haraimasu ka.",
+      "meaning_id": "Di toko, seorang perempuan dan pegawai toko sedang berbicara. Berapa total yang dibayar perempuan itu?",
+      "meaning_en": "At a shop, a woman and a shop clerk are talking. How much does the woman pay in total?"
+     },
+     {
+      "ruby": "この ノートを 2さつ ください。いくらですか。",
+      "romaji": "kono nooto o 2-satsu kudasai. ikura desu ka.",
+      "meaning_id": "Saya minta buku catatan ini 2 buah. Berapa harganya?",
+      "meaning_en": "Two of these notebooks, please. How much are they?"
+     },
+     {
+      "ruby": "1さつ 150{円|えん}です。",
+      "romaji": "1-satsu 150-en desu.",
+      "meaning_id": "Satu buah 150 yen.",
+      "meaning_en": "They're 150 yen each."
+     },
+     {
+      "ruby": "それから、この ボールペンも ください。",
+      "romaji": "sore kara, kono boorupen mo kudasai.",
+      "meaning_id": "Lalu, bolpoin ini juga, ya.",
+      "meaning_en": "And this ballpoint pen too, please."
+     },
+     {
+      "ruby": "ボールペンは 100{円|えん}です。",
+      "romaji": "boorupen wa 100-en desu.",
+      "meaning_id": "Bolpoinnya 100 yen.",
+      "meaning_en": "The ballpoint pen is 100 yen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_3-01",
+   "mondai": "choukai_3",
+   "options": [
+    "いただきます。",
+    "ごちそうさまでした。",
+    "おじゃましました。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "友だちの 家で ごはんを 食べます。食べる 前に 何と 言いますか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Sebelum makan: いただきます (itadakimasu). Sesudah makan: ごちそうさまでした (gochisousama deshita).",
+   "explanation_en": "Before eating: いただきます (itadakimasu). After eating: ごちそうさまでした (gochisousama deshita).",
+   "reading": {
+    "options": [
+     {
+      "ruby": "いただきます。",
+      "romaji": "itadakimasu.",
+      "meaning_id": "Itadakimasu. (ucapan sebelum makan)",
+      "meaning_en": "Itadakimasu. (said before eating)"
+     },
+     {
+      "ruby": "ごちそうさまでした。",
+      "romaji": "gochisousama deshita.",
+      "meaning_id": "Terima kasih atas makanannya. (setelah makan)",
+      "meaning_en": "Thank you for the meal. (said after eating)"
+     },
+     {
+      "ruby": "おじゃましました。",
+      "romaji": "ojama shimashita.",
+      "meaning_id": "Maaf sudah mengganggu. (saat pamit dari rumah orang)",
+      "meaning_en": "Sorry to have intruded. (said when leaving someone's home)"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{友|とも}だちの {家|いえ}で ごはんを {食|た}べます。{食|た}べる {前|まえ}に {何|なん}と {言|い}いますか。",
+      "romaji": "tomodachi no ie de gohan o tabemasu. taberu mae ni nan to iimasu ka.",
+      "meaning_id": "Anda makan di rumah teman. Apa yang Anda ucapkan sebelum makan?",
+      "meaning_en": "You're eating at a friend's house. What do you say before eating?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_3-02",
+   "mondai": "choukai_3",
+   "options": [
+    "しつれいします。",
+    "いってきます。",
+    "おやすみなさい。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "先生の へやに 入ります。何と 言いますか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Masuk ruangan guru atau atasan: しつれいします (shitsurei shimasu).",
+   "explanation_en": "Entering a teacher's or a boss's room: しつれいします (shitsurei shimasu).",
+   "reading": {
+    "options": [
+     {
+      "ruby": "しつれいします。",
+      "romaji": "shitsurei shimasu.",
+      "meaning_id": "Permisi. (saat masuk ruangan)",
+      "meaning_en": "Excuse me. (when entering a room)"
+     },
+     {
+      "ruby": "いってきます。",
+      "romaji": "ittekimasu.",
+      "meaning_id": "Saya berangkat. (saat keluar rumah)",
+      "meaning_en": "I'm off. (when leaving home)"
+     },
+     {
+      "ruby": "おやすみなさい。",
+      "romaji": "oyasuminasai.",
+      "meaning_id": "Selamat tidur.",
+      "meaning_en": "Good night."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{先生|せんせい}の へやに {入|はい}ります。{何|なん}と {言|い}いますか。",
+      "romaji": "sensei no heya ni hairimasu. nan to iimasu ka.",
+      "meaning_id": "Anda masuk ke ruangan guru. Apa yang Anda ucapkan?",
+      "meaning_en": "You're entering the teacher's office. What do you say?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_3-03",
+   "mondai": "choukai_3",
+   "options": [
+    "すみません、あの かばんを 見せて ください。",
+    "すみません、あの かばんを 見て ください。",
+    "あの かばんを 見ましょう。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "店で あの かばんが 見たいです。店の 人に 何と 言いますか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "{見|み}せて ください (misete kudasai) = tolong perlihatkan. {見|み}て ください (mite kudasai) = tolong lihat.",
+   "explanation_en": "{見|み}せて ください (misete kudasai) = please show me. {見|み}て ください (mite kudasai) = please look.",
+   "reading": {
+    "options": [
+     {
+      "ruby": "すみません、あの かばんを {見|み}せて ください。",
+      "romaji": "sumimasen, ano kaban o misete kudasai.",
+      "meaning_id": "Permisi, tolong perlihatkan tas itu.",
+      "meaning_en": "Excuse me, please show me that bag."
+     },
+     {
+      "ruby": "すみません、あの かばんを {見|み}て ください。",
+      "romaji": "sumimasen, ano kaban o mite kudasai.",
+      "meaning_id": "Permisi, tolong lihat tas itu.",
+      "meaning_en": "Excuse me, please look at that bag."
+     },
+     {
+      "ruby": "あの かばんを {見|み}ましょう。",
+      "romaji": "ano kaban o mimashou.",
+      "meaning_id": "Ayo kita lihat tas itu.",
+      "meaning_en": "Let's look at that bag."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{店|みせ}で あの かばんが {見|み}たいです。{店|みせ}の {人|ひと}に {何|なん}と {言|い}いますか。",
+      "romaji": "mise de ano kaban ga mitai desu. mise no hito ni nan to iimasu ka.",
+      "meaning_id": "Di toko, Anda ingin melihat tas itu. Apa yang Anda katakan kepada pegawai toko?",
+      "meaning_en": "In a shop, you want to look at that bag. What do you say to the clerk?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_3-04",
+   "mondai": "choukai_3",
+   "options": [
+    "わたしの ペンを つかいますか。",
+    "わたしの ペンを かりますか。",
+    "ペンを かして ください。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "友だちが ペンを わすれました。何と 言いますか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Menawarkan barang sendiri: つかいますか (tsukaimasu ka). かりる (kariru) = meminjam dari orang lain.",
+   "explanation_en": "Offering your own thing: つかいますか (tsukaimasu ka). かりる (kariru) = to borrow from someone.",
+   "reading": {
+    "options": [
+     {
+      "ruby": "わたしの ペンを つかいますか。",
+      "romaji": "watashi no pen o tsukaimasu ka.",
+      "meaning_id": "Mau pakai pena saya?",
+      "meaning_en": "Would you like to use my pen?"
+     },
+     {
+      "ruby": "わたしの ペンを かりますか。",
+      "romaji": "watashi no pen o karimasu ka.",
+      "meaning_id": "Apakah kamu akan meminjam pena saya?",
+      "meaning_en": "Will you borrow my pen?"
+     },
+     {
+      "ruby": "ペンを かして ください。",
+      "romaji": "pen o kashite kudasai.",
+      "meaning_id": "Tolong pinjamkan pena.",
+      "meaning_en": "Please lend me a pen."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{友|とも}だちが ペンを わすれました。{何|なん}と {言|い}いますか。",
+      "romaji": "tomodachi ga pen o wasuremashita. nan to iimasu ka.",
+      "meaning_id": "Teman Anda lupa membawa pena. Apa yang Anda katakan?",
+      "meaning_en": "Your friend forgot their pen. What do you say?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_3-05",
+   "mondai": "choukai_3",
+   "options": [
+    "いってきます。",
+    "ただいま。",
+    "いってらっしゃい。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "N",
+     "text": "朝、家を 出ます。かぞくに 何と 言いますか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Yang pergi: いってきます (ittekimasu). Yang tinggal: いってらっしゃい (itterasshai). Pulang: ただいま (tadaima).",
+   "explanation_en": "The one leaving: いってきます (ittekimasu). The one staying: いってらっしゃい (itterasshai). Coming home: ただいま (tadaima).",
+   "reading": {
+    "options": [
+     {
+      "ruby": "いってきます。",
+      "romaji": "ittekimasu.",
+      "meaning_id": "Saya berangkat. (saat keluar rumah)",
+      "meaning_en": "I'm off. (said when leaving home)"
+     },
+     {
+      "ruby": "ただいま。",
+      "romaji": "tadaima.",
+      "meaning_id": "Saya pulang. (saat tiba di rumah)",
+      "meaning_en": "I'm home. (said when arriving home)"
+     },
+     {
+      "ruby": "いってらっしゃい。",
+      "romaji": "itterasshai.",
+      "meaning_id": "Hati-hati di jalan. (kepada orang yang berangkat)",
+      "meaning_en": "Take care. (said to someone leaving)"
+     }
+    ],
+    "script": [
+     {
+      "ruby": "{朝|あさ}、{家|いえ}を {出|で}ます。かぞくに {何|なん}と {言|い}いますか。",
+      "romaji": "asa, ie o demasu. kazoku ni nan to iimasu ka.",
+      "meaning_id": "Pagi hari, Anda keluar rumah. Apa yang Anda katakan kepada keluarga?",
+      "meaning_en": "In the morning you leave home. What do you say to your family?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_4-01",
+   "mondai": "choukai_4",
+   "options": [
+    "リーです。",
+    "はい、そうです。",
+    "23さいです。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "F",
+     "text": "おなまえは?"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Ditanya nama → sebutkan nama: リーです (rii desu).",
+   "explanation_en": "Asked your name → give it: リーです (rii desu).",
+   "reading": {
+    "options": [
+     {
+      "ruby": "リーです。",
+      "romaji": "rii desu.",
+      "meaning_id": "Saya Lee.",
+      "meaning_en": "I'm Lee."
+     },
+     {
+      "ruby": "はい、そうです。",
+      "romaji": "hai, sou desu.",
+      "meaning_id": "Ya, benar.",
+      "meaning_en": "Yes, that's right."
+     },
+     {
+      "ruby": "23さいです。",
+      "romaji": "23-sai desu.",
+      "meaning_id": "Umur saya 23 tahun.",
+      "meaning_en": "I'm 23."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "おなまえは?",
+      "romaji": "onamae wa?",
+      "meaning_id": "Siapa nama Anda?",
+      "meaning_en": "What's your name?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_4-02",
+   "mondai": "choukai_4",
+   "options": [
+    "ええ、食べましょう。",
+    "はい、食べました。",
+    "どうぞ、食べて ください。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "M",
+     "text": "いっしょに ひるごはんを 食べませんか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Ajakan ～ませんか → ～ましょう: ええ、{食|た}べましょう (ee, tabemashou).",
+   "explanation_en": "An invitation (～ませんか) → ～ましょう: ええ、{食|た}べましょう (ee, tabemashou).",
+   "reading": {
+    "options": [
+     {
+      "ruby": "ええ、{食|た}べましょう。",
+      "romaji": "ee, tabemashou.",
+      "meaning_id": "Ya, ayo makan.",
+      "meaning_en": "Sure, let's eat."
+     },
+     {
+      "ruby": "はい、{食|た}べました。",
+      "romaji": "hai, tabemashita.",
+      "meaning_id": "Ya, saya sudah makan.",
+      "meaning_en": "Yes, I ate."
+     },
+     {
+      "ruby": "どうぞ、{食|た}べて ください。",
+      "romaji": "douzo, tabete kudasai.",
+      "meaning_id": "Silakan, makanlah.",
+      "meaning_en": "Go ahead, please eat."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "いっしょに ひるごはんを {食|た}べませんか。",
+      "romaji": "issho ni hirugohan o tabemasen ka.",
+      "meaning_id": "Mau makan siang bersama?",
+      "meaning_en": "Would you like to have lunch together?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_4-03",
+   "mondai": "choukai_4",
+   "options": [
+    "はい、どうぞ。",
+    "はい、かります。",
+    "いいえ、どういたしまして。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "F",
+     "text": "この ペン、ちょっと かりても いいですか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Minta izin meminjam → はい、どうぞ (hai, douzo) = silakan.",
+   "explanation_en": "Asked to borrow something → はい、どうぞ (hai, douzo) = go ahead.",
+   "reading": {
+    "options": [
+     {
+      "ruby": "はい、どうぞ。",
+      "romaji": "hai, douzo.",
+      "meaning_id": "Ya, silakan.",
+      "meaning_en": "Yes, go ahead."
+     },
+     {
+      "ruby": "はい、かります。",
+      "romaji": "hai, karimasu.",
+      "meaning_id": "Ya, saya pinjam.",
+      "meaning_en": "Yes, I'll borrow it."
+     },
+     {
+      "ruby": "いいえ、どういたしまして。",
+      "romaji": "iie, douitashimashite.",
+      "meaning_id": "Tidak, sama-sama.",
+      "meaning_en": "No, you're welcome."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "この ペン、ちょっと かりても いいですか。",
+      "romaji": "kono pen, chotto karite mo ii desu ka.",
+      "meaning_id": "Boleh saya pinjam pena ini sebentar?",
+      "meaning_en": "May I borrow this pen for a moment?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_4-04",
+   "mondai": "choukai_4",
+   "options": [
+    "いいえ、どういたしまして。",
+    "はい、ありがとう。",
+    "はい、そうでした。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "M",
+     "text": "きのうは ありがとうございました。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Dibalas terima kasih → どういたしまして (douitashimashite) = sama-sama.",
+   "explanation_en": "Thanked → どういたしまして (douitashimashite) = you're welcome.",
+   "reading": {
+    "options": [
+     {
+      "ruby": "いいえ、どういたしまして。",
+      "romaji": "iie, douitashimashite.",
+      "meaning_id": "Tidak, sama-sama.",
+      "meaning_en": "Not at all, you're welcome."
+     },
+     {
+      "ruby": "はい、ありがとう。",
+      "romaji": "hai, arigatou.",
+      "meaning_id": "Ya, terima kasih.",
+      "meaning_en": "Yes, thanks."
+     },
+     {
+      "ruby": "はい、そうでした。",
+      "romaji": "hai, sou deshita.",
+      "meaning_id": "Ya, memang begitu.",
+      "meaning_en": "Yes, it was."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "きのうは ありがとうございました。",
+      "romaji": "kinou wa arigatou gozaimashita.",
+      "meaning_id": "Terima kasih untuk kemarin.",
+      "meaning_en": "Thank you for yesterday."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_4-05",
+   "mondai": "choukai_4",
+   "options": [
+    "いいえ、まだです。",
+    "はい、出します。",
+    "いいえ、もう 出しました。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "F",
+     "text": "しゅくだいは もう 出しましたか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "もう ～ましたか → はい、～ました atau いいえ、まだです (iie, mada desu) = belum.",
+   "explanation_en": "もう ～ましたか → はい、～ました or いいえ、まだです (iie, mada desu) = not yet.",
+   "reading": {
+    "options": [
+     {
+      "ruby": "いいえ、まだです。",
+      "romaji": "iie, mada desu.",
+      "meaning_id": "Belum.",
+      "meaning_en": "No, not yet."
+     },
+     {
+      "ruby": "はい、{出|だ}します。",
+      "romaji": "hai, dashimasu.",
+      "meaning_id": "Ya, akan saya serahkan.",
+      "meaning_en": "Yes, I'll hand it in."
+     },
+     {
+      "ruby": "いいえ、もう {出|だ}しました。",
+      "romaji": "iie, mou dashimashita.",
+      "meaning_id": "Tidak, sudah saya serahkan.",
+      "meaning_en": "No, I've already handed it in."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "しゅくだいは もう {出|だ}しましたか。",
+      "romaji": "shukudai wa mou dashimashita ka.",
+      "meaning_id": "Apakah PR-nya sudah diserahkan?",
+      "meaning_en": "Have you handed in your homework yet?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-choukai_4-06",
+   "mondai": "choukai_4",
+   "options": [
+    "はい、おかげさまで。",
+    "はい、げんきでしょう。",
+    "いいえ、どうも。"
+   ],
+   "answer": 0,
+   "script": [
+    {
+     "speaker": "M",
+     "text": "おげんきですか。"
+    }
+   ],
+   "audio_options": true,
+   "explanation": "Jawaban standar: はい、おかげさまで (hai, okagesama de) = baik, terima kasih.",
+   "explanation_en": "The standard reply: はい、おかげさまで (hai, okagesama de) = I'm fine, thank you.",
+   "reading": {
+    "options": [
+     {
+      "ruby": "はい、おかげさまで。",
+      "romaji": "hai, okagesama de.",
+      "meaning_id": "Ya, baik, berkat doa Anda.",
+      "meaning_en": "Yes, I'm well, thank you."
+     },
+     {
+      "ruby": "はい、げんきでしょう。",
+      "romaji": "hai, genki deshou.",
+      "meaning_id": "Ya, mungkin sehat.",
+      "meaning_en": "Yes, probably well."
+     },
+     {
+      "ruby": "いいえ、どうも。",
+      "romaji": "iie, doumo.",
+      "meaning_id": "Tidak, terima kasih.",
+      "meaning_en": "No, thanks."
+     }
+    ],
+    "script": [
+     {
+      "ruby": "おげんきですか。",
+      "romaji": "ogenki desu ka.",
+      "meaning_id": "Apa kabar?",
+      "meaning_en": "How are you?"
+     }
+    ]
+   }
+  }
+ ]
+}

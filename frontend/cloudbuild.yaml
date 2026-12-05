@@ -1,0 +1,43 @@
+substitutions:
+  _CHANNEL: live
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+  # No custom machine — default e2-medium is eligible for free tier
+  # lint / typecheck / tests run in GitHub Actions (free tier) — not here
+
+steps:
+  - id: load-secrets
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        # Only /workspace persists between Cloud Build steps (each step is a fresh container).
+        gcloud secrets versions access latest --secret=nihonjung-pwa > /workspace/pwa.env
+
+  - id: build
+    name: node:20-slim
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        # gcloud builds submit uploads frontend/ as /workspace (no nested frontend/ dir).
+        cp /workspace/pwa.env .env.production
+        corepack enable
+        pnpm install --frozen-lockfile
+        pnpm run build
+
+  - id: deploy
+    name: node:20-slim
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        npm install -g firebase-tools
+        if [ "${_CHANNEL}" = "live" ]; then
+          firebase deploy --only hosting --project ${PROJECT_ID} --non-interactive
+        else
+          firebase hosting:channel:deploy ${_CHANNEL} \
+            --project ${PROJECT_ID} --expires 7d --non-interactive
+        fi

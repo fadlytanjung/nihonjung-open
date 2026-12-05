@@ -1,0 +1,750 @@
+{
+ "origin": "Look-alike kanji used by 表記 distractors (spec 005, AC-005-19): one reading per kind (on・kun) and the meaning of the kanji on its own, in Indonesian (id) and English (en). Written into the repository with Claude Code during authoring (T005-34), not generated at runtime. The kanji table is not used for these notes: some of its single-kanji glosses come from compounds (牛 = susu, 白 = menarik).",
+ "entries": {
+  "人": {
+   "reading": "ジン・ひと",
+   "id": "orang",
+   "en": "person"
+  },
+  "入": {
+   "reading": "ニュウ・はいる",
+   "id": "masuk",
+   "en": "enter"
+  },
+  "八": {
+   "reading": "ハチ・やっつ",
+   "id": "delapan",
+   "en": "eight"
+  },
+  "大": {
+   "reading": "ダイ・おおきい",
+   "id": "besar",
+   "en": "big"
+  },
+  "犬": {
+   "reading": "ケン・いぬ",
+   "id": "anjing",
+   "en": "dog"
+  },
+  "太": {
+   "reading": "タイ・ふとい",
+   "id": "gemuk, tebal",
+   "en": "fat, thick"
+  },
+  "天": {
+   "reading": "テン・あま",
+   "id": "langit",
+   "en": "heaven, sky"
+  },
+  "夫": {
+   "reading": "フ・おっと",
+   "id": "suami",
+   "en": "husband"
+  },
+  "木": {
+   "reading": "モク・き",
+   "id": "pohon; Kamis",
+   "en": "tree; Thursday"
+  },
+  "本": {
+   "reading": "ホン・もと",
+   "id": "buku; asal",
+   "en": "book; origin"
+  },
+  "休": {
+   "reading": "キュウ・やすむ",
+   "id": "istirahat, libur",
+   "en": "rest"
+  },
+  "体": {
+   "reading": "タイ・からだ",
+   "id": "tubuh",
+   "en": "body"
+  },
+  "末": {
+   "reading": "マツ・すえ",
+   "id": "akhir",
+   "en": "end"
+  },
+  "未": {
+   "reading": "ミ",
+   "id": "belum",
+   "en": "not yet"
+  },
+  "日": {
+   "reading": "ニチ・ひ",
+   "id": "hari; matahari",
+   "en": "day; sun"
+  },
+  "目": {
+   "reading": "モク・め",
+   "id": "mata",
+   "en": "eye"
+  },
+  "白": {
+   "reading": "ハク・しろ",
+   "id": "putih",
+   "en": "white"
+  },
+  "百": {
+   "reading": "ヒャク",
+   "id": "seratus",
+   "en": "hundred"
+  },
+  "自": {
+   "reading": "ジ・みずから",
+   "id": "diri sendiri",
+   "en": "oneself"
+  },
+  "土": {
+   "reading": "ド・つち",
+   "id": "tanah; Sabtu",
+   "en": "soil; Saturday"
+  },
+  "士": {
+   "reading": "シ",
+   "id": "samurai, ahli",
+   "en": "samurai, expert"
+  },
+  "王": {
+   "reading": "オウ",
+   "id": "raja",
+   "en": "king"
+  },
+  "千": {
+   "reading": "セン・ち",
+   "id": "seribu",
+   "en": "thousand"
+  },
+  "干": {
+   "reading": "カン・ほす",
+   "id": "mengeringkan",
+   "en": "dry"
+  },
+  "午": {
+   "reading": "ゴ",
+   "id": "tengah hari",
+   "en": "noon"
+  },
+  "牛": {
+   "reading": "ギュウ・うし",
+   "id": "sapi",
+   "en": "cow"
+  },
+  "右": {
+   "reading": "ウ・みぎ",
+   "id": "kanan",
+   "en": "right"
+  },
+  "石": {
+   "reading": "セキ・いし",
+   "id": "batu",
+   "en": "stone"
+  },
+  "左": {
+   "reading": "サ・ひだり",
+   "id": "kiri",
+   "en": "left"
+  },
+  "古": {
+   "reading": "コ・ふるい",
+   "id": "lama, tua",
+   "en": "old"
+  },
+  "力": {
+   "reading": "リョク・ちから",
+   "id": "tenaga",
+   "en": "power"
+  },
+  "刀": {
+   "reading": "トウ・かたな",
+   "id": "pedang",
+   "en": "sword"
+  },
+  "万": {
+   "reading": "マン",
+   "id": "sepuluh ribu",
+   "en": "ten thousand"
+  },
+  "方": {
+   "reading": "ホウ・かた",
+   "id": "arah; cara; orang (sopan)",
+   "en": "direction; way; person (polite)"
+  },
+  "円": {
+   "reading": "エン・まるい",
+   "id": "yen; bulat",
+   "en": "yen; circle"
+  },
+  "内": {
+   "reading": "ナイ・うち",
+   "id": "dalam",
+   "en": "inside"
+  },
+  "丹": {
+   "reading": "タン",
+   "id": "merah",
+   "en": "red"
+  },
+  "学": {
+   "reading": "ガク・まなぶ",
+   "id": "belajar",
+   "en": "study"
+  },
+  "字": {
+   "reading": "ジ",
+   "id": "huruf",
+   "en": "character, letter"
+  },
+  "子": {
+   "reading": "シ・こ",
+   "id": "anak",
+   "en": "child"
+  },
+  "校": {
+   "reading": "コウ",
+   "id": "sekolah",
+   "en": "school"
+  },
+  "交": {
+   "reading": "コウ・まじわる",
+   "id": "bersilang, bergaul",
+   "en": "cross, mix"
+  },
+  "気": {
+   "reading": "キ",
+   "id": "semangat, perasaan, udara",
+   "en": "spirit, mood, air"
+  },
+  "汽": {
+   "reading": "キ",
+   "id": "uap",
+   "en": "steam"
+  },
+  "間": {
+   "reading": "カン・あいだ",
+   "id": "antara; waktu",
+   "en": "between; interval"
+  },
+  "聞": {
+   "reading": "ブン・きく",
+   "id": "mendengar",
+   "en": "hear"
+  },
+  "問": {
+   "reading": "モン・とう",
+   "id": "pertanyaan",
+   "en": "question"
+  },
+  "門": {
+   "reading": "モン",
+   "id": "gerbang",
+   "en": "gate"
+  },
+  "開": {
+   "reading": "カイ・あく",
+   "id": "membuka",
+   "en": "open"
+  },
+  "読": {
+   "reading": "ドク・よむ",
+   "id": "membaca",
+   "en": "read"
+  },
+  "続": {
+   "reading": "ゾク・つづく",
+   "id": "berlanjut",
+   "en": "continue"
+  },
+  "語": {
+   "reading": "ゴ",
+   "id": "bahasa, kata",
+   "en": "language, word"
+  },
+  "話": {
+   "reading": "ワ・はなす",
+   "id": "berbicara; cerita",
+   "en": "speak; story"
+  },
+  "先": {
+   "reading": "セン・さき",
+   "id": "duluan, sebelumnya",
+   "en": "ahead, previous"
+  },
+  "洗": {
+   "reading": "セン・あらう",
+   "id": "mencuci",
+   "en": "wash"
+  },
+  "生": {
+   "reading": "セイ・いきる",
+   "id": "hidup; lahir",
+   "en": "life; birth"
+  },
+  "年": {
+   "reading": "ネン・とし",
+   "id": "tahun",
+   "en": "year"
+  },
+  "外": {
+   "reading": "ガイ・そと",
+   "id": "luar",
+   "en": "outside"
+  },
+  "夕": {
+   "reading": "セキ・ゆう",
+   "id": "sore, petang",
+   "en": "evening"
+  },
+  "多": {
+   "reading": "タ・おおい",
+   "id": "banyak",
+   "en": "many"
+  },
+  "雨": {
+   "reading": "ウ・あめ",
+   "id": "hujan",
+   "en": "rain"
+  },
+  "両": {
+   "reading": "リョウ",
+   "id": "kedua",
+   "en": "both"
+  },
+  "長": {
+   "reading": "チョウ・ながい",
+   "id": "panjang; kepala",
+   "en": "long; chief"
+  },
+  "帳": {
+   "reading": "チョウ",
+   "id": "buku catatan",
+   "en": "notebook"
+  },
+  "毎": {
+   "reading": "マイ",
+   "id": "setiap",
+   "en": "every"
+  },
+  "海": {
+   "reading": "カイ・うみ",
+   "id": "laut",
+   "en": "sea"
+  },
+  "母": {
+   "reading": "ボ・はは",
+   "id": "ibu",
+   "en": "mother"
+  },
+  "何": {
+   "reading": "カ・なに",
+   "id": "apa",
+   "en": "what"
+  },
+  "荷": {
+   "reading": "カ・に",
+   "id": "barang bawaan",
+   "en": "luggage"
+  },
+  "河": {
+   "reading": "カ・かわ",
+   "id": "sungai besar",
+   "en": "river"
+  },
+  "見": {
+   "reading": "ケン・みる",
+   "id": "melihat",
+   "en": "see"
+  },
+  "貝": {
+   "reading": "バイ・かい",
+   "id": "kerang",
+   "en": "shellfish"
+  },
+  "買": {
+   "reading": "バイ・かう",
+   "id": "membeli",
+   "en": "buy"
+  },
+  "今": {
+   "reading": "コン・いま",
+   "id": "sekarang",
+   "en": "now"
+  },
+  "会": {
+   "reading": "カイ・あう",
+   "id": "bertemu",
+   "en": "meet"
+  },
+  "合": {
+   "reading": "ゴウ・あう",
+   "id": "cocok, sesuai",
+   "en": "fit, match"
+  },
+  "東": {
+   "reading": "トウ・ひがし",
+   "id": "timur",
+   "en": "east"
+  },
+  "車": {
+   "reading": "シャ・くるま",
+   "id": "mobil, kendaraan",
+   "en": "car, vehicle"
+  },
+  "書": {
+   "reading": "ショ・かく",
+   "id": "menulis",
+   "en": "write"
+  },
+  "昼": {
+   "reading": "チュウ・ひる",
+   "id": "siang",
+   "en": "daytime, noon"
+  },
+  "電": {
+   "reading": "デン",
+   "id": "listrik",
+   "en": "electricity"
+  },
+  "雷": {
+   "reading": "ライ・かみなり",
+   "id": "petir",
+   "en": "thunder"
+  },
+  "前": {
+   "reading": "ゼン・まえ",
+   "id": "depan; sebelum",
+   "en": "front; before"
+  },
+  "首": {
+   "reading": "シュ・くび",
+   "id": "leher",
+   "en": "neck"
+  },
+  "後": {
+   "reading": "ゴ・あと",
+   "id": "setelah; belakang",
+   "en": "after; behind"
+  },
+  "役": {
+   "reading": "ヤク",
+   "id": "peran, tugas",
+   "en": "role, duty"
+  },
+  "新": {
+   "reading": "シン・あたらしい",
+   "id": "baru",
+   "en": "new"
+  },
+  "親": {
+   "reading": "シン・おや",
+   "id": "orang tua; akrab",
+   "en": "parent; close"
+  },
+  "小": {
+   "reading": "ショウ・ちいさい",
+   "id": "kecil",
+   "en": "small"
+  },
+  "少": {
+   "reading": "ショウ・すくない",
+   "id": "sedikit",
+   "en": "few, little"
+  },
+  "上": {
+   "reading": "ジョウ・うえ",
+   "id": "atas",
+   "en": "up, above"
+  },
+  "止": {
+   "reading": "シ・とまる",
+   "id": "berhenti",
+   "en": "stop"
+  },
+  "口": {
+   "reading": "コウ・くち",
+   "id": "mulut; pintu keluar/masuk",
+   "en": "mouth; opening"
+  },
+  "回": {
+   "reading": "カイ・まわる",
+   "id": "kali; berputar",
+   "en": "times; turn"
+  },
+  "四": {
+   "reading": "シ・よん",
+   "id": "empat",
+   "en": "four"
+  },
+  "金": {
+   "reading": "キン・かね",
+   "id": "emas; uang; Jumat",
+   "en": "gold; money; Friday"
+  },
+  "全": {
+   "reading": "ゼン・まったく",
+   "id": "semua",
+   "en": "all"
+  },
+  "水": {
+   "reading": "スイ・みず",
+   "id": "air; Rabu",
+   "en": "water; Wednesday"
+  },
+  "氷": {
+   "reading": "ヒョウ・こおり",
+   "id": "es",
+   "en": "ice"
+  },
+  "永": {
+   "reading": "エイ・ながい",
+   "id": "abadi, lama",
+   "en": "eternal, long"
+  },
+  "半": {
+   "reading": "ハン",
+   "id": "setengah",
+   "en": "half"
+  },
+  "羊": {
+   "reading": "ヨウ・ひつじ",
+   "id": "domba",
+   "en": "sheep"
+  },
+  "早": {
+   "reading": "ソウ・はやい",
+   "id": "cepat, awal",
+   "en": "early"
+  },
+  "草": {
+   "reading": "ソウ・くさ",
+   "id": "rumput",
+   "en": "grass"
+  },
+  "名": {
+   "reading": "メイ・な",
+   "id": "nama",
+   "en": "name"
+  },
+  "各": {
+   "reading": "カク",
+   "id": "masing-masing",
+   "en": "each"
+  },
+  "出": {
+   "reading": "シュツ・でる",
+   "id": "keluar",
+   "en": "go out"
+  },
+  "山": {
+   "reading": "サン・やま",
+   "id": "gunung",
+   "en": "mountain"
+  },
+  "来": {
+   "reading": "ライ・くる",
+   "id": "datang",
+   "en": "come"
+  },
+  "米": {
+   "reading": "ベイ・こめ",
+   "id": "beras; Amerika",
+   "en": "rice; America"
+  },
+  "男": {
+   "reading": "ダン・おとこ",
+   "id": "laki-laki",
+   "en": "man"
+  },
+  "町": {
+   "reading": "チョウ・まち",
+   "id": "kota kecil",
+   "en": "town"
+  },
+  "田": {
+   "reading": "デン・た",
+   "id": "sawah",
+   "en": "rice field"
+  },
+  "女": {
+   "reading": "ジョ・おんな",
+   "id": "perempuan",
+   "en": "woman"
+  },
+  "安": {
+   "reading": "アン・やすい",
+   "id": "murah; aman",
+   "en": "cheap; safe"
+  },
+  "川": {
+   "reading": "セン・かわ",
+   "id": "sungai",
+   "en": "river"
+  },
+  "州": {
+   "reading": "シュウ",
+   "id": "provinsi, negara bagian",
+   "en": "state, province"
+  },
+  "花": {
+   "reading": "カ・はな",
+   "id": "bunga",
+   "en": "flower"
+  },
+  "化": {
+   "reading": "カ・ばける",
+   "id": "berubah",
+   "en": "change"
+  },
+  "空": {
+   "reading": "クウ・そら",
+   "id": "langit; kosong",
+   "en": "sky; empty"
+  },
+  "究": {
+   "reading": "キュウ",
+   "id": "meneliti",
+   "en": "research"
+  },
+  "北": {
+   "reading": "ホク・きた",
+   "id": "utara",
+   "en": "north"
+  },
+  "比": {
+   "reading": "ヒ・くらべる",
+   "id": "membandingkan",
+   "en": "compare"
+  },
+  "国": {
+   "reading": "コク・くに",
+   "id": "negara",
+   "en": "country"
+  },
+  "図": {
+   "reading": "ズ・はかる",
+   "id": "gambar, peta",
+   "en": "drawing, map"
+  },
+  "飲": {
+   "reading": "イン・のむ",
+   "id": "minum",
+   "en": "drink"
+  },
+  "飯": {
+   "reading": "ハン・めし",
+   "id": "nasi, makanan",
+   "en": "rice, meal"
+  },
+  "食": {
+   "reading": "ショク・たべる",
+   "id": "makan",
+   "en": "eat"
+  },
+  "良": {
+   "reading": "リョウ・よい",
+   "id": "baik",
+   "en": "good"
+  },
+  "立": {
+   "reading": "リツ・たつ",
+   "id": "berdiri",
+   "en": "stand"
+  },
+  "位": {
+   "reading": "イ・くらい",
+   "id": "peringkat; kira-kira",
+   "en": "rank; about"
+  },
+  "店": {
+   "reading": "テン・みせ",
+   "id": "toko",
+   "en": "shop"
+  },
+  "広": {
+   "reading": "コウ・ひろい",
+   "id": "luas",
+   "en": "wide"
+  },
+  "高": {
+   "reading": "コウ・たかい",
+   "id": "tinggi; mahal",
+   "en": "high; expensive"
+  },
+  "京": {
+   "reading": "キョウ",
+   "id": "ibu kota",
+   "en": "capital"
+  },
+  "近": {
+   "reading": "キン・ちかい",
+   "id": "dekat",
+   "en": "near"
+  },
+  "遠": {
+   "reading": "エン・とおい",
+   "id": "jauh",
+   "en": "far"
+  },
+  "友": {
+   "reading": "ユウ・とも",
+   "id": "teman",
+   "en": "friend"
+  },
+  "反": {
+   "reading": "ハン",
+   "id": "berlawanan",
+   "en": "against"
+  },
+  "父": {
+   "reading": "フ・ちち",
+   "id": "ayah",
+   "en": "father"
+  },
+  "文": {
+   "reading": "ブン",
+   "id": "kalimat, tulisan",
+   "en": "sentence, writing"
+  },
+  "足": {
+   "reading": "ソク・あし",
+   "id": "kaki; cukup",
+   "en": "foot, leg; enough"
+  },
+  "走": {
+   "reading": "ソウ・はしる",
+   "id": "berlari",
+   "en": "run"
+  },
+  "手": {
+   "reading": "シュ・て",
+   "id": "tangan",
+   "en": "hand"
+  },
+  "毛": {
+   "reading": "モウ・け",
+   "id": "rambut, bulu",
+   "en": "hair, fur"
+  },
+  "時": {
+   "reading": "ジ・とき",
+   "id": "jam, waktu",
+   "en": "hour, time"
+  },
+  "持": {
+   "reading": "ジ・もつ",
+   "id": "membawa, memiliki",
+   "en": "hold, have"
+  },
+  "寺": {
+   "reading": "ジ・てら",
+   "id": "kuil",
+   "en": "temple"
+  },
+  "待": {
+   "reading": "タイ・まつ",
+   "id": "menunggu",
+   "en": "wait"
+  }
+ }
+}

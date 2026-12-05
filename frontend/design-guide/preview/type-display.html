@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:24px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); display:flex; gap:36px; align-items:flex-end; }
+  .big { font-family:var(--font-jp); font-size:var(--text-display); font-weight:500; line-height:1; color:var(--cream); }
+  .col { display:flex; flex-direction:column; gap:5px; }
+  .lbl { font-family:var(--font-mono); font-size:11px; color:var(--text-muted); }
+  .seam { width:64px; height:3px; border-radius:3px; background:var(--accent); margin-top:8px; }
+</style>
+</head>
+<body>
+  <div class="col">
+    <div class="big">峠</div>
+    <div class="seam"></div>
+    <div class="lbl">Display · 48px · Zen Maru Gothic (rounded JP)</div>
+    <div class="lbl">standalone Kanji, flashcards</div>
+  </div>
+  <div class="col">
+    <div class="big" style="font-size:var(--text-h1); font-weight:700; font-family:var(--font-display)">Voice Session</div>
+    <div class="lbl">H1 · 24px · Baloo 2 (soft rounded)</div>
+    <div class="lbl">module titles &amp; logo</div>
+  </div>
+</body>
+</html>

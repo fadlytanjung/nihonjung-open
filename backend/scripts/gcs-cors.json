@@ -1,0 +1,11 @@
+[
+  {
+    "origin": [
+      "http://localhost:5173",
+      "https://nihonjung.web.app"
+    ],
+    "method": ["GET", "HEAD"],
+    "responseHeader": ["Content-Type", "Range", "Content-Range", "Accept-Ranges"],
+    "maxAgeSeconds": 3600
+  }
+]

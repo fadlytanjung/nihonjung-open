@@ -1,0 +1,81 @@
+{
+  "upload_id": "1505d5c9-dc32-4df5-b678-d788de783444",
+  "chapters": {
+    "26": {
+      "status": "ready",
+      "chunk_count": 46
+    },
+    "27": {
+      "status": "ready",
+      "chunk_count": 62
+    },
+    "28": {
+      "status": "ready",
+      "chunk_count": 38
+    },
+    "29": {
+      "status": "ready",
+      "chunk_count": 56
+    },
+    "30": {
+      "status": "ready",
+      "chunk_count": 54
+    },
+    "31": {
+      "status": "failed",
+      "error": ""
+    },
+    "36": {
+      "status": "ready",
+      "chunk_count": 54
+    },
+    "37": {
+      "status": "ready",
+      "chunk_count": 88
+    },
+    "38": {
+      "status": "ready",
+      "chunk_count": 58
+    },
+    "39": {
+      "status": "failed",
+      "error": ""
+    },
+    "41": {
+      "status": "ready",
+      "chunk_count": 60
+    },
+    "42": {
+      "status": "ready",
+      "chunk_count": 62
+    },
+    "43": {
+      "status": "ready",
+      "chunk_count": 72
+    },
+    "44": {
+      "status": "failed",
+      "error": ""
+    },
+    "46": {
+      "status": "ready",
+      "chunk_count": 40
+    },
+    "47": {
+      "status": "ready",
+      "chunk_count": 56
+    },
+    "48": {
+      "status": "ready",
+      "chunk_count": 56
+    },
+    "49": {
+      "status": "failed",
+      "error": "upload failed 499: Client Closed Request"
+    },
+    "50": {
+      "status": "ready",
+      "chunk_count": 46
+    }
+  }
+}

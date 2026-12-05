@@ -1,0 +1,174 @@
+/* ============================================================================
+   NihonJung — Design Tokens (colors + type)
+   Identity: 峠 (Tōge / the mountain pass) — your friendly companion up & over to
+   Japan. Palette tells a Japanese color story: 藍 (Ai · indigo, Japan's classic
+   dye) as the hero, 桜 (Sakura · cherry-blossom pink) as the reward/streak accent.
+
+   Feel: SOFT, ROUNDED, FRIENDLY (Duolingo-tactile) but its OWN colors — NOT Duo
+   green, NO gold anywhere. Chunky 3D buttons: a bright FACE over a darker `-edge`
+   base; pressing depresses the face onto the base with no layout shift.
+
+   Type is soft & rounded (Baloo 2 / Nunito / Zen Maru Gothic) — no rigid strokes.
+   Dark-native canvas keeps the Japanese content (high-contrast) the hero.
+
+   Source: NihonJung frontend specs + iterated brand direction.
+   Components reference SEMANTIC tokens (--primary, --accent, --bg-main…), not hex.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Zen+Maru+Gothic:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap");
+@import url("fonts.css");  /* brand fonts from Google Fonts: Nunito + Open Sans */
+
+:root {
+  /* ── PRIMARY · Bright Blue (brand, main actions, the 3D button) ──────────
+     Research: blue is the most legible, energetic, trustworthy "primary action"
+     hue in BOTH light & dark and clears WCAG-AA on white and on ink. So blue
+     leads; violet + pink are the cheerful support spectrum. Together they make
+     the brand gradient used for hero moments. */
+  --primary:        #3D7BFF;   /* bright cheerful blue */
+  --primary-edge:   #2A5FE0;   /* darker base under the face (3D button) */
+  --primary-soft:   #6E9BFF;   /* hover / lighter */
+  --primary-tint:   #18233F;   /* low-alpha blue fill on dark */
+
+  /* ── SECONDARY · Violet (special, links, rank) ─────────────────────────── */
+  --secondary:      #8B5CF6;
+  --secondary-edge: #6D3FE0;
+  --secondary-soft: #A98BFA;
+
+  /* ── ACCENT · Pink (streak 🔥, mastery 🌸, reward, celebration) ──────────── */
+  --accent:         #FF4D9D;
+  --accent-edge:    #E62E82;
+  --accent-soft:    #FF85BD;
+  --accent-tint:    #3A1B2C;   /* low-alpha pink fill on dark */
+
+  /* ── brand gradient (blue → violet → pink) for hero buttons / splashes ──── */
+  --brand-gradient:  linear-gradient(135deg, #3D7BFF 0%, #8B5CF6 52%, #FF4D9D 100%);
+  --brand-gradient-2: linear-gradient(120deg, #3D7BFF, #FF4D9D);
+
+  /* ── status (all bright) ───────────────────────────────────────────────── */
+  --success:        #16D6A6;   /* bright mint-teal — correct (not Duo lime) */
+  --success-edge:   #10AE87;
+  --alert:          #FF4D5E;   /* bright coral-red — error · quota · grammar fix */
+  --alert-2:        #E63950;
+  --warning:        #FFB020;   /* bright amber — caution / hard rating */
+
+  /* deprecated alias (gold removed) — kept so stragglers render on-brand pink */
+  --gold:           #FF4D9D;
+  --brand:          #3D7BFF;
+  --voice:          #1FC8E6;   /* Gemini Live voice stream — bright cyan */
+  --voice-2:        #12A6C2;
+  --voice-active:   #1FC8E6;
+  --quota-alert:    #FF4D5E;
+  --ok:             #16D6A6;
+
+  /* ── neutrals (dark mode) ──────────────────────────────────────────────── */
+  --ink:            #0F1119;   /* canvas */
+  --cream:          #F7F7FB;   /* crisp off-white text */
+  --bg-main:        #0F1119;
+  --bg-elevated:    #171A26;   /* nav / sheets */
+  --surface-card:   #1C2030;   /* cards, drill containers, dashboard tiles */
+  --surface-card-2: #262B40;   /* nested / hover surface */
+  --border:         #2F3550;
+  --border-strong:  #424A6B;
+
+  --text-primary:   #F7F7FB;   /* default text, Japanese displays */
+  --text-muted:     #9BA3BE;   /* ID/EN glosses, metadata, source_id */
+  --text-faint:     #646C8C;   /* timestamps, disabled */
+
+  /* SRS rating accents (again / hard / good / easy) */
+  --rate-again: #FF4D5E;
+  --rate-hard:  #FFB020;
+  --rate-good:  #16D6A6;
+  --rate-easy:  #3D7BFF;
+
+  /* gutter behind the centered phone column on desktop */
+  --bg-gutter:  #07080D;
+  --app-max-width: 480px;
+
+  /* ── typography — SOFT & ROUNDED headings + clean humanist body ─────────── */
+  --font-display: "Baloo 2", "Nunito", system-ui, sans-serif;   /* logo, headings, button faces, big numbers */
+  --font-sans:    "Open Sans", "Nunito", -apple-system, system-ui, sans-serif;  /* body / UI (brand upload) */
+  --font-jp:      "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* type scale */
+  --text-display: 3rem;       /* 48px · standalone Kanji in drills / flashcards */
+  --text-h1:      1.5rem;     /* 24px · module titles */
+  --text-body:    1.125rem;   /* 18px · body & Japanese text (lh 1.75 for furigana) */
+  --text-anno:    0.8125rem;  /* 13px · glosses, source_id, metadata */
+  --text-label:   0.75rem;    /* 12px · tracked section labels */
+
+  --lh-jp:   1.85;            /* Japanese body leading (rounded font + furigana room) */
+  --lh-body: 1.5;
+
+  /* ── radius (extra-round, friendly) ────────────────────────────────────── */
+  --radius-sm:   8px;
+  --radius-md:   14px;        /* inputs, chips */
+  --radius-lg:   20px;        /* cards, sheets */
+  --radius-xl:   26px;        /* hero cards */
+  --radius-full: 999px;
+
+  /* spacing scale (4px base) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+
+  /* elevation — soft, low */
+  --shadow-card:  0 1px 2px rgba(0,0,0,.40), 0 10px 28px rgba(0,0,0,.30);
+  --shadow-sheet: 0 -8px 40px rgba(0,0,0,.45);
+  --glow-primary: 0 0 0 4px rgba(61,123,255,.22), 0 0 26px rgba(61,123,255,.40);
+  --glow-accent:  0 0 0 4px rgba(255,77,157,.20), 0 0 24px rgba(255,77,157,.40);
+  --glow-voice:   0 0 0 4px rgba(31,200,230,.20), 0 0 26px rgba(31,200,230,.45);
+  /* deprecated alias */
+  --glow-gold:    0 0 0 4px rgba(255,77,157,.20), 0 0 24px rgba(255,77,157,.40);
+
+  /* 3D button base depth (Duolingo-style) */
+  --btn-depth: 5px;
+
+  /* ── motion (springy but tasteful) ─────────────────────────────────────── */
+  --ease-out:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast:  120ms;
+  --dur-base:  220ms;
+
+  /* ── semantic element aliases ──────────────────────────────────────────── */
+  --h1: 700 var(--text-h1)/1.2 var(--font-display);
+  --body: 400 var(--text-body)/var(--lh-body) var(--font-sans);
+  --anno: 400 var(--text-anno)/1.45 var(--font-sans);
+}
+
+/* ── LIGHT mode (accessible "paper" companion mode) ───────────────────────── */
+:root[data-theme="light"],
+.theme-light {
+  --bg-main:        #F4F6FE;
+  --bg-elevated:    #FFFFFF;
+  --surface-card:   #FFFFFF;
+  --surface-card-2: #EDF1FE;
+  --border:         #DEE5F7;
+  --border-strong:  #C5CFEE;
+  --text-primary:   #131726;
+  --text-muted:     #586079;
+  --text-faint:     #8B93AC;
+  --primary-tint:   #E7EEFF;
+  --accent-tint:    #FFE6F1;
+  --bg-gutter:      #DEE4F5;
+  --shadow-card:    0 1px 2px rgba(19,23,38,.06), 0 10px 28px rgba(19,23,38,.10);
+}
+
+/* ============================================================================
+   Japanese typography + furigana (first-class)
+   ========================================================================== */
+.jp { font-family: var(--font-jp); line-height: var(--lh-jp); }
+ruby { ruby-align: center; }
+rt   { font-size: 0.5em; color: var(--text-muted); font-weight: 400; user-select: none; }
+
+/* Smart furigana (tap-to-reveal): hidden until .reveal is toggled on the word */
+.furi-smart rt        { opacity: 0; transition: opacity var(--dur-base) var(--ease-soft); }
+.furi-smart .reveal rt{ opacity: 1; }
+.furi-off rt          { display: none; }
+
+/* the source-stripe used on grounded RAG cards (indigo brand anchor) */
+.source-stripe   { border-left: 4px solid var(--primary); }
+.kintsugi-stripe { border-left: 4px solid var(--primary); } /* deprecated alias */
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

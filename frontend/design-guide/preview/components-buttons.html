@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+  body { margin:0; padding:24px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+  /* soft 3D button: bright face over a darker edge base */
+  .btn3d { font-family:var(--font-display); font-weight:700; font-size:15px; border:none; cursor:pointer;
+    border-radius:var(--radius-md); padding:13px 20px; color:#fff; position:relative; top:0;
+    transition:top .06s, box-shadow .06s; display:inline-flex; align-items:center; gap:9px; }
+  .btn3d:active { top:5px !important; }
+  .primary { background:var(--primary);   box-shadow:0 5px 0 var(--primary-edge); }
+  .accent  { background:var(--accent);    box-shadow:0 5px 0 var(--accent-edge); }
+  .voice   { background:var(--voice);     box-shadow:0 5px 0 var(--voice-2); border-radius:var(--radius-full); }
+  .grad    { background:var(--brand-gradient); box-shadow:0 5px 0 #8a2fb0; }
+  .primary:active{box-shadow:0 0 0 var(--primary-edge);} .accent:active{box-shadow:0 0 0 var(--accent-edge);}
+  .voice:active{box-shadow:0 0 0 var(--voice-2);} .grad:active{box-shadow:0 0 0 #8a2fb0;}
+  /* round icon-only buttons */
+  .icon-btn { width:52px; height:52px; border-radius:50%; border:none; cursor:pointer; color:#fff;
+    display:grid; place-items:center; position:relative; top:0; transition:top .06s, box-shadow .06s; }
+  .icon-btn:active { top:4px; box-shadow:0 0 0 currentColor; }
+  .ib-primary{background:var(--primary);box-shadow:0 4px 0 var(--primary-edge);}
+  .ib-accent {background:var(--accent); box-shadow:0 4px 0 var(--accent-edge);}
+  .ib-voice  {background:var(--voice);  box-shadow:0 4px 0 var(--voice-2);}
+  .ib-ghost  {background:var(--surface-card); border:1px solid var(--border); color:var(--text-muted); box-shadow:none;}
+  .ib-ghost:active{top:0;}
+  i[data-lucide]{width:22px;height:22px;}
+</style>
+</head>
+<body>
+  <button class="btn3d primary"><i data-lucide="play"></i> Review 24</button>
+  <button class="btn3d voice"><i data-lucide="mic"></i> Hold to talk</button>
+  <button class="btn3d accent"><i data-lucide="flame"></i> Keep streak</button>
+  <button class="btn3d grad"><i data-lucide="sparkles"></i> Start session</button>
+  <button class="icon-btn ib-voice" aria-label="Microphone"><i data-lucide="mic"></i></button>
+  <button class="icon-btn ib-primary" aria-label="Play audio"><i data-lucide="volume-2"></i></button>
+  <button class="icon-btn ib-accent" aria-label="Replay"><i data-lucide="rotate-ccw"></i></button>
+  <button class="icon-btn ib-ghost" aria-label="Settings"><i data-lucide="settings"></i></button>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

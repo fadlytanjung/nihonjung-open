@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); }
+  .panel { background:var(--surface-card); border:1px solid var(--border); border-radius:var(--radius-lg);
+           padding:18px 20px; max-width:560px; }
+  .top { display:flex; justify-content:space-between; align-items:center; font-size:13px; }
+  .live { display:flex; align-items:center; gap:8px; color:var(--voice); font-weight:600; }
+  .dot { width:9px; height:9px; border-radius:50%; background:var(--voice); box-shadow:var(--glow-voice); }
+  .quota { color:var(--text-muted); font-family:var(--font-mono); }
+  .wave { display:flex; align-items:center; justify-content:center; gap:5px; height:80px; margin-top:14px; }
+  .bar { width:6px; border-radius:3px; background:var(--voice); }
+</style>
+</head>
+<body>
+  <div class="panel">
+    <div class="top">
+      <span class="live"><span class="dot"></span>User: Speaking…</span>
+      <span class="quota">14 / 30 mins</span>
+    </div>
+    <div class="wave">
+      <div class="bar" style="height:22px"></div>
+      <div class="bar" style="height:46px"></div>
+      <div class="bar" style="height:64px"></div>
+      <div class="bar" style="height:38px"></div>
+      <div class="bar" style="height:70px"></div>
+      <div class="bar" style="height:30px"></div>
+      <div class="bar" style="height:54px"></div>
+      <div class="bar" style="height:26px"></div>
+      <div class="bar" style="height:42px"></div>
+    </div>
+  </div>
+</body>
+</html>

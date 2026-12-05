@@ -1,0 +1,67 @@
+{
+ "model": "gemini-3.8-live",
+ "at": "2026-11-16T09:48:28.749774+00:00",
+ "results": {
+  "mistakes": {
+   "rows": [
+    {
+     "spoken": "わたしは エンジニアを です。",
+     "heard": "私はエンジニアです。",
+     "tutor": "そうなんですね。しゅみは何ですか？",
+     "speech_end_to_first_audio_s": 1.16
+    },
+    {
+     "spoken": "きのう えいがを みます。",
+     "heard": "昨日映画を見ます。",
+     "tutor": "昨日映画を見ました。For actions in the past, use the past form.どうぞ。",
+     "speech_end_to_first_audio_s": 1.07
+    },
+    {
+     "spoken": "ともだちに あいます を しました。",
+     "heard": "友達に会いますを押しました。",
+     "tutor": "友達に会いました。 Use the past form for completed actions.どうぞ。",
+     "speech_end_to_first_audio_s": 0.95
+    }
+   ]
+  },
+  "pause": {
+   "800": {
+    "tutor_cut_in_during_pause": true,
+    "heard": "私は学生です。",
+    "tutor": "お名前は何ですか？そうですね。お名前を聞いてもいいですか？",
+    "speech_end_to_first_audio_s": null
+   },
+   "1500": {
+    "tutor_cut_in_during_pause": true,
+    "heard": "私は学生です。",
+    "tutor": "お名前は何ですか？私はジュンです。お名前は何ですか？",
+    "speech_end_to_first_audio_s": null
+   },
+   "2500": {
+    "tutor_cut_in_during_pause": false,
+    "heard": "私は学生です。",
+    "tutor": "そうですか。趣味は何ですか？",
+    "speech_end_to_first_audio_s": 2.97
+   }
+  },
+  "barge": {
+   "rows": [
+    {
+     "interrupted": true,
+     "speech_start_to_interrupted_s": 0.61,
+     "audio_sent_before_interrupt_s": 18.9
+    },
+    {
+     "interrupted": true,
+     "speech_start_to_interrupted_s": 0.62,
+     "audio_sent_before_interrupt_s": 20.8
+    },
+    {
+     "interrupted": true,
+     "speech_start_to_interrupted_s": 0.61,
+     "audio_sent_before_interrupt_s": 20.5
+    }
+   ]
+  }
+ }
+}

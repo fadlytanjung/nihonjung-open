@@ -1,0 +1,1478 @@
+{
+ "label": "after-v5",
+ "at": "2026-11-15T060528Z",
+ "model": "gemini-3.1-flash-lite",
+ "judge": "gemini-3.1-flash-lite",
+ "cases": 16,
+ "summary": {
+  "complete": "16/16",
+  "delivered": "16/16",
+  "language": "16/16",
+  "lesson_quality": "14/16",
+  "presentation": "16/16",
+  "readings": "16/16"
+ },
+ "tokens": {
+  "input": 14389,
+  "output": 7553
+ },
+ "latency_s": {
+  "人-id": 2.18,
+  "人-en": 2.67,
+  "不-id": 2.48,
+  "不-en": 2.47,
+  "右-id": 2.72,
+  "右-en": 2.6,
+  "円-id": 2.35,
+  "円-en": 2.83,
+  "題-id": 3.0,
+  "題-en": 2.67,
+  "嬉-id": 2.15,
+  "嬉-en": 2.12,
+  "撃-id": 2.44,
+  "撃-en": 2.24,
+  "食-id": 2.6,
+  "食-en": 2.56
+ },
+ "results": [
+  {
+   "case": "人-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "不-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "右-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "円-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "題-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "嬉-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "撃-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-id",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-id",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-id",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-id",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-id",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-en",
+   "metric": "delivered",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-en",
+   "metric": "complete",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-en",
+   "metric": "language",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-en",
+   "metric": "readings",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "食-en",
+   "metric": "presentation",
+   "score": 1.0,
+   "passed": true,
+   "reason": "ok"
+  },
+  {
+   "case": "人-id",
+   "metric": "lesson_quality",
+   "score": 0.8,
+   "passed": true,
+   "reason": "The response successfully maintains the Indonesian interface language and adopts a friendly, accessible tone without using academic jargon or JLPT references. However, it fails to provide concrete word examples for the on-reading (ジン/ニン) and kun-reading (ひと) separately as requested in the evaluation steps; while it mentions them in the explanation, it does not list them as distinct, clear examples for each reading type."
+  },
+  {
+   "case": "人-en",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully maintains the requested English interface language and a friendly, accessible tone without using academic jargon or JLPT references. However, it fails to provide concrete word examples for the on-reading and kun-reading in a structured guide format as requested; while it mentions words in the text, it does not clearly separate them as distinct examples for each reading type. Additionally, the mnemonic is a literal description of the character's shape rather than a creative memory aid."
+  },
+  {
+   "case": "不-id",
+   "metric": "lesson_quality",
+   "score": 0.8,
+   "passed": true,
+   "reason": "The response successfully uses the requested Indonesian interface language and maintains a friendly, jargon-free tone. It correctly identifies the on-readings and the lack of kun-reading. However, it fails to provide a concrete word example for the kun-reading (as it correctly notes there is none, but the instructions required examples for both) and the mnemonic is slightly literal rather than purely creative. Otherwise, it adheres well to the constraints."
+  },
+  {
+   "case": "不-en",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully maintains the requested English interface language and a friendly, jargon-free tone. However, it fails to provide concrete word examples for the kun-reading (correctly noting there are none, but failing to provide examples for the on-reading as requested by the evaluation steps) and the mnemonic is somewhat literal rather than a creative memory aid. Additionally, it includes a minor error in the explanation of the 'bu' reading, citing 'fugoukaku' as an example of 'bu' when it actually uses 'fu'."
+  },
+  {
+   "case": "右-id",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully uses the requested Indonesian interface language and maintains a friendly, accessible tone without academic jargon or JLPT references. It provides clear examples for both on-reading and kun-reading. However, it fails to fully adhere to the evaluation steps because it includes a brief explanation of the difference between on-reading and kun-reading, which borders on academic instruction, and the mnemonic is somewhat literal rather than being a purely creative memory aid."
+  },
+  {
+   "case": "右-en",
+   "metric": "lesson_quality",
+   "score": 0.8,
+   "passed": true,
+   "reason": "The response successfully maintains the requested English interface language and avoids academic jargon or JLPT references. It provides clear examples for both on-readings and kun-readings. However, the mnemonic is slightly literal in its description of the kanji's components rather than being a purely creative memory aid, and the glosses for the readings include some Japanese characters that were not requested, though they remain helpful."
+  },
+  {
+   "case": "円-id",
+   "metric": "lesson_quality",
+   "score": 0.8,
+   "passed": true,
+   "reason": "The response successfully uses the requested Indonesian interface language and maintains a friendly, accessible tone without mentioning JLPT levels or academic jargon. The mnemonic is creative and effective. However, the reading guide section includes Japanese characters (hiragana) for the sample words, which creates a slight mix of languages, and the reading guide could have been more clearly structured to explicitly separate the on-reading and kun-reading examples as requested."
+  },
+  {
+   "case": "円-en",
+   "metric": "lesson_quality",
+   "score": 0.8,
+   "passed": true,
+   "reason": "The response successfully maintains the requested English interface language and provides a creative mnemonic. It includes concrete examples for both on-readings and kun-readings and maintains a friendly, accessible tone without using academic jargon or JLPT references. However, it failed to strictly adhere to the requested format for the readings section, as it included Japanese characters (訓/音) in the header instead of keeping the entire interface in English."
+  },
+  {
+   "case": "題-id",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully uses the requested Indonesian interface language and maintains a friendly, accessible tone without academic jargon or JLPT references. However, it fails to provide a kun-reading example as requested in the evaluation steps, and the mnemonic is slightly literal rather than purely creative. Additionally, the input specified the meaning as 'homework', but the output broadened this to 'topik, soal, atau judul', which deviates slightly from the provided parameters."
+  },
+  {
+   "case": "題-en",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully maintains the requested English interface language and provides a creative mnemonic. However, it fails to provide a kun-reading example as requested by the evaluation steps, and it includes a reference to 'academic' settings, which borders on the prohibited academic jargon/contextual framing."
+  },
+  {
+   "case": "嬉-id",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully uses the requested Indonesian interface language and maintains a friendly, jargon-free tone. However, it fails to provide concrete word examples for both on-reading and kun-reading as required by the evaluation steps; since the kanji has no on-reading, the response should have explicitly addressed this or provided alternative examples to satisfy the requirement. The mnemonic is creative and effective."
+  },
+  {
+   "case": "嬉-en",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully maintains the requested English interface language and a friendly, jargon-free tone. However, it fails to provide concrete word examples for the on-reading (as none exists, it should have explicitly stated this or provided a placeholder) and the mnemonic is slightly literal in its description of the character components rather than serving as a purely creative memory aid. It correctly identifies the kun-reading and meaning as requested."
+  },
+  {
+   "case": "撃-id",
+   "metric": "lesson_quality",
+   "score": 0.6,
+   "passed": false,
+   "reason": "The response successfully uses the requested Indonesian interface language and maintains a friendly, encouraging tone without academic jargon. However, it fails the reading guide requirements: it incorrectly claims there is no on-reading for 撃 (which is 'geki'), and the sample words provided include 'shageki', which contradicts the instruction that there is no on-reading. Additionally, the mnemonic is a literal description of the action rather than a creative memory aid for the character's shape."
+  },
+  {
+   "case": "撃-en",
+   "metric": "lesson_quality",
+   "score": 0.6,
+   "passed": false,
+   "reason": "The response fails the language consistency check because it includes an on-reading ('shageki') in the sample words despite the input explicitly stating there are no on-readings. Additionally, the reading guide lacks a concrete word example for the kun-reading, and the mnemonic is somewhat literal rather than a creative memory aid. However, the tone is friendly and avoids academic jargon or JLPT references."
+  },
+  {
+   "case": "食-id",
+   "metric": "lesson_quality",
+   "score": 0.7,
+   "passed": true,
+   "reason": "The response successfully uses the requested Indonesian interface language and maintains a friendly, jargon-free tone. However, it fails to provide concrete word examples for the kun-reading (it only lists the reading itself) and the mnemonic is somewhat literal rather than a creative memory aid. Additionally, the sample words section includes Japanese characters for the readings, which deviates from the instruction to keep the interface language consistent."
+  },
+  {
+   "case": "食-en",
+   "metric": "lesson_quality",
+   "score": 0.8,
+   "passed": true,
+   "reason": "The response successfully maintains the requested English interface language and adopts a friendly, encouraging tone without using academic jargon or JLPT references. It provides clear examples for both on-readings and kun-readings. However, it missed the requirement to provide a concrete word example specifically for the 'ta' kun-reading (it only provided 'taberu' and 'tabemono'), and the mnemonic is slightly literal rather than a purely creative memory aid."
+  }
+ ],
+ "outputs": {
+  "人-id": {
+   "char": "人",
+   "reading_hint": "訓 ひと · 音 ジン, ニン",
+   "speak_text": "ひと",
+   "speak_label": null,
+   "headline": "👤 Orang",
+   "meaning_summary": "👤 Kanji ini melambangkan sosok manusia yang sedang berdiri tegak.",
+   "mnemonic": "Bayangkan dua garis yang membentuk huruf ini sebagai kaki seseorang yang sedang melangkah maju. Ini adalah gambar sederhana dari sosok manusia yang sedang berjalan dengan percaya diri! 🚶",
+   "reading_guide": "Kanji ini memiliki cara baca kun-reading yaitu ひと (hito) yang digunakan saat berdiri sendiri atau dalam kata tertentu. Untuk on-reading, kita mengenal ジン (jin) dan ニン (nin). Biasanya, ジン (jin) digunakan untuk menunjukkan asal negara atau kelompok orang. Sementara itu, ニン (nin) sering digunakan untuk menghitung jumlah orang, seperti dalam kata さんにん (sannin). Ingatlah bahwa cara baca ini sangat sering muncul dalam percakapan sehari-hari.",
+   "strokes": 2,
+   "sample_words": [
+    {
+     "surface": "一人で",
+     "reading": "ひとりで",
+     "romaji": "hitori de",
+     "gloss": "Sendirian/dengan sendiri",
+     "icon": "🚶"
+    },
+    {
+     "surface": "三人",
+     "reading": "さんにん",
+     "romaji": "sannin",
+     "gloss": "Tiga orang",
+     "icon": "👥"
+    },
+    {
+     "surface": "何人",
+     "reading": "なんにん",
+     "romaji": "nannin",
+     "gloss": "Berapa orang",
+     "icon": "❓"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "あそこに三人います。",
+     "furigana": "あそこにさんにんいます。",
+     "romaji": "Asoko ni sannin imasu.",
+     "gloss": "Ada tiga orang di sana.",
+     "icon": "📍"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Perhatikan bahwa cara baca kanji ini bisa berubah tergantung konteksnya, terutama saat menghitung jumlah orang.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "人-en": {
+   "char": "人",
+   "reading_hint": "訓 ひと · 音 ジン, ニン",
+   "speak_text": "ひと",
+   "speak_label": null,
+   "headline": "👤 Person",
+   "meaning_summary": "👤 This kanji represents a person. It is one of the most fundamental characters you will learn in Japanese.",
+   "mnemonic": "Imagine a person standing tall with their two legs spread out for balance. The two strokes look just like a human figure walking forward! 🚶",
+   "reading_guide": "The kun-reading is ひと (hito), which is the standalone word for a person. When you see this character in compounds, it often uses the on-readings. The on-reading ジン (jin) is used when counting people or referring to nationalities, such as in the word for three people, さんにん (sannin). Another on-reading is ニン (nin), which appears in words like ごしゅじん (goshujin) for husband. You will also see it used in questions about quantity, like なんにん (ninnin) for how many people. Practice these by saying them aloud to get comfortable with the different sounds.",
+   "strokes": 2,
+   "sample_words": [
+    {
+     "surface": "一人で",
+     "reading": "ひとりで",
+     "romaji": "hitori de",
+     "gloss": "Alone",
+     "icon": "🚶"
+    },
+    {
+     "surface": "ご主人",
+     "reading": "ごしゅじん",
+     "romaji": "goshujin",
+     "gloss": "Husband",
+     "icon": "🤵"
+    },
+    {
+     "surface": "三人",
+     "reading": "さんにん",
+     "romaji": "sannin",
+     "gloss": "Three people",
+     "icon": "👥"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "一人で行きます。",
+     "furigana": "ひとり で いき ます",
+     "romaji": "Hitori de ikimasu.",
+     "gloss": "I will go alone.",
+     "icon": "🚶"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Remember that the reading changes depending on the context, especially when counting people. Pay close attention to how the sound shifts when you combine it with numbers.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "不-id": {
+   "char": "不",
+   "reading_hint": "音 フ, ブ",
+   "speak_text": "ふ",
+   "speak_label": null,
+   "headline": "🚫 Tidak atau Bukan",
+   "meaning_summary": "🚫 Kanji ini digunakan untuk menyatakan lawan kata atau negasi, seperti 'tidak' atau 'bukan'.",
+   "mnemonic": "Bayangkan seorang anak yang sedang menangis tersedu-sedu karena ia mendapatkan hasil ujian yang tidak lulus. Bentuk kanji ini terlihat seperti tanda silang yang melambangkan penolakan atau kegagalan tersebut. 😭",
+   "reading_guide": "Kanji ini memiliki dua on-reading yaitu 「ふ (fu)」 dan 「ぶ (bu)」. Kita menggunakan 「ふ (fu)」 pada kata seperti 不便 (fuben) yang berarti tidak praktis. Selain itu, 「ふ (fu)」 juga digunakan dalam kata 不合格 (fugoukaku) untuk menyatakan tidak lulus. Terkadang, bunyinya berubah menjadi 「ぶ (bu)」 untuk memudahkan pengucapan dalam kata-kata tertentu. Kanji ini tidak memiliki kun-reading, jadi fokuslah pada on-reading tersebut.",
+   "strokes": 4,
+   "sample_words": [
+    {
+     "surface": "不便",
+     "reading": "ふべん",
+     "romaji": "fuben",
+     "gloss": "Tidak praktis",
+     "icon": " 불편"
+    },
+    {
+     "surface": "不合格",
+     "reading": "ふごうかく",
+     "romaji": "fugoukaku",
+     "gloss": "tidak lulus",
+     "icon": "❌"
+    },
+    {
+     "surface": "不安",
+     "reading": "ふあん",
+     "romaji": "fuan",
+     "gloss": "Tidak tenang",
+     "icon": "😟"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "この場所は不便です。",
+     "furigana": "このばしょはふべんです",
+     "romaji": "Kono basho wa fuben desu.",
+     "gloss": "Tempat ini tidak praktis.",
+     "icon": "📍"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Ingatlah bahwa kanji ini selalu diletakkan di depan kata benda atau kata sifat untuk memberikan arti negatif.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "不-en": {
+   "char": "不",
+   "reading_hint": "音 フ, ブ",
+   "speak_text": "ふ",
+   "speak_label": null,
+   "headline": "🚫 Not or Negative",
+   "meaning_summary": "🚫 This kanji acts as a prefix to turn a word into its opposite, meaning 'not' or 'non-'.",
+   "mnemonic": "Imagine a young student crying because they received a test result marked with this symbol. It means they did not pass or did not meet the requirements. 😭",
+   "reading_guide": "This kanji has two on-readings. The most common one is 「ふ (fu)」, which you will see in words like 不便 (fuben) or 不安 (fuan). Sometimes, the reading changes to 「ぶ (bu)」 to make it easier to pronounce when it precedes certain sounds, such as in 不合格 (fugoukaku). Since this is an on-reading, it is used when the kanji is part of a compound word. There are no kun-readings for this character. Remember that it always adds a negative nuance to the word it attaches to.",
+   "strokes": 4,
+   "sample_words": [
+    {
+     "surface": "不便",
+     "reading": "ふべん",
+     "romaji": "fuben",
+     "gloss": "Impractical",
+     "icon": "🚲"
+    },
+    {
+     "surface": "不安",
+     "reading": "ふあん",
+     "romaji": "fuan",
+     "gloss": "anxious",
+     "icon": "😟"
+    },
+    {
+     "surface": "不合格",
+     "reading": "ふごうかく",
+     "romaji": "fugoukaku",
+     "gloss": "fail",
+     "icon": "❌"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "ここは不便です。",
+     "furigana": "ここはふべんです。",
+     "romaji": "Koko wa fuben desu.",
+     "gloss": "This place is impractical.",
+     "icon": "📍"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Think of this as the Japanese equivalent of adding 'un-' or 'in-' to the start of an English word.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "右-id": {
+   "char": "右",
+   "reading_hint": "訓 みぎ · 音 ウ, ユウ",
+   "speak_text": "みぎ",
+   "speak_label": null,
+   "headline": "➡️ Arah Kanan",
+   "meaning_summary": "Kanji ini melambangkan arah kanan. ➡️",
+   "mnemonic": "Bayangkan bentuk kanji ini sebagai sebuah tangan yang sedang menunjuk ke arah kanan. Garis di bagian atas terlihat seperti jari yang sedang mengarah ke samping! ✋",
+   "reading_guide": "Kanji ini memiliki satu kun-reading yaitu みぎ (migi) yang digunakan saat berdiri sendiri atau dalam kata benda seperti みぎて (migite). Untuk on-reading, kita mengenal ウ (u) dan ユウ (yuu). On-reading biasanya muncul saat kanji ini digabungkan dengan kanji lain, seperti dalam kata さゆう (sayuu) yang berarti kanan dan kiri. Ingatlah bahwa kun-reading digunakan untuk kata asli Jepang, sedangkan on-reading digunakan dalam kata serapan atau gabungan kata.",
+   "strokes": 5,
+   "sample_words": [
+    {
+     "surface": "右手",
+     "reading": "みぎて",
+     "romaji": "migite",
+     "gloss": "Tangan kanan",
+     "icon": "✋"
+    },
+    {
+     "surface": "左右",
+     "reading": "さゆう",
+     "romaji": "sayuu",
+     "gloss": "Kanan dan kiri",
+     "icon": "↔️"
+    },
+    {
+     "surface": "右足",
+     "reading": "みぎあし",
+     "romaji": "migiashi",
+     "gloss": "Kaki kanan",
+     "icon": "🦶"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "右を見てください。",
+     "furigana": "みぎをみて ください",
+     "romaji": "Migi o mite kudasai",
+     "gloss": "Tolong lihat ke arah kanan.",
+     "icon": "👀"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Perhatikan bahwa bagian atas kanji ini adalah goresan yang menyerupai mulut, namun ini adalah bagian dari bentuk tangan yang menunjuk.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "右-en": {
+   "char": "右",
+   "reading_hint": "訓 みぎ · 音 ウ, ユウ",
+   "speak_text": "みぎ",
+   "speak_label": null,
+   "headline": "➡️ The Right Side",
+   "meaning_summary": "➡️ This kanji represents the direction of the right side.",
+   "mnemonic": "Imagine a hand reaching out to point toward the right. The shape of the kanji mimics the structure of a mouth below a hand, showing you exactly where to look! ✋",
+   "reading_guide": "The kun-reading is 「みぎ (migi)」, which is the standard way to say 'right' in everyday Japanese. You will see this in words like 「みぎて (migite)」 for your right hand. The on-reading is 「ウ (u)」 or 「ユウ (yuu)」. These are often used in compound words that combine two concepts. For example, the word for 'left and right' uses the on-reading as 「さゆう (sayuu)」. Remember that the kun-reading is for the simple direction, while the on-readings appear in more formal or combined vocabulary.",
+   "strokes": 5,
+   "sample_words": [
+    {
+     "surface": "右手",
+     "reading": "みぎて",
+     "romaji": "migite",
+     "gloss": "right hand",
+     "icon": "✋"
+    },
+    {
+     "surface": "左右",
+     "reading": "さゆう",
+     "romaji": "sayuu",
+     "gloss": "right and left",
+     "icon": "↔️"
+    },
+    {
+     "surface": "右足",
+     "reading": "みぎあし",
+     "romaji": "migiashi",
+     "gloss": "right foot",
+     "icon": "🦶"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "右を見てください。",
+     "furigana": "みぎをみて ください",
+     "romaji": "Migi o mite kudasai",
+     "gloss": "Please look to the right.",
+     "icon": "👀"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Be careful not to confuse this with the kanji for 'left', which looks quite similar but has a different bottom component.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "円-id": {
+   "char": "円",
+   "reading_hint": "訓 まるい, まる · 音 エン",
+   "speak_text": "まるい",
+   "speak_label": null,
+   "headline": "💴 Mata uang Yen",
+   "meaning_summary": "💴 Kanji ini melambangkan mata uang Jepang, yaitu Yen, dan juga memiliki arti dasar sebagai sesuatu yang bulat atau lingkaran.",
+   "mnemonic": "Bayangkan sebuah koin logam yang bulat sempurna sedang berputar di atas meja. Bentuk kanji ini menyerupai bingkai jendela yang melihat ke arah koin bundar tersebut. 🪙",
+   "reading_guide": "Kanji ini memiliki on-reading yaitu えん (en). Kita menggunakan on-reading ini saat membicarakan mata uang, seperti pada kata 百円 (hyakuen). Selain itu, ada juga kun-reading yaitu まる (maru) atau まるい (marui). Kun-reading ini digunakan untuk menggambarkan bentuk benda yang bulat atau lingkaran. Ingatlah bahwa penggunaan on-reading lebih sering muncul dalam konteks ekonomi atau harga.",
+   "strokes": 4,
+   "sample_words": [
+    {
+     "surface": "百円",
+     "reading": "ひゃくえん",
+     "romaji": "hyakuen",
+     "gloss": "Seratus yen",
+     "icon": "💰"
+    },
+    {
+     "surface": "円高",
+     "reading": "えんだか",
+     "romaji": "endaka",
+     "gloss": "Kenaikan kurs yen",
+     "icon": "📈"
+    },
+    {
+     "surface": "円",
+     "reading": "えん",
+     "romaji": "en",
+     "gloss": "Bulat, lingkaran",
+     "icon": "⭕"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "百円です。",
+     "furigana": "ひゃくえんです",
+     "romaji": "Hyakuen desu.",
+     "gloss": "Harganya seratus yen.",
+     "icon": "💵"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Perhatikan bahwa meskipun artinya adalah mata uang, kanji ini juga secara harfiah berarti lingkaran karena bentuk koin yang bulat.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "円-en": {
+   "char": "円",
+   "reading_hint": "訓 まるい, まる · 音 エン",
+   "speak_text": "まるい",
+   "speak_label": null,
+   "headline": "💴 Yen and Circle",
+   "meaning_summary": "💴 This kanji represents the Japanese currency, the Yen, and also carries the meaning of a circle.",
+   "mnemonic": "Imagine a single gold coin sitting perfectly round on a table. The shape of the kanji looks just like that coin, reminding you of both the currency and the circular shape! 🪙",
+   "reading_guide": "The on-reading is 「えん (en)」, which you will use whenever you talk about money, such as in 「百円 (hyakuen)」. This same on-reading is also used when referring to a circle, as seen in the word 「円 (en)」. The kun-reading is 「まる (maru)」 or 「まるい (marui)」, which describes something that is round or circular in shape. You will find that the on-reading is much more common when discussing financial topics. Remember that 「円高 (endaka)」 also uses the on-reading to describe the strength of the currency. Practice these sounds to get comfortable with both the monetary and geometric meanings.",
+   "strokes": 4,
+   "sample_words": [
+    {
+     "surface": "百円",
+     "reading": "ひゃくえん",
+     "romaji": "hyakuen",
+     "gloss": "One hundred yen",
+     "icon": "💰"
+    },
+    {
+     "surface": "円",
+     "reading": "えん",
+     "romaji": "en",
+     "gloss": "circle",
+     "icon": "⭕"
+    },
+    {
+     "surface": "円高",
+     "reading": "えんだか",
+     "romaji": "endaka",
+     "gloss": "Yen appreciation",
+     "icon": "📈"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "百円です。",
+     "furigana": "ひゃくえんです。",
+     "romaji": "Hyakuen desu.",
+     "gloss": "It is one hundred yen.",
+     "icon": "💵"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "While this kanji is most famous for the currency, do not forget its original meaning of a circle, which appears in many everyday contexts.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "題-id": {
+   "char": "題",
+   "reading_hint": "音 ダイ",
+   "speak_text": "だい",
+   "speak_label": null,
+   "headline": "📝 Topik dan Soal",
+   "meaning_summary": "Kanji ini melambangkan topik, soal, atau judul yang perlu dibahas atau dikerjakan. 📝",
+   "mnemonic": "Bayangkan sebuah kepala (bagian kiri kanji) yang sedang berpikir keras di depan sebuah papan tulis besar. Di papan itu tertulis sebuah soal yang harus diselesaikan agar kita bisa pulang. 🧠",
+   "reading_guide": "Kanji ini memiliki satu cara baca yaitu on-reading 「だい (dai)」. Kita menggunakan bunyi ini saat membicarakan sesuatu yang menjadi pokok bahasan atau tugas. Misalnya, dalam kata 「宿題 (shukudai)」, bunyi ini merujuk pada tugas yang harus diselesaikan di rumah. Begitu juga dalam kata 「話題 (wadai)」, bunyi ini membantu kita merujuk pada topik pembicaraan. Terakhir, dalam kata 「問題 (mondai)」, bunyi ini digunakan untuk menyebutkan sebuah soal atau masalah yang sedang dihadapi. Ingatlah selalu bunyi 「だい (dai)」 ini saat melihat kanji tersebut.",
+   "strokes": 18,
+   "sample_words": [
+    {
+     "surface": "宿題",
+     "reading": "しゅくだい",
+     "romaji": "shukudai",
+     "gloss": "Pekerjaan rumah (PR)",
+     "icon": "🏠"
+    },
+    {
+     "surface": "話題",
+     "reading": "わだい",
+     "romaji": "wadai",
+     "gloss": "Topik (obrolan, dll)",
+     "icon": "💬"
+    },
+    {
+     "surface": "問題",
+     "reading": "もんだい",
+     "romaji": "mondai",
+     "gloss": "Masalah, soal",
+     "icon": "❓"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "宿題をしました。",
+     "furigana": "しゅくだいをしました",
+     "romaji": "Shukudai o shimashita.",
+     "gloss": "Saya sudah mengerjakan PR.",
+     "icon": "✅"
+    },
+    {
+     "ja": "それはいい話題ですね。",
+     "furigana": "それはいいわだいですね",
+     "romaji": "Sore wa ii wadai desu ne.",
+     "gloss": "Itu topik yang bagus ya.",
+     "icon": "✨"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Kanji ini sering muncul dalam konteks akademis atau diskusi formal, jadi sangat berguna untuk percakapan sehari-hari.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "題-en": {
+   "char": "題",
+   "reading_hint": "音 ダイ",
+   "speak_text": "だい",
+   "speak_label": null,
+   "headline": "📝 Topic and Question",
+   "meaning_summary": "📝 This kanji represents a topic, a question, or a subject matter.",
+   "mnemonic": "Imagine a large head (the left side) looking at a page of homework problems (the right side). The head is tilted in deep thought as it tries to solve the difficult questions on the paper. 🧠",
+   "reading_guide": "This kanji has one on-reading, which is 「だい (dai)」. You will hear this sound in many common words related to school or conversation. For example, it appears in 「しゅくだい (shukudai)」, which means homework. It is also used in 「わだい (wadai)」 to talk about a topic of conversation. Finally, you will see it in 「もんだい (mondai)」 when discussing a problem or a question. Since there are no kun-readings for this kanji, you can focus entirely on remembering this single on-reading sound.",
+   "strokes": 18,
+   "sample_words": [
+    {
+     "surface": "宿題",
+     "reading": "しゅくだい",
+     "romaji": "shukudai",
+     "gloss": "homework",
+     "icon": "🎒"
+    },
+    {
+     "surface": "話題",
+     "reading": "わだい",
+     "romaji": "wadai",
+     "gloss": "Topic",
+     "icon": "🗣️"
+    },
+    {
+     "surface": "問題",
+     "reading": "もんだい",
+     "romaji": "mondai",
+     "gloss": "problem, question",
+     "icon": "❓"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "宿題は終わりましたか。",
+     "furigana": "しゅくだいは おわりましたか",
+     "romaji": "Shukudai wa owarimashita ka.",
+     "gloss": "Have you finished your homework?",
+     "icon": "📚"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "You will often see this kanji used in academic or formal settings, especially when referring to specific questions or topics of study.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "嬉-id": {
+   "char": "嬉",
+   "reading_hint": "訓 うれしい",
+   "speak_text": "うれしい",
+   "speak_label": null,
+   "headline": "😊 Perasaan Senang",
+   "meaning_summary": "😊 Kanji ini melambangkan perasaan senang atau gembira yang muncul dari dalam hati.",
+   "mnemonic": "Bayangkan seseorang yang sangat senang sehingga dia menari dengan riang di bawah sinar matahari. Bentuk kanji ini menggambarkan kegembiraan yang meluap-luap dari hati seseorang yang sedang merayakan momen indah. 💃",
+   "reading_guide": "Kanji ini memiliki satu cara baca utama yaitu kun-reading. Kita menggunakan うれしい (ureshii) saat ingin mengungkapkan perasaan senang atau bahagia. Kata ini adalah kata sifat yang sangat umum digunakan dalam percakapan sehari-hari. Tidak ada on-reading untuk kanji ini, jadi kamu cukup fokus pada penggunaan kun-reading tersebut. Ingatlah bahwa うれしい (ureshii) digunakan untuk mengekspresikan kebahagiaan pribadi atas suatu kejadian.",
+   "strokes": null,
+   "sample_words": [
+    {
+     "surface": "嬉しい",
+     "reading": "うれしい",
+     "romaji": "ureshii",
+     "gloss": "Senang",
+     "icon": "😊"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "あなたに会えて嬉しいです。",
+     "furigana": "あなたにあえてうれしいです",
+     "romaji": "Anata ni aete ureshii desu",
+     "gloss": "Saya senang bisa bertemu denganmu.",
+     "icon": "✨"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Kata ini sering digunakan untuk mengungkapkan rasa syukur atau kebahagiaan saat menerima sesuatu atau mendengar kabar baik.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "嬉-en": {
+   "char": "嬉",
+   "reading_hint": "訓 うれしい",
+   "speak_text": "うれしい",
+   "speak_label": null,
+   "headline": "😊 Happy Feeling",
+   "meaning_summary": "😊 This kanji represents the feeling of being happy or joyful.",
+   "mnemonic": "Imagine a person standing with their arms wide open, feeling so much joy that they are dancing with delight. The left side of the character shows a person, while the right side captures the festive spirit of a heart full of cheer. 💃",
+   "reading_guide": "This kanji has only a kun-reading, which is the native Japanese way to say it. You will use the reading うれしい (ureshii) whenever you want to describe that you are feeling happy. It is a very common word used to express joy about a situation or a gift. Since there is no on-reading for this character, you only need to remember this one special kun-reading. It is a wonderful word to use when you want to share your positive emotions with others.",
+   "strokes": null,
+   "sample_words": [
+    {
+     "surface": "嬉しい",
+     "reading": "うれしい",
+     "romaji": "ureshii",
+     "gloss": "Happy",
+     "icon": "😊"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "あなたに会えて嬉しいです。",
+     "furigana": "あなたにあえてうれしいです",
+     "romaji": "Anata ni aete ureshii desu.",
+     "gloss": "I am happy to meet you.",
+     "icon": "✨"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Remember that うれしい (ureshii) is used to describe your own personal feeling of happiness, often when something good happens to you.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "撃-id": {
+   "char": "撃",
+   "reading_hint": "訓 う",
+   "speak_text": "う",
+   "speak_label": null,
+   "headline": "🔫 Menembak",
+   "meaning_summary": "🎯 Kanji ini menggambarkan tindakan menembak atau menyerang dengan senjata.",
+   "mnemonic": "Bayangkan seseorang sedang memegang senjata dan membidik target dengan fokus yang tajam. Bentuk kanji ini mencerminkan gerakan tangan yang kuat saat melepaskan tembakan ke arah sasaran. 💥",
+   "reading_guide": "Kanji ini memiliki satu cara baca kun-reading yaitu う (u). Cara baca ini digunakan ketika kanji ini berdiri sendiri sebagai kata kerja yang berarti menembak. Tidak ada on-reading untuk kanji ini dalam daftar kita. Ingatlah selalu untuk menggunakan う (u) saat kamu melihat kanji ini dalam konteks tindakan menembak. Teruslah berlatih agar semakin lancar!",
+   "strokes": null,
+   "sample_words": [
+    {
+     "surface": "撃つ",
+     "reading": "うつ",
+     "romaji": "utsu",
+     "gloss": "menembak",
+     "icon": "🔫"
+    },
+    {
+     "surface": "射撃",
+     "reading": "しゃげき",
+     "romaji": "shageki",
+     "gloss": "menembak (sebagai olahraga atau latihan)",
+     "icon": "🎯"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "犯人は銃を撃った。",
+     "furigana": "はんにんはじゅうをうった。",
+     "romaji": "Hannin wa juu o utta.",
+     "gloss": "Pelaku menembakkan senjata.",
+     "icon": "👮"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Kanji ini sering muncul dalam kata kerja yang lebih panjang, namun untuk pemula, fokuslah pada penggunaan dasarnya sebagai tindakan menyerang atau menembak.",
+   "examples": [],
+   "grounded": false,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "撃-en": {
+   "char": "撃",
+   "reading_hint": "訓 う",
+   "speak_text": "う",
+   "speak_label": null,
+   "headline": "🔫 Shoot",
+   "meaning_summary": "🎯 This kanji represents the act of shooting or attacking with a weapon.",
+   "mnemonic": "Imagine a person standing firmly, holding a weapon with both hands to take aim. The complex shape shows the intense focus and movement required to fire a shot accurately! 💥",
+   "reading_guide": "This kanji has a kun-reading, which is 「う (u)」. You will see this reading when the kanji is used as a verb meaning to shoot. Since there are no on-readings for this character, you only need to focus on this single kun-reading to get started. It is a very powerful character that captures the essence of an attack.",
+   "strokes": null,
+   "sample_words": [
+    {
+     "surface": "撃つ",
+     "reading": "うつ",
+     "romaji": "utsu",
+     "gloss": "to shoot",
+     "icon": "🔫"
+    },
+    {
+     "surface": "射撃",
+     "reading": "しゃげき",
+     "romaji": "shageki",
+     "gloss": "shooting or marksmanship",
+     "icon": "🎯"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "遠くの的を撃つ。",
+     "furigana": "とおくのまとをうつ。",
+     "romaji": "Tooku no mato o utsu.",
+     "gloss": "I shoot at a target in the distance.",
+     "icon": "🏹"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": null,
+   "examples": [],
+   "grounded": false,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "食-id": {
+   "char": "食",
+   "reading_hint": "訓 たべる, た · 音 ショク",
+   "speak_text": "たべる",
+   "speak_label": null,
+   "headline": "🍱 Makan",
+   "meaning_summary": "🍱 Kanji ini melambangkan kegiatan makan atau makanan itu sendiri.",
+   "mnemonic": "Bayangkan sebuah atap rumah yang menaungi seseorang yang sedang duduk bersiap menyantap hidangan lezat. Bentuknya seperti orang yang sedang menunduk di depan meja makan yang penuh dengan piring. 😋",
+   "reading_guide": "Kanji ini memiliki cara baca yang sangat sering digunakan dalam kehidupan sehari-hari. Untuk cara baca kun-reading, kita menggunakan 「たべる (taberu)」 yang berarti makan, atau 「た (ta)」 yang muncul pada kata benda. Sedangkan untuk on-reading, kita menggunakan 「しょく (shoku)」. Cara baca 「しょく (shoku)」 biasanya muncul saat kanji ini digabungkan dengan kanji lain, seperti pada kata kantin. Ingatlah bahwa kun-reading digunakan saat kata tersebut berdiri sendiri sebagai kata kerja atau bagian dari kata benda dasar. Berlatihlah mengucapkan keduanya agar terbiasa dengan perbedaannya.",
+   "strokes": 9,
+   "sample_words": [
+    {
+     "surface": "食堂",
+     "reading": "しょくどう",
+     "romaji": "shokudou",
+     "gloss": "Kantin/Tempat makan",
+     "icon": "🏫"
+    },
+    {
+     "surface": "食べ物",
+     "reading": "たべもの",
+     "romaji": "tabemono",
+     "gloss": "Makanan",
+     "icon": "🍎"
+    },
+    {
+     "surface": "外食",
+     "reading": "がいしょく",
+     "romaji": "gaishoku",
+     "gloss": "Makan di luar",
+     "icon": "🍽️"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "食べ物を食べます。",
+     "furigana": "たべものをたべます",
+     "romaji": "Tabemono o tabemasu.",
+     "gloss": "Saya makan makanan.",
+     "icon": "🍚"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Perhatikan bahwa saat menggunakan kata kerja, kita sering menambahkan okurigana setelah kanji ini untuk melengkapi cara bacanya.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  },
+  "食-en": {
+   "char": "食",
+   "reading_hint": "訓 たべる, た · 音 ショク",
+   "speak_text": "たべる",
+   "speak_label": null,
+   "headline": "🍴 Eat",
+   "meaning_summary": "🍴 This kanji represents the act of eating or food itself.",
+   "mnemonic": "Imagine a person sitting at a table with a lid covering their bowl. They are lifting the lid to reveal a delicious meal waiting to be enjoyed! 😋",
+   "reading_guide": "This kanji has a few ways to be read depending on the context. The kun-reading is 「たべる (taberu)」, which is the verb for to eat. You will also see the shortened form 「た (ta)」 in words like 「食べ物 (tabemono)」. When used in compound words, we often use the on-reading 「しょく (shoku)」. For example, you can see this in 「食堂 (shokudou)」 or 「外食 (gaishoku)」. Remember that the on-reading is usually for formal or combined words, while the kun-reading is for the action itself.",
+   "strokes": 9,
+   "sample_words": [
+    {
+     "surface": "食堂",
+     "reading": "しょくどう",
+     "romaji": "shokudou",
+     "gloss": "Canteen or dining hall",
+     "icon": "🏫"
+    },
+    {
+     "surface": "食べ物",
+     "reading": "たべもの",
+     "romaji": "tabemono",
+     "gloss": "Food",
+     "icon": "🍎"
+    },
+    {
+     "surface": "外食",
+     "reading": "がいしょく",
+     "romaji": "gaishoku",
+     "gloss": "Eating out",
+     "icon": "🍽️"
+    }
+   ],
+   "sample_sentences": [
+    {
+     "ja": "食べ物を食べます。",
+     "furigana": "たべものをたべます",
+     "romaji": "Tabemono o tabemasu.",
+     "gloss": "I eat food.",
+     "icon": "🍱"
+    }
+   ],
+   "explanation": "",
+   "usage_notes": "Be careful with the verb form; remember that 「たべる (taberu)」 is the full verb, while the kanji part only covers the first syllable.",
+   "examples": [],
+   "grounded": true,
+   "sources": [],
+   "prompt_version": "kanji_explain_v5",
+   "cached": false
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.1-flash-live-preview",
+ "at": "2026-11-16T09:52:22.440411+00:00",
+ "results": {
+  "text": {
+   "error": "TimeoutError: "
+  },
+  "pause": {
+   "800": {
+    "tutor_cut_in_during_pause": true,
+    "heard": "私 は学生 です 。",
+    "tutor": "おなまえはなんですか？ What is your name? Pleaseそうなんですか。おなまえはなんですか?",
+    "speech_end_to_first_audio_s": null
+   },
+   "1500": {
+    "tutor_cut_in_during_pause": false,
+    "heard": "私 は 学生 です 。",
+    "tutor": "そうですね。 I am a student. You are correct! おなまえは なんですか?",
+    "speech_end_to_first_audio_s": 2.17
+   },
+   "2500": {
+    "tutor_cut_in_during_pause": false,
+    "heard": "私 は 学生 です 。",
+    "tutor": "そうですか。学生ですね。どこの学生ですか?",
+    "speech_end_to_first_audio_s": 3.2
+   }
+  },
+  "mistakes": {
+   "rows": [
+    {
+     "spoken": "わたしは エンジニアを です。",
+     "heard": "私 は エンジニア を です 。",
+     "tutor": "エンジニアです。 Naturalですね。 \"I am an engineer,\" no を is needed. もう一度言えますか。",
+     "speech_end_to_first_audio_s": 1.23
+    },
+    {
+     "spoken": "きのう えいがを みます。",
+     "heard": "木野 恵 が を 見 ます 。",
+     "tutor": "昨日、映画を見ましたか。どんな映画でしたか。",
+     "speech_end_to_first_audio_s": 1.25
+    },
+    {
+     "spoken": "ともだちに あいます を しました。",
+     "heard": "友達 に 会い ます を し まし た 。",
+     "tutor": "友達に会います。 Good! Saying \"友達に会いました\" is more natural. Try saying that.",
+     "speech_end_to_first_audio_s": 1.31
+    }
+   ]
+  },
+  "note": {
+   "spoke_on_note_alone": false,
+   "reply_after_note": "そうですか、よかったです。きょうのてんきは、どうですか?",
+   "steered": true
+  }
+ }
+}

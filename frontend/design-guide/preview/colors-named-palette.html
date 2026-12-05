@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+  .sw { height:58px; border-radius:var(--radius-md); border:1px solid var(--border); }
+  .name { font-size:13px; font-weight:700; margin-top:8px; font-family:var(--font-display); }
+  .meta { font-family:var(--font-mono); font-size:10px; color:var(--text-muted); margin-top:1px; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div><div class="sw" style="background:var(--success)"></div><div class="name">Teal</div><div class="meta">#13B6A6 · correct</div></div>
+    <div><div class="sw" style="background:var(--alert)"></div><div class="name">Crimson</div><div class="meta">#F0484D · error/quota</div></div>
+    <div><div class="sw" style="background:var(--warning)"></div><div class="name">Orange</div><div class="meta">#FF8A3D · caution</div></div>
+    <div><div class="sw" style="background:var(--text-muted)"></div><div class="name">Muted</div><div class="meta">#9AA3B8 · gloss</div></div>
+    <div><div class="sw" style="background:var(--rate-again)"></div><div class="name">Again</div><div class="meta">SRS rating</div></div>
+    <div><div class="sw" style="background:var(--rate-hard)"></div><div class="name">Hard</div><div class="meta">SRS rating</div></div>
+    <div><div class="sw" style="background:var(--rate-good)"></div><div class="name">Good</div><div class="meta">SRS rating</div></div>
+    <div><div class="sw" style="background:var(--rate-easy)"></div><div class="name">Easy</div><div class="meta">SRS rating</div></div>
+  </div>
+</body>
+</html>

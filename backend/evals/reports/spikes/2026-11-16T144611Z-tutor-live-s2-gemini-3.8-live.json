@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.8-live",
+ "at": "2026-11-16T14:45:22.479229+00:00",
+ "results": {
+  "replay": {
+   "rows": [
+    {
+     "learner": "(call starts)",
+     "tutor": "こんばんは。おげんきですか。"
+    },
+    {
+     "learner": "こんばんは。わたしは ブディです。マレーシアに すんでいます。",
+     "tutor": "マレーシアですか。いいですね！あついですか。",
+     "audio_s": 4.2
+    },
+    {
+     "learner": "どんなところ？ What does どんなところ mean?",
+     "tutor": "It means 'what kind of place is it? Маレーシアはどんなところですか。",
+     "audio_s": 4.9
+    },
+    {
+     "learner": "はい、えー、わたしは クアラルンプールに すんでいます。",
+     "tutor": "クアラルンプールですか！おおきいまちですね。",
+     "audio_s": 3.7
+    },
+    {
+     "learner": "わたしは AIエンジニアです。",
+     "tutor": "へえ、AIエンジニアですか！すごいですね。しごとはいそがしいですか。",
+     "audio_s": 6.1
+    },
+    {
+     "learner": "どんなこと？",
+     "tutor": "It means 'what kind of work'.どんな しごとが おもしろいですか。",
+     "audio_s": 4.7
+    },
+    {
+     "learner": "It is a very high skill job. How do I say it?",
+     "tutor": "Sure! You can say 「スキルが たかい しごとです」. Give it a try!",
+     "audio_s": 5.1
+    },
+    {
+     "learner": "はい、むずかしい しごとです。",
+     "tutor": "たいへんですね。しごとの なにが すきですか。",
+     "audio_s": 3.4
+    },
+    {
+     "learner": "えいがを みるのが すきです。",
+     "tutor": "いいですね。どんな えいがを みますか。",
+     "audio_s": 3.0
+    },
+    {
+     "learner": "オッケー、サンキュー。",
+     "tutor": "どういたしまして！好きなえいがはありますか。",
+     "audio_s": 3.8
+    }
+   ],
+   "questions": 8
+  }
+ }
+}

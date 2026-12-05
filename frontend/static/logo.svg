@@ -1,0 +1,22 @@
+<svg width="94" height="94" viewBox="0 0 100 100" aria-label="NihonJung mark">
+  <!-- Color 1: #18233F (Deep Dark Background) -->
+  <circle cx="50" cy="50" r="46" fill="#18233F" stroke="#3D7BFF" stroke-width="3"></circle>
+  
+  <!-- Color 2: #3D7BFF (Primary Blue Mountains) -->
+  <path d="M 20 76 L 38 46 L 47 58 L 53 58 L 62 46 L 80 76 Z" fill="#3D7BFF"></path>
+
+  <!-- Color 3: #FF4D9D (Accent Pink Sun & Kintsugi Path) -->
+  <circle cx="50" cy="30" r="10" fill="#FF4D9D"></circle>
+  <path d="M 50 40 
+           L 48 47 
+           L 53 54 
+           L 46 62 
+           L 51 70
+           M 46 62 L 36 76
+           M 51 70 L 62 76" 
+        fill="none" 
+        stroke="#FF4D9D" 
+        stroke-width="3" 
+        stroke-linejoin="miter" 
+        stroke-linecap="round"></path>
+</svg>

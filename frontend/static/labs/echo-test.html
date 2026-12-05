@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>NihonJung — echo test (spike S1)</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0 auto; max-width: 480px; padding: 16px; background: #1c2030; color: #eef0f6; }
+  h1 { font-size: 1.2rem; margin: 0 0 4px; }
+  p, li { color: #b8bdd0; }
+  button { font: inherit; font-weight: 700; padding: 12px 16px; border-radius: 14px; border: 0; background: #4d7cf6; color: #fff; width: 100%; }
+  button:disabled { opacity: .5; }
+  input { font: inherit; width: 100%; box-sizing: border-box; padding: 8px; border-radius: 8px; border: 1px solid #3a4160; background: #252b40; color: inherit; }
+  table { border-collapse: collapse; width: 100%; margin-top: 12px; font-size: .85rem; }
+  th, td { border-bottom: 1px solid #3a4160; padding: 6px 4px; text-align: left; vertical-align: top; }
+  .pass { color: #4ade80; font-weight: 700; } .fail { color: #f87171; font-weight: 700; } .ref { color: #fbbf24; }
+  textarea { width: 100%; height: 140px; box-sizing: border-box; background: #252b40; color: inherit; border: 1px solid #3a4160; border-radius: 8px; font: 12px/1.4 ui-monospace, monospace; }
+  #status { min-height: 1.5em; color: #fbbf24; }
+</style>
+</head>
+<body>
+<h1>Echo test — can the mic stay open while the tutor speaks?</h1>
+<p>Spike S1 of the tutor redesign. Put the device on its <b>loudspeaker at normal volume</b>, no
+headphones, in a quiet room, and <b>stay silent</b> while it runs (about two minutes). It plays
+the tutor's voice six times — three playback methods, each with echo cancellation off and then
+on — with the microphone open, and checks what the microphone recorded. You should <b>hear the
+tutor all six times</b>; if one is silent, note which.</p>
+<p>Sign in to the app in this browser first (the test uses your session to transcribe).</p>
+<label>API base <input id="api" /></label>
+<p><button id="run">Run the test</button></p>
+<div id="status"></div>
+<table id="out"><thead><tr><th>Playback</th><th>Echo cancel</th><th>Echo over room noise</th><th>Mic heard (of 16 tutor words)</th><th></th></tr></thead><tbody></tbody></table>
+<p>Then copy this and send it back:</p>
+<textarea id="json" readonly></textarea>
+<script>
+const $ = (id) => document.getElementById(id);
+const api = $("api");
+api.value = localStorage.getItem("labs-api") ||
+  (location.hostname === "localhost" ? "http://localhost:8080/api/v1" : "");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const db = (rms) => (rms > 0 ? 20 * Math.log10(rms) : -120);
+
+// What the sample says. The verdict is "did the mic recording contain the tutor's words", not
+// "did the transcriber return any text": this speech model invents text (digit runs, はい) on
+// silence and noise, which is exactly what a perfectly cancelled recording is.
+const SAMPLE_WORDS = ["こんにちは", "天気", "てんき", "ジュン", "日本語", "にほんご", "練習", "れんしゅう",
+  "名前", "なまえ", "どこから", "趣味", "しゅみ", "ゆっくり", "話して", "はなして"];
+const tutorWordsIn = (text) => SAMPLE_WORDS.filter((w) => text.includes(w));
+
+const AUTH_KEY = "nihonjung-auth";
+const auth = () => { try { return JSON.parse(localStorage.getItem(AUTH_KEY)); } catch { return null; } };
+const token = () => auth()?.state?.accessToken ?? null;
+const base = () => api.value.replace(/\/$/, "");
+
+// The app keeps a short-lived access token; refresh it the way the app does and store the
+// rotated pair back, so the app stays signed in after the test.
+async function refreshSession() {
+  const saved = auth();
+  const refreshToken = saved?.state?.refreshToken;
+  if (!refreshToken) return false;
+  const res = await fetch(base() + "/auth/refresh", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ refresh_token: refreshToken }),
+  });
+  if (!res.ok) return false;
+  const data = await res.json();
+  saved.state.accessToken = data.access_token;
+  saved.state.refreshToken = data.refresh_token;
+  localStorage.setItem(AUTH_KEY, JSON.stringify(saved));
+  return true;
+}
+
+async function transcribe(form, signal) {
+  const send = () => fetch(base() + "/stt/transcribe", {
+    method: "POST", headers: { Authorization: "Bearer " + token() }, body: form, signal,
+  });
+  let res = await send();
+  if (res.status === 401 && (await refreshSession())) res = await send();
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  return ((await res.json()).text || "").trim();
+}
+
+// Three ways to play the same audio. The question is which one the browser's echo canceller
+// can "see" and therefore remove from the microphone.
+async function playVia(path, ctx, buffer) {
+  const src = ctx.createBufferSource();
+  src.buffer = buffer;
+  const cleanup = [];
+  if (path === "P1 web-audio") {
+    src.connect(ctx.destination);
+  } else {
+    const dest = ctx.createMediaStreamDestination();
+    src.connect(dest);
+    const el = new Audio();
+    el.playsInline = true;
+    if (path === "P2 audio-element") {
+      el.srcObject = dest.stream;
+    } else { // P3: loop the stream through a local peer connection pair
+      const a = new RTCPeerConnection(), b = new RTCPeerConnection();
+      a.onicecandidate = (e) => e.candidate && b.addIceCandidate(e.candidate);
+      b.onicecandidate = (e) => e.candidate && a.addIceCandidate(e.candidate);
+      const got = new Promise((res) => (b.ontrack = (e) => res(e.streams[0])));
+      dest.stream.getTracks().forEach((t) => a.addTrack(t, dest.stream));
+      const offer = await a.createOffer();
+      await a.setLocalDescription(offer); await b.setRemoteDescription(offer);
+      const answer = await b.createAnswer();
+      await b.setLocalDescription(answer); await a.setRemoteDescription(answer);
+      el.srcObject = await got;
+      cleanup.push(() => { a.close(); b.close(); });
+    }
+    await el.play();
+    cleanup.push(() => { el.pause(); el.srcObject = null; });
+  }
+  // `onended` is not guaranteed on every browser/output path — never wait past the clip's length.
+  const ended = Promise.race([new Promise((res) => (src.onended = res)), sleep(buffer.duration * 1000 + 800)]);
+  src.start();
+  return { ended, stop: () => { try { src.stop(); } catch {} cleanup.forEach((f) => f()); } };
+}
+
+async function one(path, aec, buffer, say) {
+  say("opening the microphone");
+  const stream = await navigator.mediaDevices.getUserMedia({
+    audio: { channelCount: 1, echoCancellation: aec, noiseSuppression: aec, autoGainControl: aec },
+  });
+  const track = stream.getAudioTracks()[0];
+  const granted = track.getSettings();
+  const ctx = new (window.AudioContext || window.webkitAudioContext)();
+  say("starting the audio engine");
+  // resume() can stay pending on some browsers; the context still runs once audio flows.
+  await Promise.race([ctx.resume(), sleep(1500)]);
+  const analyser = ctx.createAnalyser();
+  analyser.fftSize = 2048;
+  ctx.createMediaStreamSource(stream).connect(analyser);
+  const frame = new Float32Array(analyser.fftSize);
+  const levels = { settle: [], noise: [], play: [] };
+  let phase = "noise";
+  const timer = setInterval(() => {
+    analyser.getFloatTimeDomainData(frame);
+    let sum = 0; for (const v of frame) sum += v * v;
+    levels[phase].push(Math.sqrt(sum / frame.length));
+  }, 50);
+
+  const mime = ["audio/webm;codecs=opus", "audio/mp4", "audio/webm"].find((m) => MediaRecorder.isTypeSupported(m)) || "";
+  const rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+  const chunks = [];
+  rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+
+  say("measuring room noise");
+  phase = "settle";                  // auto gain control swings for the first second — ignore it
+  await sleep(1200);
+  phase = "noise";
+  await sleep(1500);                 // room noise, nothing playing
+  phase = "play";
+  rec.start();                       // record only while the tutor is playing
+  const audio = await ctx.decodeAudioData(buffer.slice(0));
+  say("playing — stay silent");
+  const p = await playVia(path, ctx, audio);
+  await p.ended;
+  await sleep(400);
+  const stopped = new Promise((res) => (rec.onstop = res));
+  rec.stop(); await stopped;
+  clearInterval(timer); p.stop();
+  stream.getTracks().forEach((t) => t.stop());
+  await ctx.close();
+
+  const rms = (xs) => Math.sqrt(xs.reduce((s, v) => s + v * v, 0) / Math.max(1, xs.length));
+  const noiseDb = db(rms(levels.noise)), playDb = db(rms(levels.play));
+
+  say("transcribing what the mic recorded");
+  let heard = "", sttError = null;
+  const abort = new AbortController();
+  const giveUp = setTimeout(() => abort.abort(), 45000);
+  try {
+    const form = new FormData();
+    const type = (rec.mimeType || mime || "audio/webm").split(";")[0];
+    form.append("audio", new Blob(chunks, { type }), "mic." + (type.includes("mp4") ? "mp4" : "webm"));
+    form.append("language", "ja");
+    heard = await transcribe(form, abort.signal);
+  } catch (e) { sttError = String(e.message || e); }
+  clearTimeout(giveUp);
+
+  return {
+    path, requested_echo_cancellation: aec,
+    granted: { echoCancellation: granted.echoCancellation, noiseSuppression: granted.noiseSuppression,
+               autoGainControl: granted.autoGainControl, sampleRate: granted.sampleRate },
+    noise_db: +noiseDb.toFixed(1), during_playback_db: +playDb.toFixed(1),
+    echo_over_noise_db: +(playDb - noiseDb).toFixed(1),
+    mic_heard: heard, tutor_words_heard: tutorWordsIn(heard), stt_error: sttError,
+  };
+}
+
+$("run").onclick = async () => {
+  if (!api.value) { $("status").textContent = "Fill in the API base first."; return; }
+  if (!token()) { $("status").textContent = "Not signed in in this browser — open the app and sign in, then come back."; return; }
+  localStorage.setItem("labs-api", api.value);
+  $("run").disabled = true;
+  const body = $("out").querySelector("tbody"); body.innerHTML = "";
+  const results = [];
+  try {
+    const buffer = await (await fetch("tutor-sample.mp3")).arrayBuffer();
+    const plan = [];
+    for (const path of ["P1 web-audio", "P2 audio-element", "P3 peer-connection"]) plan.push([path, false], [path, true]);
+    await refreshSession().catch(() => false);   // start with a fresh session token
+    for (const [path, aec] of plan) {
+      const label = `${results.length + 1}/${plan.length} · ${path}, echo cancel ${aec ? "on" : "off"}`;
+      const r = await one(path, aec, buffer, (step) => ($("status").textContent = `${label}: ${step}…`));
+      results.push(r);
+      const ref = !aec;
+      // The same path with cancellation off is the proof that this path is audible at all.
+      const off = results.find((x) => x.path === path && !x.requested_echo_cancellation);
+      if (!ref && off) r.removed_db = +(off.during_playback_db - r.during_playback_db).toFixed(1);
+      const audible = off && off.tutor_words_heard.length >= 3;
+      const pass = !r.stt_error && r.tutor_words_heard.length < 2;
+      const verdict = r.stt_error ? `<span class="fail">STT error: ${r.stt_error}</span>`
+        : ref ? `<span class="ref">${r.tutor_words_heard.length >= 3 ? "reference: audible" : "reference: NOT heard"}</span>`
+        : !audible ? `<span class="ref">no verdict — this path was not heard even with cancel off</span>`
+        : pass ? `<span class="pass">PASS, removed ${r.removed_db} dB</span>` : `<span class="fail">HEARD ITSELF</span>`;
+      body.insertAdjacentHTML("beforeend",
+        `<tr><td>${path}</td><td>${aec ? "on" : "off"}${r.granted.echoCancellation === aec ? "" : " (not granted)"}</td>` +
+        `<td>${r.echo_over_noise_db} dB</td><td>${r.tutor_words_heard.length} tutor words` +
+        `<br><small>${(r.mic_heard || "—").slice(0, 60)}</small></td><td>${verdict}</td></tr>`);
+      await sleep(800);
+    }
+    $("status").textContent = "Done. Each playback method runs twice: first with echo cancel off (the tutor " +
+      "should be heard — that proves the method is audible), then on (it should not be).";
+  } catch (e) {
+    $("status").textContent = "Failed: " + (e.message || e);
+  }
+  $("json").value = JSON.stringify({ at: new Date().toISOString(), ua: navigator.userAgent,
+    standalone: window.matchMedia("(display-mode: standalone)").matches, results }, null, 1);
+  $("run").disabled = false;
+};
+</script>
+</body>
+</html>

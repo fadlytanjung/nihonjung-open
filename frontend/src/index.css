@@ -1,0 +1,288 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Zen+Maru+Gothic:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap");
+@import "tailwindcss";
+@import "./design-tokens.css";
+
+@theme {
+  /* Map design guide tokens to Tailwind theme */
+  --color-primary: var(--primary);
+  --color-primary-edge: var(--primary-edge);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-edge: var(--secondary-edge);
+  --color-accent: var(--accent);
+  --color-accent-edge: var(--accent-edge);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-edge: var(--success-edge);
+  --color-warning: var(--warning);
+  --color-error: var(--alert);
+  --color-error-2: var(--alert-2);
+  --color-voice: var(--voice);
+  --color-voice-2: var(--voice-2);
+
+  /* Neutrals */
+  --color-bg: var(--bg-main);
+  --color-surface: var(--surface-card);
+  --color-surface-2: var(--surface-card-2);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-text: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --color-text-faint: var(--text-faint);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-cream: var(--cream);
+
+  /* SRS rating colors */
+  --color-rate-again: var(--rate-again);
+  --color-rate-hard: var(--rate-hard);
+  --color-rate-good: var(--rate-good);
+  --color-rate-easy: var(--rate-easy);
+
+  /* Layout */
+  --color-bg-app: var(--bg-gutter);
+  --app-max-width: var(--app-max-width);
+
+  /* Typography */
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-jp: var(--font-jp);
+  --font-mono: var(--font-mono);
+
+  /* Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+
+  /* Elevation */
+  --shadow-card: var(--shadow-card);
+  --shadow-sheet: var(--shadow-sheet);
+  --glow-primary: var(--glow-primary);
+  --glow-accent: var(--glow-accent);
+  --glow-voice: var(--glow-voice);
+
+  /* Motion */
+  --ease-out: var(--ease-out);
+  --ease-soft: var(--ease-soft);
+  --dur-fast: var(--dur-fast);
+  --dur-base: var(--dur-base);
+
+  /* 3D button depth */
+  --btn-depth: var(--btn-depth);
+}
+
+/* Light mode support via data attribute */
+[data-theme="light"] {
+  --color-bg: var(--bg-main);
+  --color-surface: var(--surface-card);
+  --color-surface-2: var(--surface-card-2);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-text: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --color-text-faint: var(--text-faint);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-bg-app: var(--bg-gutter);
+  --shadow-card: var(--shadow-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* base */
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg-app);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Japanese typography + furigana */
+.jp {
+  font-family: var(--font-jp);
+  line-height: 2;
+}
+ruby {
+  ruby-align: center;
+}
+rt {
+  font-size: 0.55em;
+  color: var(--color-text-muted);
+  user-select: none;
+}
+rt[data-known="true"] {
+  visibility: hidden;
+}
+
+/* 3D button — signature primary control (NihonJung design) */
+.btn3d {
+  --face: var(--primary);
+  --edge: var(--primary-edge);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  width: 100%;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--face);
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 0.875rem 1.25rem;
+  box-shadow: 0 var(--btn-depth) 0 var(--edge);
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    filter 0.1s;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.btn3d:hover {
+  filter: brightness(1.05);
+}
+.btn3d:active {
+  transform: translateY(var(--btn-depth));
+  box-shadow: 0 0 0 var(--edge);
+}
+.btn3d:disabled {
+  filter: saturate(0.4) brightness(1.1);
+  cursor: not-allowed;
+}
+.btn3d:focus-visible {
+  outline: 3px solid var(--voice);
+  outline-offset: 3px;
+}
+.btn3d--primary {
+  --face: var(--primary);
+  --edge: var(--primary-edge);
+}
+.btn3d--accent {
+  --face: var(--accent);
+  --edge: var(--accent-edge);
+}
+.btn3d--voice {
+  --face: var(--voice);
+  --edge: var(--voice-2);
+}
+.btn3d--success {
+  --face: var(--success);
+  --edge: var(--success-edge);
+}
+.btn3d--ghost {
+  --face: var(--surface-card);
+  --edge: var(--border);
+  color: var(--text-primary);
+  box-shadow: 0 var(--btn-depth) 0 var(--edge);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn3d,
+  .btn3d:active {
+    transition: none;
+  }
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Saving overlay — bouncing sakura dots while a review POST is in flight */
+@keyframes dot-bounce {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0) scale(0.85);
+    opacity: 0.5;
+  }
+  40% {
+    transform: translateY(-8px) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-4px);
+  }
+  40%,
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+/* Speaker wave — the two sound arcs INSIDE the speaker icon light up in sequence while
+   audio plays (the speaker body never moves). Staggered per-arc via animation-delay. */
+@keyframes speaker-arc {
+  0% {
+    opacity: 0.2;
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+
+/* Equalizer bars — the mic swaps to this animated music-wave while listening */
+@keyframes eq-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* Reduced motion: speaker / mic arcs stay solid; eq bars sit at a steady height */
+@media (prefers-reduced-motion: reduce) {
+  .speaker-arc {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+  .eq-bar {
+    animation: none !important;
+    transform: scaleY(0.7) !important;
+  }
+}

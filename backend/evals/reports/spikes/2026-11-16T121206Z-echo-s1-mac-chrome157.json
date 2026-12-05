@@ -1,0 +1,16 @@
+{
+ "spike": "S1 echo on loudspeaker",
+ "at": "2026-11-16T12:12:06.589Z",
+ "device": "owner's Mac, built-in speakers and microphone",
+ "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+ "standalone": false,
+ "note": "Pasted by the owner from frontend/static/labs/echo-test.html. Long hallucinated transcripts shortened. The owner spoke during two runs (answering the tutor's question): P1 with cancellation on, and P3 with cancellation off.",
+ "results": [
+  {"path": "P1 web-audio", "echo_cancellation": false, "noise_db": -48.9, "during_playback_db": -31.3, "tutor_words_heard": 10, "mic_heard": "the whole tutor script"},
+  {"path": "P1 web-audio", "echo_cancellation": true, "noise_db": -54.9, "during_playback_db": -26.3, "tutor_words_heard": 0, "mic_heard": "私はブディです。", "comment": "the owner's own sentence; none of the tutor's words"},
+  {"path": "P2 audio-element", "echo_cancellation": false, "noise_db": -49.9, "during_playback_db": -31.6, "tutor_words_heard": 10, "mic_heard": "the whole tutor script"},
+  {"path": "P2 audio-element", "echo_cancellation": true, "noise_db": -55.9, "during_playback_db": -55.8, "removed_db": 24.2, "tutor_words_heard": 0, "mic_heard": "1234567891011… (speech-model hallucination on silence)"},
+  {"path": "P3 peer-connection", "echo_cancellation": false, "noise_db": -49.8, "during_playback_db": -31.3, "tutor_words_heard": 10, "mic_heard": "the whole tutor script, plus the owner's 私はファイヤーです"},
+  {"path": "P3 peer-connection", "echo_cancellation": true, "noise_db": -33.9, "during_playback_db": -49.1, "removed_db": 17.8, "tutor_words_heard": 0, "mic_heard": "あ、あ、あ、… (speech-model hallucination on residue)"}
+ ]
+}

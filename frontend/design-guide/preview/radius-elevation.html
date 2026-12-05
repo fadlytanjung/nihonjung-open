@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:24px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); display:flex; gap:22px; align-items:flex-end; flex-wrap:wrap; }
+  .item { display:flex; flex-direction:column; align-items:center; gap:9px; }
+  .box { width:74px; height:54px; background:var(--surface-card); border:1px solid var(--border); }
+  .n { font-family:var(--font-mono); font-size:11px; color:var(--text-muted); }
+  .shadow { box-shadow:var(--shadow-card); border:none; }
+  .gold { box-shadow:var(--glow-accent); border:1px solid rgba(255,107,157,.4); }
+  .voice { box-shadow:var(--glow-voice); border:1px solid rgba(47,155,232,.4); }
+  .primary { box-shadow:var(--glow-primary); border:1px solid rgba(80,97,230,.4); }
+</style>
+</head>
+<body>
+  <div class="item"><div class="box" style="border-radius:var(--radius-sm)"></div><div class="n">sm · 6</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-md)"></div><div class="n">md · 10</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-lg)"></div><div class="n">lg · 14</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-xl)"></div><div class="n">xl · 20</div></div>
+  <div class="item"><div class="box shadow" style="border-radius:var(--radius-lg)"></div><div class="n">shadow-card</div></div>
+  <div class="item"><div class="box primary" style="border-radius:var(--radius-lg)"></div><div class="n">glow-primary</div></div>
+  <div class="item"><div class="box gold" style="border-radius:var(--radius-lg)"></div><div class="n">glow-accent</div></div>
+  <div class="item"><div class="box voice" style="border-radius:var(--radius-full)"></div><div class="n">glow-voice</div></div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); }
+  .row { display:flex; gap:12px; }
+  .rate { flex:1; padding:13px 10px; border-radius:var(--radius-md); text-align:center;
+          border:1px solid var(--border); background:var(--surface-card); }
+  .rate .k { font-size:15px; font-weight:700; }
+  .rate .t { font-size:11px; color:var(--text-muted); margin-top:3px; }
+  .again { border-color:rgba(229,62,62,.5); color:var(--rate-again); }
+  .hard  { border-color:rgba(221,140,44,.5); color:var(--rate-hard); }
+  .good  { border-color:rgba(56,161,105,.5); color:var(--rate-good); }
+  .easy  { border-color:rgba(49,130,206,.5); color:var(--rate-easy); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="rate again"><div class="k">Again</div><div class="t">&lt; 1 min</div></div>
+    <div class="rate hard"><div class="k">Hard</div><div class="t">&lt; 10 min</div></div>
+    <div class="rate good"><div class="k">Good</div><div class="t">1 day</div></div>
+    <div class="rate easy"><div class="k">Easy</div><div class="t">4 days</div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.env
+.venv/
+data/
+# shipped seed content (spec 005 exam set), unlike local data dumps
+!/app/data/
+__pycache__/
+*.pyc
+.ruff_cache/
+.mypy_cache/
+.secrets/

@@ -1,0 +1,60 @@
+{
+ "model": "gemini-3.1-flash-live-preview",
+ "at": "2026-11-16T14:44:22.764882+00:00",
+ "results": {
+  "replay": {
+   "rows": [
+    {
+     "learner": "(call starts)",
+     "tutor": "こんばんは。お元気ですか?"
+    },
+    {
+     "learner": "こんばんは。わたしは ブディです。マレーシアに すんでいます。",
+     "tutor": "ブディさん、こんばんは。マレーシアに住んでいるんですね。いいですね!",
+     "audio_s": 5.6
+    },
+    {
+     "learner": "どんなところ？ What does どんなところ mean?",
+     "tutor": "Oh, that means \"What kind of place is it?\". So, where you live, どんなところですか?",
+     "audio_s": 6.3
+    },
+    {
+     "learner": "はい、えー、わたしは クアラルンプールに すんでいます。",
+     "tutor": "クアラルンプールですか!にぎやかですね。暑いですか?",
+     "audio_s": 4.4
+    },
+    {
+     "learner": "わたしは AIエンジニアです。",
+     "tutor": "へえ、AIエンジニアなんですね!すごいですね。お仕事、おもしろいですか?",
+     "audio_s": 6.6
+    },
+    {
+     "learner": "どんなこと？",
+     "tutor": "おー、\"What kind of things?\". For your job, どんなことをしますか?",
+     "audio_s": 4.5
+    },
+    {
+     "learner": "It is a very high skill job. How do I say it?",
+     "tutor": "You can say 「とてもむずかしい仕事です」。 Give it a try! で、どんなことをしますか?",
+     "audio_s": 7.1
+    },
+    {
+     "learner": "はい、むずかしい しごとです。",
+     "tutor": "そうなんですね。大変ですね。でも、やりがいがありますね!",
+     "audio_s": 5.0
+    },
+    {
+     "learner": "えいがを みるのが すきです。",
+     "tutor": "へえ、映画が好きなんですね!どんな映画をよく見ますか?",
+     "audio_s": 4.6
+    },
+    {
+     "learner": "オッケー、サンキュー。",
+     "tutor": "どう終いたしまして。映画、アクション、コメディ、どれが好きですか?",
+     "audio_s": 4.9
+    }
+   ],
+   "questions": 8
+  }
+ }
+}

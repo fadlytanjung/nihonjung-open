@@ -1,0 +1,18 @@
+{
+ "model": "gemini-3.1-flash-live-preview",
+ "at": "2026-11-17T13:52:11.077343+00:00",
+ "results": {
+  "manual": {
+   "transcript_during_pause": "",
+   "transcript_first_seen_s": null,
+   "model_spoke_during_pause": false,
+   "heard": "えーと 、 私 は 学生 です 。",
+   "reply": "ああ、学生さんですか。お名前は何ですか?",
+   "activity_end_to_first_audio_s": 2.91,
+   "barge_interrupted": true,
+   "barge_start_to_interrupted_s": 0.07,
+   "after_barge_heard": "すみ ませ ん 。 ちょっと 待っ て ください 。",
+   "after_barge_reply": "はい、大丈夫ですよ。お名前は何ですか?"
+  }
+ }
+}

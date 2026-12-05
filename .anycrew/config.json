@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/fadlytanjung/anycrew/main/schemas/config.schema.json",
+  "version": 1,
+  "anycrew": "0.3.0",
+  "project": "NihonJung",
+  "purpose": "A private, RAG-grounded Japanese-learning PWA: a practical Japanese companion for travel, work and life in Japan.",
+  "preset": "nihonjung",
+  "tools": [
+    "claude"
+  ],
+  "commands": {
+    "setup": "cd backend && uv sync && cd ../frontend && pnpm install",
+    "dev": "make dev",
+    "check": "make check",
+    "test": "make test",
+    "lint": "make lint"
+  },
+  "models": {},
+  "agents": {
+    "exclude": []
+  },
+  "skills": {
+    "exclude": []
+  },
+  "hooks": {
+    "lint_after_edit": false
+  },
+  "architecture": {
+    "style": "layered",
+    "patterns": []
+  }
+}

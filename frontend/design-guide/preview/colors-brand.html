@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); }
+  .row { display:flex; gap:14px; align-items:flex-start; }
+  .chip { flex:1; }
+  .sw { height:70px; border-radius:var(--radius-md); position:relative; }
+  .sw .edge { position:absolute; left:0; right:0; bottom:-7px; height:14px;
+              border-radius:var(--radius-md); z-index:-1; }
+  .neutral { height:70px; border-radius:var(--radius-md); border:1px solid var(--border); }
+  .grad { height:70px; border-radius:var(--radius-md); background:var(--brand-gradient); }
+  .name { font-family:var(--font-display); font-weight:700; font-size:14px; margin-top:15px; }
+  .role { font-size:11px; color:var(--text-muted); }
+  .meta { font-family:var(--font-mono); font-size:10px; color:var(--text-muted); margin-top:3px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="chip">
+      <div class="sw" style="background:var(--primary)"><div class="edge" style="background:var(--primary-edge)"></div></div>
+      <div class="name">Blue</div>
+      <div class="role">Primary · brand / action</div>
+      <div class="meta">#3D7BFF</div>
+    </div>
+    <div class="chip">
+      <div class="sw" style="background:var(--secondary)"><div class="edge" style="background:var(--secondary-edge)"></div></div>
+      <div class="name">Violet</div>
+      <div class="role">Secondary · special</div>
+      <div class="meta">#8B5CF6</div>
+    </div>
+    <div class="chip">
+      <div class="sw" style="background:var(--accent)"><div class="edge" style="background:var(--accent-edge)"></div></div>
+      <div class="name">Pink</div>
+      <div class="role">Accent · streak / reward</div>
+      <div class="meta">#FF4D9D</div>
+    </div>
+    <div class="chip">
+      <div class="grad"></div>
+      <div class="name">Gradient</div>
+      <div class="role">Hero / splash</div>
+      <div class="meta">blue→violet→pink</div>
+    </div>
+    <div class="chip">
+      <div class="neutral" style="background:var(--ink)"></div>
+      <div class="name">Ink</div>
+      <div class="role">Dark canvas</div>
+      <div class="meta">#0F1119</div>
+    </div>
+  </div>
+</body>
+</html>

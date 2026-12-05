@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi JLPT N5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDPMincho:wght@400;700&display=swap">
+<style>
+/* VOICE everyday study tool, calm and exam-serious
+   IDEA the JLPT test booklet plus its pencil-filled マークシート answer sheet
+   PICTURE the live question page with a mark-sheet column of bubbles beside it
+   COLOUR white paper, near-black ink, mark-sheet salmon #e8846b rules, teacher red #c8262c for grading, indigo pencil #2b3a8c for marks
+   TYPE BIZ UDPMincho for question text (booklet), BIZ UDPGothic for UI
+   LAYOUT laptop: question page left, sheet right; phone: question then a scrolling strip of bubbles */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14151a);--paper:light-dark(#fbfaf7,#1c1e25);--ink:light-dark(#16161a,#ecebe6);--mute:light-dark(#5d5d66,#a9a8b2);--rule:light-dark(#e8846b,#c96a54);--rule2:light-dark(#f6d6cc,#3a2a27);--red:light-dark(#c8262c,#ff6b6f);--pen:light-dark(#2b3a8c,#9fb0ff);--ok:light-dark(#1f7a3d,#6fd394);--line:light-dark(#dcdad3,#33353f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "BIZ UDPGothic","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.jp{font-family:"BIZ UDPMincho","Hiragino Mincho ProN","Noto Serif JP",serif}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,4vw)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+h2{font-size:22px;margin:0 0 10px}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border:1.5px solid var(--ink);background:var(--bg);border-radius:6px;font-weight:700}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn.red{border-color:var(--red);color:var(--red)}
+.btn:disabled{opacity:.4;cursor:default}
+.head{border-bottom:3px double var(--rule);background:var(--paper)}
+.head .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding-block:28px 22px}
+.count{text-align:right}
+.count b{display:block;font-size:clamp(44px,7vw,72px);line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;padding-block:24px}
+.card{border:1.5px solid var(--line);border-radius:8px;padding:18px;background:var(--bg);text-align:left;display:flex;flex-direction:column;gap:6px}
+.card:hover{border-color:var(--ink)}
+.card.big{border:2px solid var(--ink);background:var(--paper)}
+.card strong{font-size:19px}
+.card .jp{font-size:15px;color:var(--rule)}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;padding-block:8px 40px}
+/* exam */
+.bar{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+.bar .wrap{display:flex;gap:12px;align-items:center;min-height:56px;flex-wrap:wrap;padding-block:6px}
+.bar .sec{font-weight:700;flex:1}
+.bar .time{font-size:24px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .time.low{color:#ff8a8a}
+.bar .btn{background:transparent;color:var(--bg);border-color:var(--bg);min-height:40px;padding:6px 14px}
+.exam{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;padding-block:24px 60px}
+.page{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:clamp(18px,3vw,36px);box-shadow:0 1px 0 var(--line)}
+.mon{display:flex;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}
+.mon .tag{border:1.5px solid var(--ink);padding:2px 10px;font-weight:700;white-space:nowrap}
+.mon .ins{font-size:15px}
+.mon .id{font-size:13px;color:var(--mute)}
+.passage{border:1px solid var(--line);background:var(--bg);padding:16px 18px;margin-bottom:18px;font-size:17px;line-height:1.95;white-space:pre-line}
+.passage table{font-size:15px;white-space:normal}
+.passage th,.passage td{border:1px solid var(--line)}
+.q{font-size:20px;line-height:1.9;margin:0 0 18px}
+.q .no{display:inline-block;min-width:2em;font-weight:700}
+.q u{text-decoration-thickness:2px;text-underline-offset:5px}
+.star{display:inline-block;min-width:3.2em;border-bottom:1.5px solid var(--ink);text-align:center;margin:0 3px}
+.opts{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.opt{display:flex;gap:12px;align-items:center;width:100%;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);text-align:left;font-size:18px}
+.opt:hover{border-color:var(--ink)}
+.opt .bub{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--rule);display:grid;place-items:center;font-size:13px;color:var(--rule)}
+.opt.sel{border-color:var(--pen)}
+.opt.sel .bub{background:var(--pen);border-color:var(--pen);color:var(--bg)}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--bg))}
+.opt.bad{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--bg))}
+.fb{margin-top:16px;padding:12px 14px;border-left:4px solid var(--ok);background:var(--bg);font-size:15px}
+.fb.no{border-color:var(--red)}
+.audio{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px;padding:12px;border:1.5px dashed var(--rule);border-radius:6px}
+.script{font-size:16px;line-height:1.8;margin-top:8px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.sheet{position:sticky;top:76px;align-self:start;border:1.5px solid var(--rule);border-radius:4px;background:var(--bg);max-height:calc(100vh - 96px);overflow:auto}
+.sheet h3{margin:0;padding:10px 12px;font-size:14px;color:var(--rule);border-bottom:1.5px solid var(--rule);display:flex;justify-content:space-between}
+.row{display:grid;grid-template-columns:2.6em repeat(4,1fr);align-items:center;gap:2px;padding:3px 8px;border:0;background:none;width:100%;font-size:13px}
+.row:nth-child(5n+1){border-bottom:1px solid var(--rule2)}
+.row.cur{background:var(--rule2)}
+.row .num{color:var(--rule);font-weight:700;text-align:right;padding-right:6px}
+.dot{width:20px;height:20px;border-radius:50%;border:1.2px solid var(--rule);justify-self:center;display:grid;place-items:center;font-size:10px;color:var(--rule)}
+.dot.f{background:var(--pen);border-color:var(--pen);color:transparent}
+.dot.x{visibility:hidden}
+.sect{padding:6px 12px;font-size:12px;color:var(--mute);border-top:1px solid var(--rule2)}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:18px 0}
+.score{border:2px solid var(--ink);border-radius:8px;padding:16px;background:var(--paper)}
+.score b{display:block;font-size:clamp(36px,6vw,56px);line-height:1;font-variant-numeric:tabular-nums}
+.meter{height:10px;background:var(--line);border-radius:5px;position:relative;margin-top:10px}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--ink);border-radius:5px}
+.meter s{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--red)}
+.pass{color:var(--ok);font-weight:700}.fail{color:var(--red);font-weight:700}
+.rev{border-top:1px solid var(--line);padding:14px 0}
+.rev .jp{font-size:17px}
+.warn{padding:12px 14px;border:1.5px solid var(--red);border-radius:6px;margin:12px 0;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:860px){.exam{grid-template-columns:minmax(0,1fr)}.sheet{position:static;max-height:260px}}
+@media(max-width:600px){.head .wrap{grid-template-columns:minmax(0,1fr)}.count{text-align:left}.q{font-size:18px}.opt{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){.opt .bub{transition:background .15s}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+{
+const EXAM_DATE=new Date('2026-12-06T09:00:00+07:00');
+const C='①②③④';
+/* ---------- question bank (soal orisinal mengikuti format resmi; jawaban benar selalu opsi pertama di data, diacak saat tampil) ---------- */
+const BANK=[
+{id:'moji',name:'言語知識（文字・語彙）',short:'Moji-Goi',time:20,score:'lk',mondai:[
+ {t:'もんだい1',ins:'＿＿＿の ことばは ひらがなで どう かきますか。',kind:'漢字読み',qs:[
+  {q:'あしたは [[火曜日]]です。',o:['かようび','かようひ','かよび','がようび'],x:'火曜日 = かようび (Selasa). Pengecoh: tanpa う atau tenten yang salah.'},
+  {q:'[[六百]]円の 本を かいました。',o:['ろっぴゃく','ろくひゃく','ろっひゃく','ろくびゃく'],x:'六百 = ろっぴゃく: ろく+ひゃく jadi っ+ぴゃく.'},
+  {q:'この [[川]]は とても きれいです。',o:['かわ','やま','いけ','うみ'],x:'川 = かわ (sungai). 山 = やま.'},
+  {q:'[[外国]]へ いきたいです。',o:['がいこく','かいこく','がいごく','そとくに'],x:'外国 = がいこく (luar negeri).'},
+  {q:'へやに [[入って]] ください。',o:['はいって','いって','いりって','はいて'],x:'入る = はいる → はいって. いって adalah 行って/言って.'},
+  {q:'[[二十日]]に あいましょう。',o:['はつか','にじゅうにち','ふつか','はつにち'],x:'二十日 = はつか (tanggal 20), bacaan khusus. 二日 = ふつか.'},
+  {q:'えきの [[北口]]で まって います。',o:['きたぐち','きたくち','ほくぐち','にしぐち'],x:'北口 = きたぐち: くち berubah jadi ぐち. 西口 = にしぐち.'}]},
+ {t:'もんだい2',ins:'＿＿＿の ことばは どう かきますか。',kind:'表記',qs:[
+  {q:'つぎの かどを [[みぎ]]に まがって ください。',o:['右','石','左','古'],x:'みぎ = 右. 石 (batu) dan 左 (kiri) mirip bentuknya.'},
+  {q:'よる [[てれび]]を みます。',o:['テレビ','テルビ','チレビ','テレピ'],x:'テレビ. Perhatikan ビ (bi) vs ピ (pi), テ vs チ.'},
+  {q:'きのう がっこうを [[やすみ]]ました。',o:['休み','体み','本み','木み'],x:'やすむ = 休む. 体 (からだ) beda satu garis.'},
+  {q:'[[ごご]] 三じに かえります。',o:['午後','牛後','午役','牛役'],x:'ごご = 午後. 牛 (うし) punya garis yang tembus ke atas.'},
+  {q:'あさ [[しんぶん]]を よみます。',o:['新聞','新間','親聞','新問'],x:'しんぶん = 新聞 (聞 ada 耳 di dalam). 間 = あいだ, 問 = soal.'}]},
+ {t:'もんだい3',ins:'（　　）に なにを いれますか。',kind:'文脈規定',qs:[
+  {q:'さむいですから、まどを（　　）ください。',o:['しめて','けして','あけて','きって'],x:'まどを しめる = menutup jendela. けす = mematikan (lampu).'},
+  {q:'コーヒーに さとうを（　　）いれますか。',o:['いくつ','いくら','どれ','どこ'],x:'いくつ = berapa buah. いくら = berapa harganya.'},
+  {q:'わたしは まいあさ はを（　　）。',o:['みがきます','あらいます','はきます','かぶります'],x:'はを みがく = menggosok gigi. かおを あらう = mencuci muka.'},
+  {q:'この みせの りんごは（　　）です。ひとつ 50円です。',o:['やすい','たかい','おもい','ひろい'],x:'50 yen per buah = やすい (murah).'},
+  {q:'えきまで（　　）で いきます。',o:['ちかてつ','しょくどう','ぎんこう','としょかん'],x:'Alat transportasi + で: ちかてつ (kereta bawah tanah).'},
+  {q:'きのうは（　　）を ひいて、がっこうを やすみました。',o:['かぜ','あめ','くすり','びょうき'],x:'かぜを ひく = masuk angin/pilek. くすりを のむ = minum obat.'}]},
+ {t:'もんだい4',ins:'＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。',kind:'言い換え類義',qs:[
+  {q:'[[あの 人は おばです。]]',o:['あの 人は ちちの いもうとです。','あの 人は ちちの おとうとです。','あの 人は ははの おかあさんです。','あの 人は ははの あにです。'],x:'おば = bibi (adik/kakak perempuan orang tua).'},
+  {q:'[[この へやは くらいです。]]',o:['この へやは あかるくないです。','この へやは ひろくないです。','この へやは きれいじゃないです。','この へやは しずかじゃないです。'],x:'くらい (gelap) = あかるくない (tidak terang).'},
+  {q:'[[きょうは ひまです。]]',o:['きょうは いそがしくないです。','きょうは いそがしいです。','きょうは やすみじゃないです。','きょうは しごとが たくさん あります。'],x:'ひま = senggang = いそがしくない.'}]}
+]},
+{id:'bunpou',name:'言語知識（文法）・読解',short:'Bunpou-Dokkai',time:40,score:'lk',mondai:[
+ {t:'もんだい1',ins:'（　　）に 何を 入れますか。',kind:'文法形式',qs:[
+  {q:'わたしは 毎朝 7時（　　）おきます。',o:['に','で','を','が'],x:'Jam tertentu + に.'},
+  {q:'としょかん（　　）べんきょうします。',o:['で','に','へ','を'],x:'Tempat melakukan aktivitas + で.'},
+  {q:'わたしは 犬（　　）すきです。',o:['が','を','で','に'],x:'すき/きらい/じょうず/わかる memakai が.'},
+  {q:'あの はしを（　　）わたって ください。',o:['を','で','に','が'],x:'Tempat yang dilewati + を (はしを わたる).'},
+  {q:'あには わたし（　　）せが たかいです。',o:['より','ほど','から','まで'],x:'A は B より ～ = A lebih ～ daripada B.'},
+  {q:'A「いっしょに えいがを 見ませんか。」\nB「ええ、（　　）。」',o:['見ましょう','見ました','見ません','見ませんでした'],x:'Menerima ajakan ～ませんか → ～ましょう.'},
+  {q:'すみません、しおを（　　）ください。',o:['とって','とりて','とった','とる'],x:'とる → とって (て-form golongan 1 ～る → ～って).'},
+  {q:'A「この かばんは（　　）ですか。」\nB「3000円です。」',o:['いくら','いくつ','どれ','なに'],x:'Menanyakan harga: いくら.'},
+  {q:'A「もう ひるごはんを 食べましたか。」\nB「いいえ、（　　）食べて いません。」',o:['まだ','もう','よく','すこし'],x:'Belum = まだ ～ていません.'}]},
+ {t:'もんだい2',ins:'★に 入る ものは どれですか。',kind:'文の組み立て',qs:[
+  {pre:'あの',pieces:['あかい','セーターを','きて','いる'],post:'人は 田中さんです。',star:1,x:'あの あかい セーターを きて いる 人 → ★ = セーターを.'},
+  {pre:'きのう',pieces:['としょかん','で','かりた','本'],post:'を 読みました。',star:2,x:'としょかん で かりた 本 を 読みました → ★ = かりた.'},
+  {pre:'テーブルの',pieces:['上','に','りんごが','みっつ'],post:'あります。',star:0,x:'テーブルの 上 に りんごが みっつ あります → ★ = 上.'},
+  {pre:'A「いつ 日本へ 来ましたか。」\nB「',pieces:['きょねん','の','4月','に'],post:'来ました。」',star:3,x:'きょねん の 4月 に 来ました → ★ = に.'}]},
+ {t:'もんだい3',ins:'[1]から[4]に 何を 入れますか。ぶんしょうの いみを かんがえて、いちばん いい ものを えらんで ください。',kind:'文章の文法',passage:'わたしの しゅうまつ　　マリア\n\nわたしは 先週の 土曜日、友だちと 山へ 行きました。山は とても たかくて、上まで 3時間 [1]。上から 見た まちは とても きれいでした。\n[2]、山の 上は さむかったです。わたしは コートを もって いませんでしたから、すこし かぜを ひきました。\n[3] 山へ 行く ときは、あたたかい ふくを [4]。',qs:[
+  {q:'[1]',o:['かかりました','かかります','かけました','かかって'],x:'Kejadian lampau: 3じかん かかりました (memakan 3 jam).'},
+  {q:'[2]',o:['でも','だから','そして','それでは'],x:'Kontras: pemandangan indah, TETAPI dingin → でも.'},
+  {q:'[3]',o:['こんど','きのう','まえ','さっき'],x:'Rencana ke depan: こんど (lain kali).'},
+  {q:'[4]',o:['もって いきたいです','もって いきました','もって きません','もって いって いました'],x:'Keinginan untuk lain kali: ～たいです.'}]},
+ {t:'もんだい4',ins:'つぎの ぶんしょうを 読んで、しつもんに こたえて ください。',kind:'内容理解（短文）',qs:[
+  {p:'やまださんへ\n\nきょうの 3時の かいぎは 4時からに なりました。へやは 2かいでは なくて、5かいの 501です。\nかいぎの 前に、この しりょうを 10まい コピーして ください。\n　　　　　　　　　　　　たなか',q:'やまださんは かいぎの 前に 何を しますか。',o:['しりょうを 10まい コピーします。','2かいの へやに 行きます。','3時に たなかさんに 会います。','501の へやを そうじします。'],x:'Kalimat terakhir: かいぎの 前に しりょうを 10まい コピーして ください.'},
+  {p:'わたしは まいにち バスで 学校へ 行きます。でも、きょうは 天気が よかったので、じてんしゃで 行きました。帰りは 雨が ふりましたから、じてんしゃを 学校に おいて、あるいて 帰りました。',q:'きょう この 人は どうやって 家に 帰りましたか。',o:['あるいて 帰りました。','バスで 帰りました。','じてんしゃで 帰りました。','ちかてつで 帰りました。'],x:'じてんしゃを 学校に おいて、あるいて 帰りました.'}]},
+ {t:'もんだい5',ins:'つぎの ぶんしょうを 読んで、しつもんに こたえて ください。',kind:'内容理解（中文）',passage:'日本の ともだち　　リン\n\nわたしは 去年の 4月に 日本へ 来ました。はじめは 日本語が あまり わかりませんでしたから、ともだちが いませんでした。\n6月の ある日、大学の ちかくの こうえんで、犬と さんぽを して いる おばあさんに 会いました。おばあさんは「こんにちは。どこから 来ましたか。」と 言いました。わたしは ゆっくり 日本語で こたえました。おばあさんは とても しんせつでした。\nそれから、わたしは 毎週 日曜日に おばあさんの 家へ 行って、いっしょに りょうりを 作ります。おばあさんは わたしに 日本の りょうりを おしえて、わたしは おばあさんに 中国の りょうりを おしえます。今は 日本語が すこし じょうずに なりました。',qs:[
+  {q:'リンさんは どこで おばあさんに 会いましたか。',o:['大学の ちかくの こうえん','大学の 中','おばあさんの 家','えきの 前'],x:'大学の ちかくの こうえんで … 会いました.'},
+  {q:'リンさんは 日曜日に 何を しますか。',o:['おばあさんと りょうりを 作ります。','犬と さんぽを します。','大学で 日本語を べんきょうします。','中国へ 帰ります。'],x:'毎週 日曜日に おばあさんの 家へ 行って、いっしょに りょうりを 作ります.'}]},
+ {t:'もんだい6',ins:'右の ページを 見て、しつもんに こたえて ください。',kind:'情報検索',qs:[
+  {p:'<b>さくらスポーツセンター　12月の クラス</b><div class="tbl"><table><tr><th>クラス</th><th>曜日</th><th>時間</th><th>1回</th></tr><tr><td>すいえい</td><td>月・水</td><td class="n">10:00〜11:00</td><td class="n">500円</td></tr><tr><td>テニス</td><td>火・木</td><td class="n">18:00〜19:30</td><td class="n">800円</td></tr><tr><td>ヨガ</td><td>土</td><td class="n">9:00〜10:00</td><td class="n">600円</td></tr><tr><td>ダンス</td><td>土・日</td><td class="n">14:00〜15:00</td><td class="n">700円</td></tr></table></div>',html:1,q:'キムさんは 月曜日から 金曜日まで 6時まで しごとです。土曜日か 日曜日の ごごに クラスに 行きたいです。どの クラスが いいですか。',o:['ダンス','ヨガ','テニス','すいえい'],x:'Akhir pekan + siang (ごご): hanya ダンス (土・日 14:00). ヨガ pagi hari.'}]}
+]},
+{id:'choukai',name:'聴解',short:'Choukai',time:30,score:'li',mondai:[
+ {t:'もんだい1',ins:'もんだい1では、はじめに しつもんを 聞いて ください。それから 話を 聞いて、もんだいようしの 1から4の 中から、いちばん いい ものを 一つ えらんで ください。',kind:'課題理解',qs:[
+  {s:[['N','女の人と 男の人が 話しています。男の人は 何を 買いますか。'],['F','あした パーティーを しますから、スーパーで 買いものを して きて ください。'],['M','はい。何を 買いますか。'],['F','ジュースと パンを おねがいします。'],['M','たまごは?'],['F','たまごは まだ ありますから、いいです。あ、それから、りんごも 3つ おねがいします。'],['M','わかりました。']],ask:'男の人は 何を 買いますか。',o:['ジュースと パンと りんご','ジュースと パンと たまご','パンと たまごと りんご','ジュースと たまご'],x:'たまごは まだ あります → tidak dibeli. Tambahan: りんご.'},
+  {s:[['N','先生が 学生に 話しています。学生は あした 何時までに 学校に 来ますか。'],['M','あしたは 9時から テストです。8時50分までに きょうしつに 来て ください。あ、すみません、テストは 9時半からでした。ですから、9時20分までに 来て ください。']],ask:'学生は あした 何時までに 学校に 来ますか。',o:['9時20分','8時50分','9時','9時半'],x:'Info dikoreksi di akhir: 9時20分までに. Jebakan khas: jawaban pertama dibatalkan.'},
+  {s:[['N','男の人と 女の人が 話しています。女の人は このあと まず 何を しますか。'],['M','山田さん、この 手紙を ゆうびんきょくへ 出して きて ください。'],['F','はい、わかりました。'],['M','あ、その 前に、この しりょうを コピーして ください。かいぎで つかいますから。'],['F','はい。']],ask:'女の人は このあと まず 何を しますか。',o:['しりょうを コピーします。','手紙を 出しに 行きます。','かいぎに 出ます。','手紙を 書きます。'],x:'その 前に = sebelum itu → コピー dulu.'},
+  {s:[['N','店で 男の人と 店の 人が 話しています。男の人は どの かさを 買いますか。'],['M','すみません、かさが ほしいんですが。'],['F','こちらの 黒い かさは どうですか。2000円です。'],['M','うーん、ちょっと 高いですね。'],['F','では、この 青い かさは 1000円ですよ。'],['M','あの 白い かさは?'],['F','あれは 1500円です。'],['M','じゃ、いちばん 安いのを ください。']],ask:'男の人は どの かさを 買いますか。',o:['青い かさ','黒い かさ','白い かさ','赤い かさ'],x:'いちばん 安い = 青 (1000円).'},
+  {s:[['N','女の学生と 男の学生が 話しています。二人は どこで 会いますか。'],['F','あしたの えいが、どこで 会いましょうか。えきの 前は どうですか。'],['M','えきの 前は 人が 多いですから、えいがかんの 中の きっさてんは どうですか。'],['F','きっさてんは あしたは 休みですよ。'],['M','そうですか。じゃ、えいがかんの 入口で 会いましょう。'],['F','はい。']],ask:'二人は どこで 会いますか。',o:['えいがかんの 入口','えきの 前','きっさてん','えいがかんの 中'],x:'Keputusan akhir: えいがかんの 入口.'},
+  {s:[['N','男の人と 女の人が 電話で 話しています。女の人は 何を 持って いきますか。'],['M','もしもし、きょうの ピクニック、ぼくが おべんとうを 持って いきます。'],['F','ありがとう。じゃ、わたしは のみものを 持って いきますね。'],['M','のみものは 田中さんが 持って きますよ。'],['F','そうですか。じゃ、くだものを 持って いきます。'],['M','おねがいします。']],ask:'女の人は 何を 持って いきますか。',o:['くだもの','おべんとう','のみもの','おかし'],x:'Minuman dibawa 田中さん, jadi dia bawa くだもの.'},
+  {s:[['N','先生が 話しています。学生は しゅくだいを いつ 出しますか。'],['F','きょうの しゅくだいは 作文です。日本の すきな ものに ついて 書いて ください。らいしゅうの 月曜日は 休みですから、火曜日に 出して ください。']],ask:'学生は しゅくだいを いつ 出しますか。',o:['らいしゅうの 火曜日','らいしゅうの 月曜日','あした','きょう'],x:'月曜日は 休み → 火曜日に 出す.'}]},
+ {t:'もんだい2',ins:'もんだい2では、はじめに しつもんを 聞いて ください。それから 話を 聞いて、いちばん いい ものを 一つ えらんで ください。',kind:'ポイント理解',qs:[
+  {s:[['N','男の人と 女の人が 話しています。女の人の たんじょうびは いつですか。'],['M','林さんの たんじょうびは いつですか。'],['F','5月8日です。'],['M','え、ようかですか。ぼくは 5月9日です。'],['F','そうですか。ちかいですね。']],ask:'女の人の たんじょうびは いつですか。',o:['5月8日','5月9日','4月8日','5月18日'],x:'5月8日 (ようか). 5月9日 adalah ulang tahun si laki-laki.'},
+  {s:[['N','女の人と 男の人が 話しています。男の人は 日曜日 何を しましたか。'],['F','しゅうまつは 何を しましたか。'],['M','土曜日は 雨でしたから、うちで 本を 読みました。'],['F','日曜日は?'],['M','日曜日は プールへ 行きました。友だちと テニスを したかったですが、友だちは いそがしかったです。']],ask:'男の人は 日曜日 何を しましたか。',o:['プールへ 行きました。','テニスを しました。','本を 読みました。','うちで 休みました。'],x:'Minggu: プール. Tenis hanya keinginan.'},
+  {s:[['N','男の人と 女の人が 話しています。女の人の かぞくは 何人ですか。'],['M','ごかぞくは 何人ですか。'],['F','父と 母と 姉と わたしです。あ、犬も います。'],['M','そうですか。'],['F','兄も いますが、今は アメリカに すんで います。']],ask:'女の人の かぞくは 何人ですか。',o:['5人','4人','6人','3人'],x:'父・母・姉・わたし・兄 = 5人. Anjing tidak dihitung 人.'},
+  {s:[['N','女の人と 男の人が 話しています。男の人は 毎日 何時間 ねますか。'],['F','毎日 何時に ねますか。'],['M','12時ごろ ねます。'],['F','何時に おきますか。'],['M','6時に おきます。']],ask:'男の人は 毎日 何時間 ねますか。',o:['6時間','7時間','5時間','12時間'],x:'12時 sampai 6時 = 6じかん.'},
+  {s:[['N','男の学生と 女の学生が 話しています。女の学生は どうして きのう 学校を 休みましたか。'],['M','きのう 学校に 来ませんでしたね。'],['F','ええ、あたまが いたかったですから、びょういんへ 行きました。'],['M','かぜですか。'],['F','いいえ、かぜじゃ ありません。もう だいじょうぶです。']],ask:'女の学生は どうして きのう 学校を 休みましたか。',o:['あたまが いたかったから','かぜを ひいたから','しごとが いそがしかったから','びょういんで はたらいたから'],x:'あたまが いたかった. Dia bilang bukan かぜ.'},
+  {s:[['N','店で 女の人と 店の 人が 話しています。女の人は ぜんぶで いくら はらいますか。'],['F','この ノートを 2さつ ください。いくらですか。'],['M','1さつ 150円です。'],['F','それから、この ボールペンも ください。'],['M','ボールペンは 100円です。']],ask:'女の人は ぜんぶで いくら はらいますか。',o:['400円','250円','300円','350円'],x:'150×2 + 100 = 400円.'}]},
+ {t:'もんだい3',ins:'もんだい3では、ぶんを 聞いて ください。➡の 人は 何と 言いますか。1から3の 中から、いちばん いい ものを 一つ えらんで ください。',kind:'発話表現',audioOpts:1,qs:[
+  {s:[['N','友だちの 家で ごはんを 食べます。食べる 前に 何と 言いますか。']],o:['いただきます。','ごちそうさまでした。','おじゃましました。'],x:'Sebelum makan: いただきます. Sesudah: ごちそうさまでした.'},
+  {s:[['N','先生の へやに 入ります。何と 言いますか。']],o:['しつれいします。','いってきます。','おやすみなさい。'],x:'Masuk ruangan guru/atasan: しつれいします.'},
+  {s:[['N','店で あの かばんが 見たいです。店の 人に 何と 言いますか。']],o:['すみません、あの かばんを 見せて ください。','すみません、あの かばんを 見て ください。','あの かばんを 見ましょう。'],x:'見せて ください = tolong perlihatkan. 見て ください = tolong lihat.'},
+  {s:[['N','友だちが ペンを わすれました。何と 言いますか。']],o:['わたしの ペンを つかいますか。','わたしの ペンを かりますか。','ペンを かして ください。'],x:'Menawarkan barang sendiri: つかいますか. かりる = meminjam (dari orang lain).'},
+  {s:[['N','朝、家を 出ます。かぞくに 何と 言いますか。']],o:['いってきます。','ただいま。','いってらっしゃい。'],x:'Yang pergi: いってきます. Yang tinggal: いってらっしゃい. Pulang: ただいま.'}]},
+ {t:'もんだい4',ins:'もんだい4は、え などが ありません。ぶんを 聞いて、1から3の 中から、いちばん いい ものを 一つ えらんで ください。',kind:'即時応答',audioOpts:1,qs:[
+  {s:[['F','おなまえは?']],o:['リーです。','はい、そうです。','23さいです。'],x:'Ditanya nama → sebutkan nama.'},
+  {s:[['M','いっしょに ひるごはんを 食べませんか。']],o:['ええ、食べましょう。','はい、食べました。','どうぞ、食べて ください。'],x:'Ajakan ～ませんか → ～ましょう.'},
+  {s:[['F','この ペン、ちょっと かりても いいですか。']],o:['はい、どうぞ。','はい、かります。','いいえ、どういたしまして。'],x:'Minta izin → はい、どうぞ.'},
+  {s:[['M','きのうは ありがとうございました。']],o:['いいえ、どういたしまして。','はい、ありがとう。','はい、そうでした。'],x:'Dibalas terima kasih → どういたしまして.'},
+  {s:[['F','しゅくだいは もう 出しましたか。']],o:['いいえ、まだです。','はい、出します。','いいえ、もう 出しました。'],x:'もう ～ましたか → はい、～ました / いいえ、まだです.'},
+  {s:[['M','おげんきですか。']],o:['はい、おかげさまで。','はい、げんきでしょう。','いいえ、どうも。'],x:'Jawaban standar: はい、おかげさまで (げんきです).'}]}
+]}];
+/* kanji drill words: kanji, reading, arti */
+const WORDS='火曜日,かようび,Selasa|水曜日,すいようび,Rabu|木曜日,もくようび,Kamis|金曜日,きんようび,Jumat|土曜日,どようび,Sabtu|月曜日,げつようび,Senin|毎日,まいにち,setiap hari|毎朝,まいあさ,setiap pagi|今日,きょう,hari ini|今年,ことし,tahun ini|来年,らいねん,tahun depan|先週,せんしゅう,minggu lalu|来週,らいしゅう,minggu depan|午前,ごぜん,pagi (AM)|午後,ごご,siang (PM)|時間,じかん,waktu|三百,さんびゃく,300|六百,ろっぴゃく,600|八百,はっぴゃく,800|三千,さんぜん,3000|一万円,いちまんえん,10.000 yen|四日,よっか,tanggal 4|八日,ようか,tanggal 8|九日,ここのか,tanggal 9|二十日,はつか,tanggal 20|一日,ついたち,tanggal 1|一人,ひとり,1 orang|二人,ふたり,2 orang|三人,さんにん,3 orang|日本人,にほんじん,orang Jepang|男の子,おとこのこ,anak laki-laki|女の人,おんなのひと,perempuan|子ども,こども,anak|友だち,ともだち,teman|先生,せんせい,guru|学生,がくせい,pelajar|名前,なまえ,nama|入口,いりぐち,pintu masuk|出口,でぐち,pintu keluar|外国,がいこく,luar negeri|大学,だいがく,universitas|学校,がっこう,sekolah|会社,かいしゃ,perusahaan|電車,でんしゃ,kereta|電話,でんわ,telepon|天気,てんき,cuaca|元気,げんき,sehat|東京,とうきょう,Tokyo|北口,きたぐち,pintu utara|右,みぎ,kanan|左,ひだり,kiri|上,うえ,atas|下,した,bawah|山,やま,gunung|川,かわ,sungai|雨,あめ,hujan|花,はな,bunga|空,そら,langit|魚,さかな,ikan|犬,いぬ,anjing|新聞,しんぶん,koran|図書館,としょかん,perpustakaan|銀行,ぎんこう,bank|漢字,かんじ,kanji|日本語,にほんご,bahasa Jepang|行きます,いきます,pergi|来ます,きます,datang|見ます,みます,melihat|食べます,たべます,makan|飲みます,のみます,minum|読みます,よみます,membaca|書きます,かきます,menulis|話します,はなします,bicara|聞きます,ききます,mendengar|買います,かいます,membeli|休みます,やすみます,istirahat|入ります,はいります,masuk|出ます,でます,keluar|会います,あいます,bertemu|立ちます,たちます,berdiri|帰ります,かえります,pulang|待ちます,まちます,menunggu|大きい,おおきい,besar|小さい,ちいさい,kecil|高い,たかい,tinggi/mahal|安い,やすい,murah|新しい,あたらしい,baru|古い,ふるい,lama|長い,ながい,panjang|多い,おおい,banyak|少し,すこし,sedikit|白い,しろい,putih|何人,なんにん,berapa orang|後ろ,うしろ,belakang|お金,おかね,uang|手紙,てがみ,surat|牛乳,ぎゅうにゅう,susu|半分,はんぶん,setengah|外,そと,luar|中,なか,dalam'.split('|').map(s=>s.split(','));
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/\[\[(.+?)\]\]/g,'<u>$1</u>').replace(/\n/g,'<br>');
+function rng(seed){let h=2166136261;for(const c of seed)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=Math.imul(h^(h>>>15),2246822507);h=Math.imul(h^(h>>>13),3266489909);h^=h>>>16;return(h>>>0)/4294967296}}
+function shuffle(a,seed){const r=seed?rng(seed):Math.random,b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('n5.'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('n5.'+k,JSON.stringify(v))}catch(e){}}};
+
+/* flatten bank into items */
+const ITEMS=[];
+BANK.forEach(sec=>sec.mondai.forEach((m,mi)=>m.qs.forEach((q,qi)=>{
+ const id=`${sec.id}-${mi+1}-${qi+1}`;
+ const raw=q.pieces?q.pieces:q.o;
+ const correct=q.pieces?q.pieces[q.star]:q.o[0];
+ const opts=shuffle(raw,id);
+ ITEMS.push({id,sec,m,q,opts,ans:opts.indexOf(correct)});
+})));
+
+/* ---------- speech ---------- */
+let voices=[];
+const loadVoices=()=>{try{voices=speechSynthesis.getVoices().filter(v=>/^ja/i.test(v.lang))}catch(e){voices=[]}};
+if('speechSynthesis' in window){loadVoices();speechSynthesis.onvoiceschanged=()=>{loadVoices();if(S.view==='exam'||S.view==='home')render()}}
+function voiceFor(sp){
+ if(!voices.length)return null;
+ const fem=voices.find(v=>/kyoko|haruka|nanami|ayumi|o-ren|female|女性/i.test(v.name));
+ const mal=voices.find(v=>/otoya|ichiro|keita|hattori|male|男性/i.test(v.name)&&!/female/i.test(v.name));
+ if(sp==='M')return mal||voices[1]||voices[0];
+ if(sp==='F')return fem||voices[0];
+ return fem||voices[0];
+}
+function speakSeq(lines,done){
+ try{speechSynthesis.cancel()}catch(e){done&&done();return}
+ let i=0;
+ const next=()=>{
+  if(i>=lines.length){done&&done();return}
+  const [sp,text]=lines[i++];
+  if(sp==='P'){setTimeout(next,text);return}
+  const u=new SpeechSynthesisUtterance(text.replace(/ /g,''));
+  u.lang='ja-JP';const v=voiceFor(sp);if(v)u.voice=v;
+  u.rate=sp==='N'?.9:.88;u.pitch=sp==='M'?(voices.length>1&&voiceFor('M')!==voiceFor('F')?1:.7):sp==='F'?1.25:1;
+  u.onend=()=>setTimeout(next,450);u.onerror=()=>setTimeout(next,200);
+  speechSynthesis.speak(u);
+ };
+ next();
+}
+function scriptFor(it){
+ const q=it.q,L=[];
+ if(it.m.audioOpts){
+  q.s.forEach(l=>L.push(l));L.push(['P',700]);
+  it.opts.forEach((o,i)=>{L.push(['N',`${i+1}。`]);L.push([q.s[0][0]==='N'?'F':(q.s[0][0]==='F'?'M':'F'),o])});
+ }else{
+  L.push(['N',q.ask]);L.push(['P',900]);
+  q.s.forEach(l=>L.push(l));L.push(['P',700]);L.push(['N',q.ask]);
+ }
+ return L;
+}
+
+/* ---------- state ---------- */
+const S={view:'home'};
+let timer=null;
+function startExam(mode,items,secs){
+ S.view='exam';S.mode=mode;S.items=items;S.secs=secs;S.si=0;S.answers={};S.played={};S.revealed={};S.i=0;S.started=Date.now();
+ startSection();
+}
+function secItems(){return S.items.filter(it=>it.sec.id===S.secs[S.si].id)}
+function startSection(){
+ const list=secItems();S.i=S.items.indexOf(list[0]);
+ clearInterval(timer);
+ if(S.mode==='sim'){S.end=Date.now()+S.secs[S.si].time*60000;timer=setInterval(tick,1000)}
+ else{S.end=null;S.t0=Date.now();timer=setInterval(tick,1000)}
+ render();
+}
+function tick(){
+ const el=$('#time');if(!el)return;
+ if(S.end){const left=Math.max(0,S.end-Date.now());el.textContent=mmss(left);el.classList.toggle('low',left<120000);if(left<=0)endSection()}
+ else el.textContent=mmss(Date.now()-S.t0);
+}
+const mmss=ms=>{const s=Math.round(ms/1000);return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
+function endSection(){
+ try{speechSynthesis.cancel()}catch(e){}
+ clearInterval(timer);
+ if(S.si<S.secs.length-1){S.view='break';render()}else finish();
+}
+function finish(){
+ clearInterval(timer);
+ const r=result();
+ const wrong=new Set(store.get('wrong',[]));
+ S.items.forEach(it=>{if(it.sec.id==='kanji')return;if(S.answers[it.id]===it.ans)wrong.delete(it.id);else if(S.answers[it.id]!==undefined||S.mode==='sim')wrong.add(it.id)});
+ store.set('wrong',[...wrong]);
+ if(S.mode==='sim'){const h=store.get('hist',[]);h.unshift({d:new Date().toISOString(),lk:r.lk,li:r.li,tot:r.lk+r.li});store.set('hist',h.slice(0,20))}
+ S.view='result';S.onlyWrong=false;render();
+}
+function result(){
+ const g={};
+ S.items.forEach(it=>{const k=it.sec.score;g[k]=g[k]||{c:0,n:0};g[k].n++;if(S.answers[it.id]===it.ans)g[k].c++});
+ const lk=g.lk?Math.round(g.lk.c/g.lk.n*120):null,li=g.li?Math.round(g.li.c/g.li.n*60):null;
+ return{g,lk,li};
+}
+
+/* ---------- views ---------- */
+function home(){
+ const days=Math.max(0,Math.ceil((EXAM_DATE-new Date())/86400000));
+ const hist=store.get('hist',[]),wrong=store.get('wrong',[]);
+ const total=ITEMS.length;
+ return`<header class="head"><div class="wrap"><div><h1>Simulasi JLPT N5</h1><p class="mute" style="margin:0">${total} soal orisinal mengikuti format resmi sejak 2020 · ${WORDS.length} kata untuk drill kanji · audio choukai lewat suara Jepang di perangkatmu</p></div><div class="count"><b>${days}</b><span class="mute">hari lagi · Minggu, 6 Des</span></div></div></header>
+ <main class="wrap">
+  <div class="modes">
+   <button class="card big" data-go="sim"><span class="jp">本番モード</span><strong>Simulasi penuh · 90 menit</strong><span class="mute">Tiga sesi dengan waktu asli (20 / 40 / 30 menit). Audio hanya diputar sekali, jawaban dicek di akhir, skor dihitung 0–180.</span></button>
+   ${BANK.map(s=>`<button class="card" data-go="prac:${s.id}"><span class="jp">${s.name}</span><strong>Latihan ${s.short}</strong><span class="mute">${ITEMS.filter(i=>i.sec===s).length} soal · jawaban & penjelasan langsung muncul · audio bisa diulang</span></button>`).join('')}
+   <button class="card" data-go="kanji"><span class="jp">漢字読み ドリル</span><strong>Drill bacaan kanji</strong><span class="mute">20 soal acak gaya もんだい1 dengan pengecoh tenten, っ, dan vokal panjang. Bisa diulang tanpa batas.</span></button>
+   <button class="card" data-go="wrong" ${wrong.length?'':'disabled'}><span class="jp">まちがいノート</span><strong>Ulangi yang salah (${wrong.length})</strong><span class="mute">${wrong.length?'Soal yang pernah salah atau kosong. Hilang dari daftar begitu dijawab benar.':'Belum ada. Kerjakan simulasi atau latihan dulu.'}</span></button>
+  </div>
+  <div class="cols">
+   <section><h2>Format & syarat lulus</h2><div class="tbl"><table><tr><th>Sesi</th><th>Waktu</th><th>Soal di sini</th></tr>${BANK.map(s=>`<tr><td>${s.short}</td><td class="n">${s.time} mnt</td><td class="n">${ITEMS.filter(i=>i.sec===s).length}</td></tr>`).join('')}</table></div>
+   <p class="mute" style="font-size:15px">Lulus jika total ≥ 80/180, bagian bahasa+bacaan ≥ 38/120, dan choukai ≥ 19/60. Skor di sini perkiraan linear; JLPT asli memakai skala yang disesuaikan.</p></section>
+   <section><h2>Riwayat simulasi</h2>${hist.length?`<div class="tbl"><table><tr><th>Tanggal</th><th>Bahasa+bacaan</th><th>Choukai</th><th>Total</th></tr>${hist.slice(0,6).map(h=>`<tr><td>${esc(new Date(h.d).toLocaleDateString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</td><td class="n">${+h.lk}</td><td class="n">${+h.li}</td><td class="n ${h.tot>=80&&h.lk>=38&&h.li>=19?'pass':'fail'}">${+h.tot}</td></tr>`).join('')}</table></div>`:'<p class="mute">Belum ada simulasi. Saran: kerjakan satu simulasi penuh hari ini untuk melihat titik lemah, dan satu lagi Sabtu pagi.</p>'}
+   ${voices.length?'':'<div class="warn">Suara bahasa Jepang belum terdeteksi di perangkat ini. Choukai tetap bisa dikerjakan dengan membaca transkrip. Di Mac/iPhone, tambahkan suara Kyoko/Otoya di Pengaturan › Aksesibilitas › Konten Lisan.</div>'}</section>
+  </div>
+ </main>`;
+}
+function examView(){
+ const it=S.items[S.i],sec=S.secs[S.si],list=secItems(),pos=list.indexOf(it);
+ const prac=S.mode!=='sim',ans=S.answers[it.id],done=prac&&ans!==undefined;
+ const q=it.q,isCh=sec.id==='choukai'||it.sec.id==='choukai';
+ let body='';
+ const passage=it.m.passage||q.p;
+ if(passage)body+=`<div class="passage jp">${q.html?q.p:fmt(passage)}</div>`;
+ if(isCh){
+  const once=!prac&&S.played[it.id];
+  body+=`<div class="audio"><button class="btn pri" id="play" ${once?'disabled':''}>${once?'Sudah diputar':'▶ Putar audio'}</button><span class="mute" style="font-size:14px">${prac?'Bisa diulang.':'Seperti ujian asli: hanya sekali.'}</span>${prac||!voices.length?`<button class="btn" id="tr">${S.revealed[it.id]?'Sembunyikan':'Lihat'} transkrip</button>`:''}</div>`;
+  if(S.revealed[it.id])body+=`<div class="passage jp script">${q.s.map(([sp,t])=>`${sp==='N'?'':sp==='F'?'女：':'男：'}${esc(t)}`).join('\n')}${q.ask?'\n\n'+esc(q.ask):''}</div>`;
+  body+=`<p class="q jp"><span class="no">${pos+1}ばん</span>${it.m.audioOpts?(S.revealed[it.id]||prac?'':'<span class="mute">(Pilihan jawaban dibacakan di audio)</span>'):esc(q.ask)}</p>`;
+ }else if(q.pieces){
+  const blanks=q.pieces.map((_,i)=>`<span class="star">${i===q.star?'★':''}</span>`).join('');
+  body+=`<p class="q jp"><span class="no">${pos+1}</span>${fmt(q.pre)}${q.pre.endsWith('「')?'':' '}${blanks} ${fmt(q.post)}</p>`;
+ }else body+=`<p class="q jp"><span class="no">${pos+1}</span>${fmt(q.q)}</p>`;
+ const hideTxt=isCh&&it.m.audioOpts&&!prac&&!S.revealed[it.id];
+ body+=`<ul class="opts">${it.opts.map((o,i)=>{let c='';if(ans===i)c='sel';if(done){if(i===it.ans)c='good';else if(ans===i)c='bad'}return`<li><button class="opt jp ${c}" data-a="${i}" ${done?'disabled':''}><span class="bub">${i+1}</span><span>${hideTxt?'':esc(o)}</span></button></li>`}).join('')}</ul>`;
+ if(done)body+=`<div class="fb ${ans===it.ans?'':'no'}"><b>${ans===it.ans?'Benar.':'Belum tepat. Jawaban: '+C[it.ans]+' '+esc(it.opts[it.ans])}</b><br>${esc(q.x)}</div>`;
+ const last=pos===list.length-1;
+ return`<div class="bar"><div class="wrap"><span class="sec jp">${esc(sec.name)}${S.secs.length>1?` · ${S.si+1}/${S.secs.length}`:''}</span><span class="time" id="time">${S.end?mmss(S.end-Date.now()):'0:00'}</span><button class="btn" id="quit">Keluar</button><button class="btn" id="endsec">${S.si<S.secs.length-1?'Akhiri sesi':'Selesai'}</button></div></div>
+ <main class="wrap exam"><article class="page"><div class="mon"><span class="tag jp">${esc(it.m.t)}</span><span class="ins jp">${fmt(it.m.ins)}</span></div><div class="mon id" style="border:0;margin:-10px 0 6px;padding:0">${esc(it.m.kind||'')}</div>${body}
+ <div class="nav"><button class="btn" id="prev" ${pos===0?'disabled':''}>← Sebelumnya</button><span class="mute" style="align-self:center">${pos+1} / ${list.length}</span><button class="btn ${last?'red':'pri'}" id="${last?'endsec2':'next'}">${last?(S.si<S.secs.length-1?'Akhiri sesi →':'Selesai & lihat skor'):'Berikutnya →'}</button></div></article>
+ <aside class="sheet" aria-label="Lembar jawaban"><h3><span class="jp">かいとうようし</span><span>${Object.keys(S.answers).filter(k=>list.some(x=>x.id===k)).length}/${list.length}</span></h3>${sheetRows(list,it)}</aside></main>`;
+}
+function sheetRows(list,cur){
+ let out='',lastM=null;
+ list.forEach((it,k)=>{
+  if(it.m!==lastM){out+=`<div class="sect jp">${esc(it.m.t)} ${esc(it.m.kind||'')}</div>`;lastM=it.m}
+  const a=S.answers[it.id];
+  out+=`<button class="row ${it===cur?'cur':''}" data-j="${S.items.indexOf(it)}" aria-label="Soal ${k+1}"><span class="num">${k+1}</span>${[0,1,2,3].map(i=>`<span class="dot ${i>=it.opts.length?'x':''} ${a===i?'f':''}">${i+1}</span>`).join('')}</button>`;
+ });
+ return out;
+}
+function breakView(){
+ const nx=S.secs[S.si+1];
+ return`<main class="wrap" style="padding-block:60px;max-width:640px"><h1>Istirahat sebentar</h1><p>Sesi <b>${esc(S.secs[S.si].short)}</b> selesai. Berikutnya <b class="jp">${esc(nx.name)}</b>, ${nx.time} menit.</p>${nx.id==='choukai'?'<p class="mute">Siapkan earphone. Setiap audio hanya bisa diputar sekali. Di もんだい3 dan 4, pilihan jawaban hanya dibacakan, tidak tertulis, sama seperti ujian asli.</p>':''}<button class="btn pri" id="nextsec">Mulai sesi berikutnya</button></main>`;
+}
+function resultView(){
+ const r=result();
+ const tot=(r.lk??0)+(r.li??0);
+ const meter=(v,max,min)=>`<div class="meter"><i style="width:${v/max*100}%"></i><s style="left:${min/max*100}%"></s></div>`;
+ let cards='';
+ if(r.lk!==null)cards+=`<div class="score"><span class="mute">Bahasa + bacaan (${r.g.lk.c}/${r.g.lk.n} benar)</span><b>${r.lk}<small class="mute" style="font-size:18px">/120</small></b>${meter(r.lk,120,38)}<span class="${r.lk>=38?'pass':'fail'}">${r.lk>=38?'Di atas':'Di bawah'} minimum 38</span></div>`;
+ if(r.li!==null)cards+=`<div class="score"><span class="mute">Choukai (${r.g.li.c}/${r.g.li.n} benar)</span><b>${r.li}<small class="mute" style="font-size:18px">/60</small></b>${meter(r.li,60,19)}<span class="${r.li>=19?'pass':'fail'}">${r.li>=19?'Di atas':'Di bawah'} minimum 19</span></div>`;
+ if(r.lk!==null&&r.li!==null){const ok=tot>=80&&r.lk>=38&&r.li>=19;cards+=`<div class="score"><span class="mute">Total perkiraan</span><b>${tot}<small class="mute" style="font-size:18px">/180</small></b>${meter(tot,180,80)}<span class="${ok?'pass':'fail'}">${ok?'Lulus (perkiraan)':'Belum lulus, lihat soal yang salah'}</span></div>`}
+ const byKind={};S.items.forEach(it=>{const k=it.m.kind;byKind[k]=byKind[k]||{c:0,n:0};byKind[k].n++;if(S.answers[it.id]===it.ans)byKind[k].c++});
+ const weak=Object.entries(byKind).map(([k,v])=>`<tr><td class="jp">${esc(k)}</td><td class="n">${v.c}/${v.n}</td><td style="width:40%"><div class="meter" style="margin:0"><i style="width:${v.c/v.n*100}%;background:${v.c/v.n<.6?'var(--red)':'var(--ink)'}"></i></div></td></tr>`).join('');
+ const rev=S.items.filter(it=>!S.onlyWrong||S.answers[it.id]!==it.ans).map(it=>{const a=S.answers[it.id],ok=a===it.ans;const q=it.q;const qt=q.pieces?`${q.pre} ${q.pieces.map((p,i)=>i===q.star?'★':'＿').join(' ')} ${q.post}`:(q.q||q.ask||q.s[0][1]);return`<div class="rev"><span class="${ok?'pass':'fail'}">${ok?'✓':'✗'}</span> <span class="mute">${esc(it.sec.short)} · ${esc(it.m.t)}</span><div class="jp">${fmt(qt)}</div><div>Jawabanmu: ${a===undefined?'<i class="mute">kosong</i>':esc(C[a]+' '+it.opts[a])} · Benar: <b>${esc(C[it.ans]+' '+it.opts[it.ans])}</b></div><div class="mute" style="font-size:15px">${esc(q.x)}</div></div>`}).join('');
+ return`<main class="wrap" style="padding-block:32px 60px"><h1>Hasil ${S.mode==='sim'?'simulasi':'latihan'}</h1><p class="mute">Waktu total ${mmss(Date.now()-S.started)}. Soal yang salah atau kosong masuk ke "Ulangi yang salah".</p><div class="res">${cards}</div>
+ <div class="cols" style="padding:0"><section><h2>Per jenis soal</h2><div class="tbl"><table>${weak}</table></div></section><section><h2>Langkah berikut</h2><p>${Object.entries(byKind).filter(([,v])=>v.c/v.n<.6).map(([k])=>esc(k)).join(', ')||'Tidak ada jenis soal di bawah 60%.'}</p><p class="mute">Jenis soal bertanda merah adalah prioritas latihan besok. Lihat rencana harian di file rencana belajar.</p><div class="chips"><button class="btn pri" id="home">Kembali ke menu</button><button class="btn" id="tog">${S.onlyWrong?'Tampilkan semua':'Hanya yang salah'}</button></div></section></div>
+ <h2 style="margin-top:28px">Pembahasan</h2>${rev||'<p>Semua benar.</p>'}</main>`;
+}
+/* kanji drill */
+function perturb(r){
+ const D='かがきぎくぐけげこごさざしじすずせぜそぞただちぢつづてでとどはばひびふぶへべほぼ';
+ const out=new Set();
+ for(let i=0;i<r.length;i++){const k=D.indexOf(r[i]);if(k>=0){out.add(r.slice(0,i)+D[k^1]+r.slice(i+1))}}
+ if(r.includes('っ'))out.add(r.replace('っ',''));
+ if(/[おこそとのほもよろごぞどぼ]う/.test(r))out.add(r.replace(/([おこそとのほもよろごぞどぼ])う/,'$1'));
+ else{const m=r.match(/[こそとほよろごど](?!う)/);if(m)out.add(r.replace(m[0],m[0]+'う'))}
+ const m2=r.match(/[きちしにりぎじ](?=[やゆよ])/);if(!m2&&!r.includes('っ')&&/[かきくけこ]./.test(r))out.add(r.replace(/([かきくけこ])(?=.)/,'$1っ'));
+ out.delete(r);return[...out];
+}
+function kanjiItems(){
+ const pick=shuffle(WORDS).slice(0,20);
+ const sec={id:'kanji',name:'漢字読み ドリル',short:'Drill kanji',time:0,score:'lk'};
+ const m={t:'もんだい1',ins:'＿＿＿の ことばは ひらがなで どう かきますか。',kind:'漢字読み'};
+ return pick.map(([k,r,a],n)=>{
+  let d=shuffle(perturb(r)).slice(0,3);
+  const others=shuffle(WORDS.filter(w=>w[1]!==r&&Math.abs(w[1].length-r.length)<=1).map(w=>w[1]));
+  while(d.length<3&&others.length)d.push(others.shift());
+  const opts=shuffle([r,...d]);
+  return{id:'kanji-'+n+'-'+k,sec,m,q:{q:`[[${k}]]`,x:`${k} = ${r} (${a})`},opts,ans:opts.indexOf(r)};
+ });
+}
+
+function render(){
+ const app=$('#app');
+ app.innerHTML=S.view==='home'?home():S.view==='exam'?examView():S.view==='break'?breakView():resultView();
+ window.scrollTo&&S.view!=='exam'&&window.scrollTo(0,0);
+ tick();
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ const go=t.dataset.go;
+ if(go==='sim')return startExam('sim',ITEMS.slice(),BANK);
+ if(go&&go.startsWith('prac:')){const s=BANK.find(b=>b.id===go.slice(5));return startExam('prac',ITEMS.filter(i=>i.sec===s),[s])}
+ if(go==='kanji'){const it=kanjiItems();return startExam('prac',it,[it[0].sec])}
+ if(go==='wrong'){const w=new Set(store.get('wrong',[]));const its=ITEMS.filter(i=>w.has(i.id));if(!its.length)return;const secs=BANK.filter(b=>its.some(i=>i.sec===b));return startExam('prac',its,secs)}
+ if(t.dataset.a!==undefined&&S.view==='exam'){const it=S.items[S.i];if(S.mode!=='sim'&&S.answers[it.id]!==undefined)return;S.answers[it.id]=+t.dataset.a;return render()}
+ if(t.dataset.j!==undefined){S.i=+t.dataset.j;try{speechSynthesis.cancel()}catch(_){}return render()}
+ const list=S.view==='exam'?secItems():[];
+ switch(t.id){
+  case'next':S.i=S.items.indexOf(list[list.indexOf(S.items[S.i])+1]);try{speechSynthesis.cancel()}catch(_){}render();window.scrollTo(0,0);break;
+  case'prev':S.i=S.items.indexOf(list[list.indexOf(S.items[S.i])-1]);try{speechSynthesis.cancel()}catch(_){}render();break;
+  case'endsec':case'endsec2':{const left=list.filter(x=>S.answers[x.id]===undefined).length;if(left&&t.id==='endsec'&&!t.dataset.sure){t.dataset.sure=1;t.textContent=`${left} kosong. Klik lagi`;return}endSection();break}
+  case'nextsec':S.si++;S.view='exam';startSection();break;
+  case'quit':if(!t.dataset.sure){t.dataset.sure=1;t.textContent='Yakin keluar?';return}clearInterval(timer);try{speechSynthesis.cancel()}catch(_){}S.view='home';render();break;
+  case'play':{const it=S.items[S.i];S.played[it.id]=1;t.disabled=true;t.textContent='Memutar…';if(!voices.length){S.revealed[it.id]=1;render();return}speakSeq(scriptFor(it),()=>{if(S.items[S.i]===it&&S.view==='exam')render()});break}
+  case'tr':{const it=S.items[S.i];S.revealed[it.id]=!S.revealed[it.id];render();break}
+  case'home':S.view='home';render();break;
+  case'tog':S.onlyWrong=!S.onlyWrong;render();break;
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(S.view!=='exam'||e.target.closest('input,textarea'))return;
+ if(/^[1-4]$/.test(e.key)){const b=document.querySelector(`.opt[data-a="${+e.key-1}"]`);if(b&&!b.disabled)b.click()}
+ if(e.key==='ArrowRight')$('#next')?.click();
+ if(e.key==='ArrowLeft')$('#prev')?.click();
+});
+render();
+}
+</script>
+</body>
+</html>

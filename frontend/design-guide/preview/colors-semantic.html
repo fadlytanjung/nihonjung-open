@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:22px; font-family:var(--font-sans); color:var(--text-primary);
+         background:var(--bg-main); }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+  .sw { height:58px; border-radius:var(--radius-md); border:1px solid var(--border); }
+  .name { font-size:12px; font-weight:600; margin-top:7px; }
+  .meta { font-family:var(--font-mono); font-size:10px; color:var(--text-muted); }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div><div class="sw" style="background:var(--bg-main)"></div><div class="name">bg-main</div><div class="meta">canvas</div></div>
+    <div><div class="sw" style="background:var(--bg-elevated)"></div><div class="name">bg-elevated</div><div class="meta">nav/sheet</div></div>
+    <div><div class="sw" style="background:var(--surface-card)"></div><div class="name">surface-card</div><div class="meta">cards</div></div>
+    <div><div class="sw" style="background:var(--surface-card-2)"></div><div class="name">surface-card-2</div><div class="meta">hover/nested</div></div>
+    <div><div class="sw" style="background:var(--border)"></div><div class="name">border</div><div class="meta">hairline</div></div>
+    <div><div class="sw" style="background:var(--text-primary)"></div><div class="name">text-primary</div><div class="meta">cream</div></div>
+    <div><div class="sw" style="background:var(--text-muted)"></div><div class="name">text-muted</div><div class="meta">gloss</div></div>
+    <div><div class="sw" style="background:var(--text-faint)"></div><div class="name">text-faint</div><div class="meta">disabled</div></div>
+  </div>
+</body>
+</html>
